@@ -1,0 +1,45 @@
+{
+    "cityId": "frontier",
+    "center": { "q": 58, "r": 571 },
+    "revision": 2,
+    "horizontalScale": 2,
+    "innerRadius": 8,
+    "wallRings": 2,
+    "gateSide": 0,
+    "gateName": "south",
+    "initial": 0,
+    "gateWidth": 2.4,
+    "gateFraction": 0.5,
+    "stairLength": 5.6,
+    "stairWidth": 2,
+    "stairShift": 0.65,
+    "hallRotation": 0,
+    "regionalCities": [
+        {
+            "cityId": "frost", "displayName": "霜岭城", "art": "Snow", "center": { "q": 86, "r": 949 },
+            "stairSide": 1, "stairShift": -2.4,
+            "outer": [
+                { "x": -8.6, "y": -8.6 }, { "x": 8.6, "y": -8.6 },
+                { "x": 8.6, "y": 8.6 }, { "x": -8.6, "y": 8.6 }
+            ]
+        },
+        {
+            "cityId": "oasis", "displayName": "赤砂城", "art": "Dune", "center": { "q": 402, "r": 277 },
+            "stairSide": 2, "stairShift": -1.2,
+            "outer": [
+                { "x": -3.9, "y": -9.1 }, { "x": 3.9, "y": -9.1 },
+                { "x": 9.1, "y": -3.9 }, { "x": 9.1, "y": 3.9 },
+                { "x": 3.9, "y": 9.1 }, { "x": -3.9, "y": 9.1 },
+                { "x": -9.1, "y": 3.9 }, { "x": -9.1, "y": -3.9 }
+            ]
+        },
+        {
+            "cityId": "bamboo", "displayName": "青篁城", "art": "Grove", "center": { "q": 120, "r": 60 },
+            "stairSide": 1, "stairShift": -1.9,
+            "outer": [
+                { "x": -11.6, "y": -7.8 }, { "x": 11.6, "y": -7.8 },
+                { "x": 5.7, "y": 7.8 }, { "x": -5.7, "y": 7.8 }
+            ]
+        }
+    ]
+}

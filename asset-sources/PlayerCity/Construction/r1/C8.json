@@ -1,0 +1,612 @@
+{
+  "license": "项目内由内置图像生成工具按文字新制，未上传第三方图片。与原型建筑分开记录，外部分发前按项目流程核权。",
+  "sourceCanvasPx": {
+    "x": 1254,
+    "y": 1254
+  },
+  "exportTool": "tools/art/Export-PlayerCityConstruction.ps1",
+  "exportVersion": "ImageMagick 7.1.2-29 Q16-HDRI",
+  "promptPrefix": "Create a high-end strategy mobile game building sprite for an original ancient frontier town, a single isolated miniature readable at 100 pixels wide. PNG TRUE TRANSPARENT background. Square canvas, keep every edge of the asset inside with 4% clear margin. Orthographic axonometric camera at 39 degrees elevation looking down, roof clearly visible, yaw 45 degrees, front doorway faces bottom right. Level verticals, no horizon. Realistic exquisitely textured handcrafted 3D game render with chunky simplified forms and warm sun from upper right, dark contact shadows to left. Warm sandstone plaster walls, timber corner posts, muted golden thatch, subtle East Asian architectural accents, not ornate. At the foot, a very thin flat irregular diamond patch of olive yellow dry grass blending out at edges, strongest shadow under the building, tiny tufts of grass. No thick plinth, no tile border, no people, no text, no glyphs, no labels, no UI, no white background. For team color, use a clearly visible desaturated turquoise cloth accent, medium brightness (approx #518F95), cover 6-12% of the object with this accent, no other blue or teal. All parts belong to one compact asset.\n",
+  "records": [
+    {
+      "assetId": "player-city-30-art",
+      "familyId": "player-city-集市",
+      "revision": 1,
+      "prompt": "Subject: A bustling market stall, broad camel canvas canopy with three wide turquoise stripes and scalloped valance, held up by 4 thick brown posts, above neat baskets of saturated red apples, golden citrus and green produce. Low sandstone counter and folded straw mat, one wooden handcart near the side. Readable large forms.",
+      "toolMode": "image_gen built-in, transparent_background=true",
+      "referenceRoles": [],
+      "selection": "条纹棚布、果篮与独轮车",
+      "rawPath": "asset-sources/PlayerCity/Construction/r1/30.png",
+      "rawFileHash": "a2beb2ac18a8fa439a79af8d1a19345612c519413bc7b784022b22fd7fe0939e",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/30.png",
+      "runtimeFileHash": "7ce7ff0e46f5d3122ac56ab721c74618e1f7af0fe067afc3688817ec02e7a9a8",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "straight RGBA, sRGB",
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "footprintRef": "HexHomeLayout.Cells(type=30), 7 hex",
+      "moduleSlice": "PlayerCity.art[30]",
+      "occlusionRef": "PlayerCityVisuals.UpdateVisuals",
+      "maskedPixels": 9787,
+      "qaState": "已复核彩图与遮罩同框、透明边、染色区和接地构图",
+      "evidence": [
+        "docs/项目美术指导.md#内城建造图与缩略图"
+      ]
+    },
+    {
+      "assetId": "player-city-30-team",
+      "familyId": "player-city-集市",
+      "revision": 1,
+      "prompt": "由 player-city-30-art 的青色区提取队色",
+      "toolMode": "ImageMagick red-channel extraction",
+      "referenceRoles": [],
+      "selection": "条纹棚布、果篮与独轮车",
+      "rawPath": "asset-sources/PlayerCity/Construction/r1/30.png",
+      "rawFileHash": "a2beb2ac18a8fa439a79af8d1a19345612c519413bc7b784022b22fd7fe0939e",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/Team30.png",
+      "runtimeFileHash": "01b92d9791ec0ff8beafea17337510b4e110ac1d45e969f67d8d40e34c9b278e",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "opaque RGB, linear red",
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "footprintRef": "HexHomeLayout.Cells(type=30), 7 hex",
+      "moduleSlice": "PlayerCity.teamMasks[30]",
+      "occlusionRef": "PlayerCityVisuals.UpdateVisuals",
+      "maskedPixels": 9787,
+      "qaState": "已复核彩图与遮罩同框、透明边、染色区和接地构图",
+      "evidence": [
+        "docs/项目美术指导.md#内城建造图与缩略图"
+      ]
+    },
+    {
+      "assetId": "player-city-31-art",
+      "familyId": "player-city-客栈",
+      "revision": 1,
+      "prompt": "Subject: A welcoming ancient two-storey roadside inn, tall compact silhouette, tall thatched gabled roof with slightly upturned timber ridge ends, dark timber balcony wrapping around the upper level with turquoise curtains, hanging red lanterns under eaves, open doorway with stone steps, earthen wine jars and short plank bench. No text or signs.",
+      "toolMode": "image_gen built-in, transparent_background=true",
+      "referenceRoles": [],
+      "selection": "双层客房、灯笼与酒坛",
+      "rawPath": "asset-sources/PlayerCity/Construction/r1/31.png",
+      "rawFileHash": "9abaed9fee1ab2e16b5b929dfee665e0556fa64df9341e48f12525d90e3228c7",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/31.png",
+      "runtimeFileHash": "4498bc807ee0a6096f94812fe87d337fcccd0ed259bac7766d54e080f12a2593",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "straight RGBA, sRGB",
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "footprintRef": "HexHomeLayout.Cells(type=31), 7 hex",
+      "moduleSlice": "PlayerCity.art[31]",
+      "occlusionRef": "PlayerCityVisuals.UpdateVisuals",
+      "maskedPixels": 2379,
+      "qaState": "已复核彩图与遮罩同框、透明边、染色区和接地构图",
+      "evidence": [
+        "docs/项目美术指导.md#内城建造图与缩略图"
+      ]
+    },
+    {
+      "assetId": "player-city-31-team",
+      "familyId": "player-city-客栈",
+      "revision": 1,
+      "prompt": "由 player-city-31-art 的青色区提取队色",
+      "toolMode": "ImageMagick red-channel extraction",
+      "referenceRoles": [],
+      "selection": "双层客房、灯笼与酒坛",
+      "rawPath": "asset-sources/PlayerCity/Construction/r1/31.png",
+      "rawFileHash": "9abaed9fee1ab2e16b5b929dfee665e0556fa64df9341e48f12525d90e3228c7",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/Team31.png",
+      "runtimeFileHash": "a5a1646ad714713fe39fe954d37067e13cb2f7d7c5c5f8666bdc25507ca2b8ca",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "opaque RGB, linear red",
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "footprintRef": "HexHomeLayout.Cells(type=31), 7 hex",
+      "moduleSlice": "PlayerCity.teamMasks[31]",
+      "occlusionRef": "PlayerCityVisuals.UpdateVisuals",
+      "maskedPixels": 2379,
+      "qaState": "已复核彩图与遮罩同框、透明边、染色区和接地构图",
+      "evidence": [
+        "docs/项目美术指导.md#内城建造图与缩略图"
+      ]
+    },
+    {
+      "assetId": "player-city-32-art",
+      "familyId": "player-city-书院",
+      "revision": 1,
+      "prompt": "Subject: A refined ancient Chinese village academy, broad elegant single storey hall with expansive low charcoal-gray curved tile roof and terracotta ridge ornaments, timber scroll shelves clearly visible between two open folding screen doors, sandstone walls on the sides, low student desk with open paper scroll and ink stone visible in front, flanking bold turquoise silk hanging drapes. No glyphs.",
+      "toolMode": "image_gen built-in, transparent_background=true",
+      "referenceRoles": [],
+      "selection": "灰瓦长檐、书架和案卷",
+      "rawPath": "asset-sources/PlayerCity/Construction/r1/32.png",
+      "rawFileHash": "543de32c0eea49496c67abc6e6d6575de6702cc9bc2e875d9044c43c9ab017c0",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/32.png",
+      "runtimeFileHash": "490c620d3204bff5f9147c7ec9ed8046e0bbdc2ada8ea80e9cfc28d916cc2055",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "straight RGBA, sRGB",
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "footprintRef": "HexHomeLayout.Cells(type=32), 7 hex",
+      "moduleSlice": "PlayerCity.art[32]",
+      "occlusionRef": "PlayerCityVisuals.UpdateVisuals",
+      "maskedPixels": 5589,
+      "qaState": "已复核彩图与遮罩同框、透明边、染色区和接地构图",
+      "evidence": [
+        "docs/项目美术指导.md#内城建造图与缩略图"
+      ]
+    },
+    {
+      "assetId": "player-city-32-team",
+      "familyId": "player-city-书院",
+      "revision": 1,
+      "prompt": "由 player-city-32-art 的青色区提取队色",
+      "toolMode": "ImageMagick red-channel extraction",
+      "referenceRoles": [],
+      "selection": "灰瓦长檐、书架和案卷",
+      "rawPath": "asset-sources/PlayerCity/Construction/r1/32.png",
+      "rawFileHash": "543de32c0eea49496c67abc6e6d6575de6702cc9bc2e875d9044c43c9ab017c0",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/Team32.png",
+      "runtimeFileHash": "eba297f5a8c6905b3cb5680364c18a37c066326026387ff5942995ce05f92b99",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "opaque RGB, linear red",
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "footprintRef": "HexHomeLayout.Cells(type=32), 7 hex",
+      "moduleSlice": "PlayerCity.teamMasks[32]",
+      "occlusionRef": "PlayerCityVisuals.UpdateVisuals",
+      "maskedPixels": 5589,
+      "qaState": "已复核彩图与遮罩同框、透明边、染色区和接地构图",
+      "evidence": [
+        "docs/项目美术指导.md#内城建造图与缩略图"
+      ]
+    },
+    {
+      "assetId": "player-city-33-art",
+      "familyId": "player-city-磨坊",
+      "revision": 1,
+      "prompt": "Subject: A grain mill, rustic squat cylindrical warm plaster windmill with a conical golden thatched roof and one very recognizable enormous wooden four-bladed rotor with broad fabric sails, displayed at a tilted X angle in front, each sail has a wide desaturated turquoise stripe. Stone steps, two full grain sacks and small sheaves by the doorway. Compact and charming.",
+      "toolMode": "image_gen built-in, transparent_background=true",
+      "referenceRoles": [],
+      "selection": "十字风帆与谷袋",
+      "rawPath": "asset-sources/PlayerCity/Construction/r1/33.png",
+      "rawFileHash": "c805060895b0d857c579401e42a87aff29a7eb020c90d7081319271cc37181f8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/33.png",
+      "runtimeFileHash": "099f3869a7d1bd75c8a0a0bccbc9cebc892116e4f4fd0f5095040028921d0ae3",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "straight RGBA, sRGB",
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "footprintRef": "HexHomeLayout.Cells(type=33), 7 hex",
+      "moduleSlice": "PlayerCity.art[33]",
+      "occlusionRef": "PlayerCityVisuals.UpdateVisuals",
+      "maskedPixels": 4488,
+      "qaState": "已复核彩图与遮罩同框、透明边、染色区和接地构图",
+      "evidence": [
+        "docs/项目美术指导.md#内城建造图与缩略图"
+      ]
+    },
+    {
+      "assetId": "player-city-33-team",
+      "familyId": "player-city-磨坊",
+      "revision": 1,
+      "prompt": "由 player-city-33-art 的青色区提取队色",
+      "toolMode": "ImageMagick red-channel extraction",
+      "referenceRoles": [],
+      "selection": "十字风帆与谷袋",
+      "rawPath": "asset-sources/PlayerCity/Construction/r1/33.png",
+      "rawFileHash": "c805060895b0d857c579401e42a87aff29a7eb020c90d7081319271cc37181f8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/Team33.png",
+      "runtimeFileHash": "81c9c17df581505a1992491cc1369c31b73520873a68c69b9315b13297ec503f",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "opaque RGB, linear red",
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "footprintRef": "HexHomeLayout.Cells(type=33), 7 hex",
+      "moduleSlice": "PlayerCity.teamMasks[33]",
+      "occlusionRef": "PlayerCityVisuals.UpdateVisuals",
+      "maskedPixels": 4488,
+      "qaState": "已复核彩图与遮罩同框、透明边、染色区和接地构图",
+      "evidence": [
+        "docs/项目美术指导.md#内城建造图与缩略图"
+      ]
+    },
+    {
+      "assetId": "player-city-34-art",
+      "familyId": "player-city-农庄",
+      "revision": 1,
+      "prompt": "Subject: A small farmhouse with a low golden thatched roof and turquoise cloth shade on the left, rustic wooden rail along the back and side of a foreground field of dense standing golden grain planted in raised rows. Two fat bundled wheat sheaves next to the gate and pumpkins. Dominant golden crop field with farming hut on the back corner. No text.",
+      "toolMode": "image_gen built-in, transparent_background=true",
+      "referenceRoles": [],
+      "selection": "金黄麦田、谷捆和木栅",
+      "rawPath": "asset-sources/PlayerCity/Construction/r1/34.png",
+      "rawFileHash": "4219b8faad0ca43dc5bfea84ad472fe52feea55008885d27c55e8bc82103efb3",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/34.png",
+      "runtimeFileHash": "2713a2136827cb9e6540b1f53d32d652861997223d4aef2da73c61142111bb7c",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "straight RGBA, sRGB",
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "footprintRef": "HexHomeLayout.Cells(type=34), 7 hex",
+      "moduleSlice": "PlayerCity.art[34]",
+      "occlusionRef": "PlayerCityVisuals.UpdateVisuals",
+      "maskedPixels": 2481,
+      "qaState": "已复核彩图与遮罩同框、透明边、染色区和接地构图",
+      "evidence": [
+        "docs/项目美术指导.md#内城建造图与缩略图"
+      ]
+    },
+    {
+      "assetId": "player-city-34-team",
+      "familyId": "player-city-农庄",
+      "revision": 1,
+      "prompt": "由 player-city-34-art 的青色区提取队色",
+      "toolMode": "ImageMagick red-channel extraction",
+      "referenceRoles": [],
+      "selection": "金黄麦田、谷捆和木栅",
+      "rawPath": "asset-sources/PlayerCity/Construction/r1/34.png",
+      "rawFileHash": "4219b8faad0ca43dc5bfea84ad472fe52feea55008885d27c55e8bc82103efb3",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/Team34.png",
+      "runtimeFileHash": "65e295ef530a736bd9647a61d2fa4cd89c43a242fb5715939118565bf47f9f91",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "opaque RGB, linear red",
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "footprintRef": "HexHomeLayout.Cells(type=34), 7 hex",
+      "moduleSlice": "PlayerCity.teamMasks[34]",
+      "occlusionRef": "PlayerCityVisuals.UpdateVisuals",
+      "maskedPixels": 2481,
+      "qaState": "已复核彩图与遮罩同框、透明边、染色区和接地构图",
+      "evidence": [
+        "docs/项目美术指导.md#内城建造图与缩略图"
+      ]
+    },
+    {
+      "assetId": "player-city-35-art",
+      "familyId": "player-city-染坊",
+      "revision": 1,
+      "prompt": "Subject: A rustic ancient cloth dyer's workshop, low thatched open timber work shed with thick posts, multiple long brightly coloured cloth lengths of terracotta red, deep turquoise and saffron gold hung out to dry over tall horizontal bamboo drying poles, two broad round wooden vats of dye on the ground in front. Dominant vibrant hanging cloth swaths, no other clutter.",
+      "toolMode": "image_gen built-in, transparent_background=true",
+      "referenceRoles": [],
+      "selection": "三色晾布和染缸",
+      "rawPath": "asset-sources/PlayerCity/Construction/r1/35.png",
+      "rawFileHash": "2bf584494ff298ea07a8afa4334cd0f06c911e9b9c1c9a4b3a7ab436b412bdeb",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/35.png",
+      "runtimeFileHash": "802b97958e510fe7cd7229ce31859574d4b7db488183a9489372f0af21149e39",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "straight RGBA, sRGB",
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "footprintRef": "HexHomeLayout.Cells(type=35), 7 hex",
+      "moduleSlice": "PlayerCity.art[35]",
+      "occlusionRef": "PlayerCityVisuals.UpdateVisuals",
+      "maskedPixels": 12038,
+      "qaState": "已复核彩图与遮罩同框、透明边、染色区和接地构图",
+      "evidence": [
+        "docs/项目美术指导.md#内城建造图与缩略图"
+      ]
+    },
+    {
+      "assetId": "player-city-35-team",
+      "familyId": "player-city-染坊",
+      "revision": 1,
+      "prompt": "由 player-city-35-art 的青色区提取队色",
+      "toolMode": "ImageMagick red-channel extraction",
+      "referenceRoles": [],
+      "selection": "三色晾布和染缸",
+      "rawPath": "asset-sources/PlayerCity/Construction/r1/35.png",
+      "rawFileHash": "2bf584494ff298ea07a8afa4334cd0f06c911e9b9c1c9a4b3a7ab436b412bdeb",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/Team35.png",
+      "runtimeFileHash": "497af6a3010b932dc382882214971fffe3347fdb282abc10b494fb2573f231a7",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "opaque RGB, linear red",
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "footprintRef": "HexHomeLayout.Cells(type=35), 7 hex",
+      "moduleSlice": "PlayerCity.teamMasks[35]",
+      "occlusionRef": "PlayerCityVisuals.UpdateVisuals",
+      "maskedPixels": 12038,
+      "qaState": "已复核彩图与遮罩同框、透明边、染色区和接地构图",
+      "evidence": [
+        "docs/项目美术指导.md#内城建造图与缩略图"
+      ]
+    },
+    {
+      "assetId": "player-city-36-art",
+      "familyId": "player-city-茶亭",
+      "revision": 1,
+      "prompt": "Subject: A tiny elegant tea pavilion, one open-sided ancient Chinese gazebo, with a graceful peaked warm charcoal-gray tiled pagoda roof, dark red wood pillars, a round central tea table and miniature clay teapot and chairs visible in the open shade, deep turquoise curtains tied to two posts. Compact distinctive open silhouette.",
+      "toolMode": "image_gen built-in, transparent_background=true",
+      "referenceRoles": [],
+      "selection": "四角攒尖顶、围座和茶具",
+      "rawPath": "asset-sources/PlayerCity/Construction/r1/36.png",
+      "rawFileHash": "6ed957aebb77ebeab80e16a924e0d1dfd44f19d9b750d87e5534141230873312",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/36.png",
+      "runtimeFileHash": "9ba1c5b25829f54d01a674c712d755577f4943ebc6be443af5ebaa1a61416183",
+      "canvasPx": {
+        "x": 256,
+        "y": 256
+      },
+      "alphaMode": "straight RGBA, sRGB",
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "footprintRef": "HexHomeLayout.Cells(type=36), 1 hex",
+      "moduleSlice": "PlayerCity.art[36]",
+      "occlusionRef": "PlayerCityVisuals.UpdateVisuals",
+      "maskedPixels": 874,
+      "qaState": "已复核彩图与遮罩同框、透明边、染色区和接地构图",
+      "evidence": [
+        "docs/项目美术指导.md#内城建造图与缩略图"
+      ]
+    },
+    {
+      "assetId": "player-city-36-team",
+      "familyId": "player-city-茶亭",
+      "revision": 1,
+      "prompt": "由 player-city-36-art 的青色区提取队色",
+      "toolMode": "ImageMagick red-channel extraction",
+      "referenceRoles": [],
+      "selection": "四角攒尖顶、围座和茶具",
+      "rawPath": "asset-sources/PlayerCity/Construction/r1/36.png",
+      "rawFileHash": "6ed957aebb77ebeab80e16a924e0d1dfd44f19d9b750d87e5534141230873312",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/Team36.png",
+      "runtimeFileHash": "0fa9bb8db7b07caaa968bd72bd50fecd6768e44af3cba49557d88b22f0f30649",
+      "canvasPx": {
+        "x": 256,
+        "y": 256
+      },
+      "alphaMode": "opaque RGB, linear red",
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "footprintRef": "HexHomeLayout.Cells(type=36), 1 hex",
+      "moduleSlice": "PlayerCity.teamMasks[36]",
+      "occlusionRef": "PlayerCityVisuals.UpdateVisuals",
+      "maskedPixels": 874,
+      "qaState": "已复核彩图与遮罩同框、透明边、染色区和接地构图",
+      "evidence": [
+        "docs/项目美术指导.md#内城建造图与缩略图"
+      ]
+    },
+    {
+      "assetId": "player-city-37-art",
+      "familyId": "player-city-水井",
+      "revision": 1,
+      "prompt": "Subject: A simple ancient village water well, thick circular sandstone block rim, very prominent suspended wooden bucket with rope and winding axle between two posts, open water hole, tiny peaked thatched roof over axle and a wide turquoise folded cloth hanging from a post. Very compact, no other buildings, no foliage other than a few tufts of grass.",
+      "toolMode": "image_gen built-in, transparent_background=true",
+      "referenceRoles": [],
+      "selection": "石井圈、木桶与辘轳",
+      "rawPath": "asset-sources/PlayerCity/Construction/r1/37.png",
+      "rawFileHash": "b60e02e879c73f29d64e3b7dd3e0a9c496f2e3b72df510419ec65c328624fb80",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/37.png",
+      "runtimeFileHash": "6feb96e5fb48d686810031003a3437173cddda05d1f949462113953aa97f23cc",
+      "canvasPx": {
+        "x": 256,
+        "y": 256
+      },
+      "alphaMode": "straight RGBA, sRGB",
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "footprintRef": "HexHomeLayout.Cells(type=37), 1 hex",
+      "moduleSlice": "PlayerCity.art[37]",
+      "occlusionRef": "PlayerCityVisuals.UpdateVisuals",
+      "maskedPixels": 998,
+      "qaState": "已复核彩图与遮罩同框、透明边、染色区和接地构图",
+      "evidence": [
+        "docs/项目美术指导.md#内城建造图与缩略图"
+      ]
+    },
+    {
+      "assetId": "player-city-37-team",
+      "familyId": "player-city-水井",
+      "revision": 1,
+      "prompt": "由 player-city-37-art 的青色区提取队色",
+      "toolMode": "ImageMagick red-channel extraction",
+      "referenceRoles": [],
+      "selection": "石井圈、木桶与辘轳",
+      "rawPath": "asset-sources/PlayerCity/Construction/r1/37.png",
+      "rawFileHash": "b60e02e879c73f29d64e3b7dd3e0a9c496f2e3b72df510419ec65c328624fb80",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/Team37.png",
+      "runtimeFileHash": "ee9f94df70b75d3195c5569936a6f1e27b18c8d866da757a69920219dfacf021",
+      "canvasPx": {
+        "x": 256,
+        "y": 256
+      },
+      "alphaMode": "opaque RGB, linear red",
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "footprintRef": "HexHomeLayout.Cells(type=37), 1 hex",
+      "moduleSlice": "PlayerCity.teamMasks[37]",
+      "occlusionRef": "PlayerCityVisuals.UpdateVisuals",
+      "maskedPixels": 998,
+      "qaState": "已复核彩图与遮罩同框、透明边、染色区和接地构图",
+      "evidence": [
+        "docs/项目美术指导.md#内城建造图与缩略图"
+      ]
+    },
+    {
+      "assetId": "player-city-38-art",
+      "familyId": "player-city-鼓楼",
+      "revision": 1,
+      "prompt": "Subject: A tall narrow watch platform in an ancient Chinese town, small drum tower with a huge red barrel drum suspended under a single raised pitched gray tile roof on four thick weathered wood posts, bronze studs around an oversized cream colored drum face clearly visible to camera. A timber platform raised on stone plinth with steep stairs. Two large turquoise hanging banners. Strong simple silhouette, no other buildings.",
+      "toolMode": "image_gen built-in, transparent_background=true",
+      "referenceRoles": [],
+      "selection": "高台、踏阶与大鼓",
+      "rawPath": "asset-sources/PlayerCity/Construction/r1/38.png",
+      "rawFileHash": "ad391ffc238d752fcb52475a20ed6342020e93190b345f53a148b713faff8e1d",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/38.png",
+      "runtimeFileHash": "c5b4ca89d1a23d694f07d07dc0d68fca3f2c93b16b58b90a63abde64e49b42ee",
+      "canvasPx": {
+        "x": 256,
+        "y": 256
+      },
+      "alphaMode": "straight RGBA, sRGB",
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "footprintRef": "HexHomeLayout.Cells(type=38), 1 hex",
+      "moduleSlice": "PlayerCity.art[38]",
+      "occlusionRef": "PlayerCityVisuals.UpdateVisuals",
+      "maskedPixels": 1481,
+      "qaState": "已复核彩图与遮罩同框、透明边、染色区和接地构图",
+      "evidence": [
+        "docs/项目美术指导.md#内城建造图与缩略图"
+      ]
+    },
+    {
+      "assetId": "player-city-38-team",
+      "familyId": "player-city-鼓楼",
+      "revision": 1,
+      "prompt": "由 player-city-38-art 的青色区提取队色",
+      "toolMode": "ImageMagick red-channel extraction",
+      "referenceRoles": [],
+      "selection": "高台、踏阶与大鼓",
+      "rawPath": "asset-sources/PlayerCity/Construction/r1/38.png",
+      "rawFileHash": "ad391ffc238d752fcb52475a20ed6342020e93190b345f53a148b713faff8e1d",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/Team38.png",
+      "runtimeFileHash": "da383cdfc7b24f0889af030a4b52db50de3b13a11ec26168d74df96e36a0075b",
+      "canvasPx": {
+        "x": 256,
+        "y": 256
+      },
+      "alphaMode": "opaque RGB, linear red",
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "footprintRef": "HexHomeLayout.Cells(type=38), 1 hex",
+      "moduleSlice": "PlayerCity.teamMasks[38]",
+      "occlusionRef": "PlayerCityVisuals.UpdateVisuals",
+      "maskedPixels": 1481,
+      "qaState": "已复核彩图与遮罩同框、透明边、染色区和接地构图",
+      "evidence": [
+        "docs/项目美术指导.md#内城建造图与缩略图"
+      ]
+    },
+    {
+      "assetId": "player-city-39-art",
+      "familyId": "player-city-花圃",
+      "revision": 1,
+      "prompt": "Subject: A compact ornamental flowerbed, neat low honey sandstone retaining wall around an overflowing mass of richly blooming large fluffy peonies in coral red, rose pink, cream and gold, dark green leaves, a small rustic bamboo trellis with a turquoise silk swag tied in bows in back. Short, very simple, rounded and abundant. NO building, NO roof, no people, no ground tile.",
+      "toolMode": "image_gen built-in, transparent_background=true",
+      "referenceRoles": [],
+      "selection": "矮石围、花丛与飘带",
+      "rawPath": "asset-sources/PlayerCity/Construction/r1/39.png",
+      "rawFileHash": "5683d8f8c9fe0a70c2ab7dcfed3edc247e372763cf0f5cd85a12b7ed907c38b4",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/39.png",
+      "runtimeFileHash": "cc355b36568f14d308a656bd46407dcb9c6aed6b487d2b33e06f68febcf6c03a",
+      "canvasPx": {
+        "x": 256,
+        "y": 256
+      },
+      "alphaMode": "straight RGBA, sRGB",
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "footprintRef": "HexHomeLayout.Cells(type=39), 1 hex",
+      "moduleSlice": "PlayerCity.art[39]",
+      "occlusionRef": "PlayerCityVisuals.UpdateVisuals",
+      "maskedPixels": 2483,
+      "qaState": "已复核彩图与遮罩同框、透明边、染色区和接地构图",
+      "evidence": [
+        "docs/项目美术指导.md#内城建造图与缩略图"
+      ]
+    },
+    {
+      "assetId": "player-city-39-team",
+      "familyId": "player-city-花圃",
+      "revision": 1,
+      "prompt": "由 player-city-39-art 的青色区提取队色",
+      "toolMode": "ImageMagick red-channel extraction",
+      "referenceRoles": [],
+      "selection": "矮石围、花丛与飘带",
+      "rawPath": "asset-sources/PlayerCity/Construction/r1/39.png",
+      "rawFileHash": "5683d8f8c9fe0a70c2ab7dcfed3edc247e372763cf0f5cd85a12b7ed907c38b4",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/Team39.png",
+      "runtimeFileHash": "bc6ea531af09e4e5fa48c7ccccae75ea3147886365914fe1919dcd121aaab74a",
+      "canvasPx": {
+        "x": 256,
+        "y": 256
+      },
+      "alphaMode": "opaque RGB, linear red",
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "footprintRef": "HexHomeLayout.Cells(type=39), 1 hex",
+      "moduleSlice": "PlayerCity.teamMasks[39]",
+      "occlusionRef": "PlayerCityVisuals.UpdateVisuals",
+      "maskedPixels": 2483,
+      "qaState": "已复核彩图与遮罩同框、透明边、染色区和接地构图",
+      "evidence": [
+        "docs/项目美术指导.md#内城建造图与缩略图"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>四境连图 · 美术资产总表</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3ed;color:#233b35;font:15px/1.6 "Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main,header>div{max-width:1210px;margin:auto;padding:26px 32px}header{background:#143933;color:#fffaf0;border-bottom:4px solid #c59b56}header small{color:#e5c788;letter-spacing:2px}h1,h2,h3,p{margin:0}h1{font:600 38px/1.65 "SimSun",serif;letter-spacing:2px}h2{font-size:21px}h3{font-size:16px}
+.bar,.stats,.flow,.legend{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.stats{margin-top:20px}.stats>div{flex:1;border-left:1px solid #ffffff50;padding-left:15px}.stats strong{display:block;font:600 29px/1.25 Georgia,serif}.stats span,header p{color:#d1dfd8;font-size:13px}
+section{background:#fffefa;padding:22px 24px;border:1px solid #dedfd4;border-radius:12px}article{display:grid;grid-template-columns:minmax(280px,365px) 1fr;gap:18px;margin-bottom:18px}
+p,.note{font-size:13px;color:#61736e}a{color:#18695a;text-underline-offset:3px;overflow-wrap:anywhere}header a{color:#eee3c9}
+button,input,select{font:inherit;font-size:14px;background:#fff;border:1px solid #ccd4cb;color:inherit;border-radius:7px;padding:8px 12px;max-width:100%}
+button,select,summary{cursor:pointer}button:hover{background:#eeefe7}button.active,button.action{background:#20594e;color:white;border-color:#20594e}button.action:hover{background:#124138}
+button:focus-visible,summary:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #c58236;outline-offset:2px}button:disabled{cursor:default;opacity:.4}
+#grid{display:grid;grid-template-columns:repeat(8,1fr);gap:3px;margin:14px 0 9px}#grid button{padding:0;border-radius:3px;border:0;min-width:0;height:29px;font:600 11px/1.1 Arial}#grid button:nth-child(8n+4){margin-right:4px}#grid button:nth-child(n+33):nth-child(-n+40){margin-bottom:4px}#grid button[aria-pressed=true]{box-shadow:0 0 0 2px #111, inset 0 0 0 2px #fff}
+.legend{font-size:12px;color:#687772;justify-content:start}.gradient{height:10px;width:110px;border-radius:3px;background:linear-gradient(to right,#e5f0dc,#145348)}
+.scroll{overflow-x:auto}table{border-collapse:collapse;text-align:left;font-size:14px;width:100%;line-height:1.45}td,th{padding:11px 9px;border-bottom:1px solid #e9e9e0;vertical-align:top}th{color:#65736a;font-weight:500;font-size:13px;background:#f4f5ef;white-space:nowrap}#area{text-align:right;margin:12px 0}#area td{white-space:nowrap}#area td:first-child,#area th:first-child{text-align:left}#area button{font-weight:600;border:0;padding:0 5px;background:none;text-decoration:underline;text-underline-offset:4px}#area .active{background:#e5f0e8;color:#184d3e}#area button.active{background:#20594e;color:white}
+#detail{border-top:1px solid #dddfd5;margin-top:13px;padding-top:13px}#detail p{margin-top:6px}.tag{font-size:12px;padding:3px 7px;border-radius:4px;background:#ebf2ea;display:inline-block;white-space:nowrap}.warn{color:#86411b;background:#fae8d7}
+#filters{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 12px}#query{min-width:150px;flex:1}#status{margin:7px 0 10px;color:#43645a;font-size:13px}#files td{overflow-wrap:anywhere}#files td:first-child{width:37%;min-width:220px}#files td:nth-child(2){min-width:116px}#files td:nth-child(3){min-width:111px}#files td:nth-child(4){min-width:146px}#files td:last-child{min-width:145px}
+#files small{font:12px/1.5 Consolas,monospace;color:#63766c;display:block;overflow-wrap:anywhere;margin-top:3px}
+details{font-size:12px;max-width:360px;margin-top:4px}summary{color:#176e5f}#pager{margin-top:14px}.flow{justify-content:flex-start;margin-top:14px}.flow button{font-size:13px}.foot{padding-top:19px;font-size:13px}#detailsub{font-size:13px;color:#52665d;margin-top:5px}.tip{margin:14px 0 0;padding:11px 14px;background:#faf1e2;color:#705025;border-left:3px solid #bd8131;font-size:13px}
+@media(max-width:850px){main,header>div{padding:16px 12px}article{grid-template-columns:1fr}section{padding:14px;min-width:0}.stats>div{flex:1 1 42%}.stats strong{font-size:24px}#grid button{height:32px}h1{font-size:29px}.stats{row-gap:14px}#query{flex:1 0 100%}#filters select{flex:1}table{font-size:13px}#files thead{display:none}#files tr{display:block;border-bottom:1px solid #e0e4db;padding:12px 0}#files td,#files td:first-child,#files td:last-child{display:block;border:0;width:100%;min-width:0;padding:3px}#files small{word-break:break-all}#files details{max-width:100%}#files{table-layout:fixed}.scroll{max-width:100%}#area td,#area th{padding:9px 6px}#area td:first-child,#area th:first-child{position:sticky;left:0;background:#f4f5ef}#pager{justify-content:flex-start}}
+@media(max-width:600px){
+ h1{font-size:clamp(19px,6.1vw,27px);letter-spacing:1px;text-wrap:balance}
+ #area th,#area td{font-size:12px;padding:8px 3px}
+ #area button{font-size:12px;padding:3px 1px}
+ #area th{white-space:normal;line-height:1.3;vertical-align:middle}
+ #area td{vertical-align:middle}
+}
+</style>
+<header><div>
+<div class="bar"><small>四境 · 美术总监 / 01</small><a href="四境资产盘点.md">核查记录与改进建议 ↗</a></div>
+<h1>四境连图 · 美术资产总表</h1><p id="edition"></p>
+<div class="stats" id="stats"></div>
+</div></header>
+<main><article>
+<section>
+<div class="bar"><h2>地块分布</h2><select id="metric" aria-label="着色指标"><option value="near">近景树三角数</option><option value="far">远景树三角数</option><option value="trees">木本点位</option><option value="grass">地被面片</option><option value="bank">中景岸草面片</option><option value="size">地块包体</option></select></div>
+<p>北 ↑　西北稻乡 · 东北雪地 · 西南溪谷 · 东南绿洲</p>
+<div id="grid"></div>
+<div class="legend"><span id="min"></span><span class="gradient"></span><span id="max"></span></div>
+<p>格内为 X-Z。点击地块查看物种、坐标和依赖。</p>
+</section>
+<section><div class="bar"><h2>四境实物清点</h2><button id="tileCsv">导出 80 块 CSV</button></div>
+<div class="scroll"><table id="area"><thead><tr><th>选择地域</th><th>木本点位</th><th>地被面片</th><th>近景树三角数</th><th>地块包 MiB</th></tr></thead><tbody></tbody></table></div>
+<p>按烘焙后的网格统计，草簇按面片计，竹丛按一处计。近远景只计一次。地块包不含共享包。</p>
+<div id="detail" aria-live="polite"></div>
+</section>
+</article>
+<section id="catalog">
+<div class="bar"><h2>文件明细</h2><button id="csv" class="action">导出筛选结果 CSV</button></div>
+<div id="tabs" class="flow"></div>
+<div id="filters"><input id="query" type="search" aria-label="搜索资产" placeholder="搜市政厅、胡杨、文件名、区块或 GUID">
+<select id="state" aria-label="使用范围"><option value="">全部用途</option></select>
+<select id="category" aria-label="资产类别"><option value="">全部类别</option></select>
+<select id="order" aria-label="排序"><option value="">按用途</option><option value="size">大文件优先</option><option value="poly">高面数优先</option></select>
+<button id="clear">重置</button></div>
+<div id="status" aria-live="polite"></div>
+<div class="scroll"><table id="files"><thead><tr><th>文件与相对路径</th><th>用途 / 类别</th><th>规格 / 磁盘</th><th>来源标记 / 引用</th><th>制作或查证入口</th></tr></thead><tbody></tbody></table></div>
+<div id="pager" class="bar"><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></div>
+<div class="tip" id="warning"></div>
+</section>
+<p class="foot" id="footer"></p>
+</main>
+<script id="data" type="application/json">__INVENTORY__</script>
+<script>
+const $=sel=>document.querySelector(sel), D=JSON.parse($('#data').textContent), F=D.files,T=D.tiles;
+const fmt=n=>n.toLocaleString('zh-CN'),total=a=>a.reduce((x,y)=>x+y,0),mib=n=>(n/1048576).toFixed(2), live=f=>f.state<4;
+const sum=(a,k)=>total(a.map(t=>Array.isArray(t[k])?total(t[k]):t[k]));
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+const label=f=>f.path.split('/').pop(),fileLink=(path,name)=>'<a href="../../'+esc(path.split('/').map(encodeURIComponent).join('/'))+'">'+esc(name)+'</a>';
+const tabs=[['主图内容',live],['原型待核',f=>live(f)&&f.rights==='原型待核'],['同内容文件',f=>f.duplicate],['制作与来源',f=>f.state===9],['其他用途',f=>f.state>=4&&f.state<9],['全部',f=>true]];
+let range=0, region='', tile='', page=0, filtered=[], limit=20;
+$('#edition').textContent=D.date+' · Unity '+D.version+' · '+D.build+' · 清点已保存的场景及依赖';
+$('#stats').innerHTML=[[fmt(F.filter(live).length),'主图关联文件 · 去重'],[fmt(sum(T,'trees')),'木本点位 · 12 种'],[fmt(sum(T,'grass')),'地被面片 · 4 类'],[mib(sum(T,'size')+D.palette)+' MiB',D.layered?'地表 80 包 · 装饰 80 包 · 共享 1 包':'80 个地块包与 1 个共享包']].map(([v,l])=>'<div><strong>'+v+'</strong><span>'+l+'</span></div>').join('');
+function pick(r,k){region=r;tile=k;resetFilters();drawMap();render()}
+function drawMap(){
+ const m=$('#metric').value, val=t=>Array.isArray(t[m])?total(t[m]):t[m], lo=Math.min(...T.map(val)),hi=Math.max(...T.map(val));
+ const pretty=v=>m==='size'?mib(v)+' MiB':fmt(v);
+ $('#min').textContent=pretty(lo);$('#max').textContent=pretty(hi);$('#grid').replaceChildren();
+ for(let z=9;z>=0;z--)for(let x=0;x<8;x++){
+  const t=T.find(t=>t.key==='tile-'+x+'-'+z),b=document.createElement('button'),a=(val(t)-lo)/(hi-lo||1);
+  b.textContent=x+'-'+z;b.title=t.region+' '+t.key+' · '+pretty(val(t));b.setAttribute('aria-label',b.title);
+  b.setAttribute('aria-pressed',tile===t.key);b.onclick=()=>pick('',tile===t.key?'':t.key);
+  b.style.background='color-mix(in srgb,#145348 '+a*100+'%,#e5f0dc)';b.style.color=a>.56?'#fff':'#183d33';
+  if(region&&region!==t.region)b.style.opacity='.38';$('#grid').append(b)
+ }
+ $('#area tbody').replaceChildren();
+ for(const r of [D.regions[2],D.regions[3],D.regions[0],D.regions[1],'']){
+  const arr=T.filter(t=>!r||r===t.region), row=$('#area tbody').insertRow(),b=document.createElement('button');
+  b.textContent=r||'全图';b.onclick=()=>pick(r,'');if(r===region&&!tile)row.className='active';
+  row.insertCell().append(b);for(const k of ['trees','grass','near','size'])row.insertCell().textContent=k==='size'?mib(sum(arr,k)):fmt(sum(arr,k))
+ }
+ const arr=selected(),first=arr[0], peak=arr.reduce((a,b)=>a.near>b.near?a:b);
+ const line=(names,k)=>names.map((n,i)=>[n,total(arr.map(t=>t[k][i]))]).filter(x=>x[1]).map(([n,v])=>n+' '+fmt(v)).join('　');
+ $('#detail').innerHTML='<div class="bar"><h3>'+(tile?first.region+' · '+tile:(region||'全图')+' · '+arr.length+' 块')+'</h3><button id="allMap">查看全图</button></div>'+
+ '<div id="detailsub">'+(tile?'西南角 XZ ('+first.bounds.slice(0,2).join(', ')+') · '+first.bounds.slice(2).join(' × ')+' · '+first.assets+' 个内容文件 · '+mib(first.size)+' MiB'+(first.gate?' · 含门楼':''):'近景林木面数最高 '+peak.key+' · '+fmt(peak.near)+' 三角形')+'</div>'+
+ '<p><b>木本 '+fmt(sum(arr,'trees'))+'</b>　'+line(D.trees,'trees')+'</p><p><b>地被 '+fmt(sum(arr,'grass'))+'</b>　'+line(D.ground,'grass')+'</p><p><b>其中中景岸草 '+fmt(sum(arr,'bank'))+'</b>　'+line(D.ground,'bank')+'</p>'+
+ '<p>岩岸 '+fmt(sum(arr,'rocks'))+' 面 · 附加立石 '+fmt(sum(arr,'raised'))+' 面 · 近景林木 '+fmt(sum(arr,'near'))+' 面 · 远景林木 '+fmt(sum(arr,'far'))+' 面</p>'+
+ (D.layered?'<p>地表包 '+mib(sum(arr,'size')-sum(arr,'detail'))+' MiB · 装饰包 '+mib(sum(arr,'detail'))+' MiB</p>':'');
+ $('#allMap').onclick=()=>pick('','')
+}
+function selected(){return T.filter(t=>tile?t.key===tile:!region||t.region===region)}
+function render(){
+ const ids=new Set(selected().map(t=>t.key)),q=$('#query').value.trim().toLowerCase(),state=$('#state').value,cat=$('#category').value;
+ const inArea=f=>!region&&!tile||f.tiles.some(k=>ids.has(k));
+ $('#tabs').replaceChildren();tabs.forEach(([title,match],i)=>{
+  const b=document.createElement('button');b.textContent=title+' '+fmt(F.filter(match).length);b.className=i===range?'active':'';
+  b.onclick=()=>{region='';tile='';resetFilters();range=i;drawMap();render()};$('#tabs').append(b)
+ });
+ filtered=F.filter(f=>tabs[range][1](f)&&inArea(f)&&(!state||D.states[f.state]===state)&&(!cat||f.kind===cat)&&
+   (!q||[f.path,f.label,f.guid,f.sha,f.kind,f.rights,f.source,D.states[f.state],...f.tiles].join(' ').toLowerCase().includes(q)));
+ if($('#order').value==='size')filtered.sort((a,b)=>b.bytes-a.bytes);
+ if($('#order').value==='poly')filtered.sort((a,b)=>(Number(b.spec)||0)-(Number(a.spec)||0));
+ const count=filtered.length,pages=Math.max(1,Math.ceil(count/limit));
+ page=Math.min(page,pages-1);
+ $('#status').textContent=(tile||region||'全表')+' · '+fmt(count)+' 个文件 · 工程磁盘 '+mib(sum(filtered,'bytes'))+' MiB'+(tile||region?' · 含区块共享引用':'')+' · 点击文件名打开，展开可查看标识';
+ $('#files tbody').innerHTML=filtered.slice(page*limit,(page+1)*limit).map(f=>{
+  const n=label(f),path=f.path.slice(0,-n.length).replace('sanguo/Assets/Game/Content/','Content/');
+  return '<tr><td><b>'+fileLink(f.path,n)+'</b>'+(f.label?'<p>'+esc(f.label)+'</p>':'')+'<small>'+esc(path)+'</small><details><summary>GUID 与 SHA-256</summary><small>'+esc(f.guid||'Unity 外部文件')+'<br>'+esc(f.sha)+'</small></details></td>'+
+  '<td>'+D.states[f.state]+'<br><span class="note">'+esc(f.kind)+'</span></td>'+
+  '<td>'+(typeof f.spec==='number'?fmt(f.spec)+' 面':esc(f.spec||n.split('.').pop().toUpperCase()))+'<br><span class="note">'+(f.bytes<1048576?(f.bytes/1024).toFixed(1)+' KiB':mib(f.bytes)+' MiB')+'</span></td>'+
+  '<td><span class="tag '+(f.rights==='原型待核'?'warn':'')+'">'+esc(f.rights)+'</span>'+(f.duplicate?' <span class="tag">同组 '+f.duplicate+'</span>':'')+
+  (f.tiles.length?'<details><summary>'+f.tiles.length+' 块引用</summary>'+esc(f.tiles.join(' · '))+'</details>':'')+(f.instances?'<br>初始 × '+f.instances:'')+'</td>'+
+  '<td>'+fileLink(f.source,f.source.split('/').pop())+'</td></tr>'
+ }).join('')||'<tr><td colspan="5">没有匹配文件。可重置筛选或切换到全部。</td></tr>';
+ $('#page').textContent='第 '+(page+1)+' / '+pages+' 页';$('#prev').disabled=page===0;$('#next').disabled=page>=pages-1;$('#csv').disabled=!count
+}
+function csv(name,rows){
+ const text=rows.map(r=>r.map(x=>'"'+String(x??'').replace(/"/g,'""')+'"').join(',')).join('\r\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',text],{type:'text/csv;charset=utf-8'}));a.download=name+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
+}
+$('#csv').onclick=()=>csv('四境资产-'+(tile||region||tabs[range][0]),[['使用范围','分类','路径','GUID','SHA-256','字节','像素宽高或三角数','来源标记','制作或查证入口','引用地块','初始建筑实例数','同内容组','名称或品种'],...filtered.map(f=>[D.states[f.state],f.kind,f.path,f.guid,f.sha,f.bytes,f.spec,f.rights,f.source,f.tiles.join(' '),f.instances,f.duplicate,f.label])]);
+$('#tileCsv').onclick=()=>csv('四境地块清点',[['区块','地域','X','Z','宽','深','木本点位','地被面片','其中中景岸草','近景树三角数','远景树三角数','岩岸三角数','附加立石三角数','地块包合计字节','分层地表包字节','分层装饰包字节','依赖文件数','门楼',...D.trees,...D.ground],...T.map(t=>[t.key,t.region,...t.bounds,total(t.trees),total(t.grass),total(t.bank),t.near,t.far,t.rocks,t.raised,t.size,D.layered?t.size-t.detail:'',D.layered?t.detail:'',t.assets,t.gate?'有':'无',...t.trees,...t.grass])]);
+function resetFilters(){page=0;range=0;for(const id of ['#query','#category','#state','#order'])$(id).value=''}
+D.states.forEach(n=>$('#state').add(new Option(n,n)));[...new Set(F.map(f=>f.kind))].sort().forEach(n=>$('#category').add(new Option(n,n)));
+$('#prev').onclick=()=>{page--;render()};$('#next').onclick=()=>{page++;render()};
+$('#clear').onclick=()=>pick('','');$('#metric').onchange=drawMap;
+$('#query').oninput=()=>{page=0;render()};$('#order').onchange=()=>{page=0;render()};
+for(const id of ['#state','#category'])$(id).onchange=()=>{range=5;page=0;render()};
+$('#warning').textContent='主图有 '+F.filter(tabs[1][1]).length+' 个原型来源文件需要核对发行权限。内容相同的文件保留各自 GUID。未命中当前显示链的资源不可据此删除。';
+$('#footer').textContent='主图按 Content 路径去重。单独统计着色器包含文件、制作输入及相关目录。地块按烘焙结构推算，不能代替单帧性能。共享包 '+mib(D.palette)+' MiB。磁盘大小按工程文件计算，排除 .meta。';
+drawMap();render()
+</script></html>

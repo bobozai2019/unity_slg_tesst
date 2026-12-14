@@ -1,0 +1,22 @@
+/sanguo/[Ll]ibrary/
+/sanguo/[Tt]emp/
+/sanguo/[Oo]bj/
+/sanguo/[Ll]ogs/
+/sanguo/[Uu]ser[Ss]ettings/
+/sanguo/.vs/
+/sanguo/Assets/InitTestScene*.unity
+/sanguo/Assets/InitTestScene*.unity.meta
+*.csproj
+*.sln
+/sanguo/*.slnx
+/artifacts/
+/release/
+/.tmp/
+
+# Local junctions into the shared myaitool hub
+/.claude/skills/
+/.codex/skills/
+/.shared/knowledge/hub/
+
+__pycache__/
+*.py[cod]

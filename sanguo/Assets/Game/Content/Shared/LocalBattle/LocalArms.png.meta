@@ -1,0 +1,3250 @@
+fileFormatVersion: 2
+guid: 70c525a23bb96344fb4575d8bb968cf7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8457547062139003154
+    second: LocalArms_0
+  - first:
+      213: 8586041570737272981
+    second: LocalArms_1
+  - first:
+      213: 5459386218757094621
+    second: LocalArms_2
+  - first:
+      213: 1520803555935030328
+    second: LocalArms_3
+  - first:
+      213: 8220148729551431878
+    second: LocalArms_4
+  - first:
+      213: -8012577097448872089
+    second: LocalArms_5
+  - first:
+      213: 6004477595561726372
+    second: LocalArms_6
+  - first:
+      213: 4500085948067741673
+    second: LocalArms_7
+  - first:
+      213: 8107013314074881991
+    second: LocalArms_8
+  - first:
+      213: -6621033688930847549
+    second: LocalArms_9
+  - first:
+      213: -9136666009144094659
+    second: LocalArms_10
+  - first:
+      213: -1514499278438244276
+    second: LocalArms_11
+  - first:
+      213: -6787643328413897476
+    second: LocalArms_12
+  - first:
+      213: -1613244994189811153
+    second: LocalArms_13
+  - first:
+      213: 3103234185044408213
+    second: LocalArms_14
+  - first:
+      213: -8814738488865878631
+    second: LocalArms_15
+  - first:
+      213: -6388038237369565696
+    second: LocalArms_16
+  - first:
+      213: 565759608569370904
+    second: LocalArms_17
+  - first:
+      213: 9110820460063987718
+    second: LocalArms_18
+  - first:
+      213: -4466443287266801319
+    second: LocalArms_19
+  - first:
+      213: -8628234196292551086
+    second: LocalArms_20
+  - first:
+      213: 567534719070116257
+    second: LocalArms_21
+  - first:
+      213: 7164085279179890212
+    second: LocalArms_22
+  - first:
+      213: -1788400630255603689
+    second: LocalArms_23
+  - first:
+      213: 2766608643962225435
+    second: LocalArms_24
+  - first:
+      213: 1515351651207198845
+    second: LocalArms_25
+  - first:
+      213: 5152616086413310673
+    second: LocalArms_26
+  - first:
+      213: -6564126403906430027
+    second: LocalArms_27
+  - first:
+      213: 324233789573847452
+    second: LocalArms_28
+  - first:
+      213: -2322175196693571897
+    second: LocalArms_29
+  - first:
+      213: -7228424345752759344
+    second: LocalArms_30
+  - first:
+      213: -8786481955175777812
+    second: LocalArms_31
+  - first:
+      213: -5295030849663373730
+    second: LocalArms_32
+  - first:
+      213: 7837775162397621452
+    second: LocalArms_33
+  - first:
+      213: -5676803669804974251
+    second: LocalArms_34
+  - first:
+      213: -7813624495417660179
+    second: LocalArms_35
+  - first:
+      213: 3447380498270517223
+    second: LocalArms_36
+  - first:
+      213: 9144021755354672719
+    second: LocalArms_37
+  - first:
+      213: 8645640207900136460
+    second: LocalArms_38
+  - first:
+      213: -58527429897060738
+    second: LocalArms_39
+  - first:
+      213: 4050571137875084962
+    second: LocalArms_40
+  - first:
+      213: 8052382618580431281
+    second: LocalArms_41
+  - first:
+      213: -1201179970570856592
+    second: LocalArms_42
+  - first:
+      213: 3748288125069430022
+    second: LocalArms_43
+  - first:
+      213: 6760176642911700350
+    second: LocalArms_44
+  - first:
+      213: -3975586445528373324
+    second: LocalArms_45
+  - first:
+      213: 6426135399141994141
+    second: LocalArms_46
+  - first:
+      213: -7840008657318129012
+    second: LocalArms_47
+  - first:
+      213: 1016487007133969073
+    second: LocalArms_48
+  - first:
+      213: 2713350711386091702
+    second: LocalArms_49
+  - first:
+      213: 8492978327119282570
+    second: LocalArms_50
+  - first:
+      213: -5313190765861864551
+    second: LocalArms_51
+  - first:
+      213: -4528648605340144164
+    second: LocalArms_52
+  - first:
+      213: -767973140766129229
+    second: LocalArms_53
+  - first:
+      213: 1438233453654577683
+    second: LocalArms_54
+  - first:
+      213: -6378158782415782252
+    second: LocalArms_55
+  - first:
+      213: -5017783379584995875
+    second: LocalArms_56
+  - first:
+      213: 5475531475625305013
+    second: LocalArms_57
+  - first:
+      213: -7291028076293239554
+    second: LocalArms_58
+  - first:
+      213: 5033980222917295968
+    second: LocalArms_59
+  - first:
+      213: -2639286839062842775
+    second: LocalArms_60
+  - first:
+      213: -5893681143114029501
+    second: LocalArms_61
+  - first:
+      213: 2968331622544011177
+    second: LocalArms_62
+  - first:
+      213: -2832661709721173216
+    second: LocalArms_63
+  - first:
+      213: -3559928341241089181
+    second: LocalArms_64
+  - first:
+      213: -992178339373934560
+    second: LocalArms_65
+  - first:
+      213: -5384760649703969019
+    second: LocalArms_66
+  - first:
+      213: -1844729939043801023
+    second: LocalArms_67
+  - first:
+      213: 5572367476148477682
+    second: LocalArms_68
+  - first:
+      213: -6117534212984759692
+    second: LocalArms_69
+  - first:
+      213: 1502230054394846294
+    second: LocalArms_70
+  - first:
+      213: 3475868014633180866
+    second: LocalArms_71
+  - first:
+      213: 1948394789807883928
+    second: LocalArms_72
+  - first:
+      213: -4494302862711623247
+    second: LocalArms_73
+  - first:
+      213: -7567628919894579672
+    second: LocalArms_74
+  - first:
+      213: 7112083932856932971
+    second: LocalArms_75
+  - first:
+      213: 6152216682490150800
+    second: LocalArms_76
+  - first:
+      213: -6656627328456292169
+    second: LocalArms_77
+  - first:
+      213: -939636126497730426
+    second: LocalArms_78
+  - first:
+      213: -1643020971121031445
+    second: LocalArms_79
+  - first:
+      213: -5487472954621973244
+    second: LocalArms_80
+  - first:
+      213: 5514157288878109243
+    second: LocalArms_81
+  - first:
+      213: 5205037054884001364
+    second: LocalArms_82
+  - first:
+      213: 1209467426050971756
+    second: LocalArms_83
+  - first:
+      213: 4968434255240522367
+    second: LocalArms_84
+  - first:
+      213: 6257379631768375278
+    second: LocalArms_85
+  - first:
+      213: -9196415799196924669
+    second: LocalArms_86
+  - first:
+      213: -4327956438848443410
+    second: LocalArms_87
+  - first:
+      213: -5847055608774325069
+    second: LocalArms_88
+  - first:
+      213: 5727166035167508686
+    second: LocalArms_89
+  - first:
+      213: 235570158093607472
+    second: LocalArms_90
+  - first:
+      213: -6837482516570554725
+    second: LocalArms_91
+  - first:
+      213: 1378541027200356096
+    second: LocalArms_92
+  - first:
+      213: 4838614958883823902
+    second: LocalArms_93
+  - first:
+      213: -8874842380562384208
+    second: LocalArms_94
+  - first:
+      213: 4313943514903959961
+    second: LocalArms_95
+  - first:
+      213: 3741680669793857070
+    second: LocalArms_96
+  - first:
+      213: 7961502169970147112
+    second: LocalArms_97
+  - first:
+      213: -7864246018737935402
+    second: LocalArms_98
+  - first:
+      213: 6588175233032392278
+    second: LocalArms_99
+  - first:
+      213: -1771465324257488961
+    second: LocalArms_100
+  - first:
+      213: -3454536738312191245
+    second: LocalArms_101
+  - first:
+      213: -2403167656674816553
+    second: LocalArms_102
+  - first:
+      213: -7526630957526096835
+    second: LocalArms_103
+  - first:
+      213: -3370904123755167974
+    second: LocalArms_104
+  - first:
+      213: 3648291148614687817
+    second: LocalArms_105
+  - first:
+      213: 8994678801576003689
+    second: LocalArms_106
+  - first:
+      213: 7635723070071993037
+    second: LocalArms_107
+  - first:
+      213: -122284789099445460
+    second: LocalArms_108
+  - first:
+      213: 2268208224028985406
+    second: LocalArms_109
+  - first:
+      213: 4013747459308968746
+    second: LocalArms_110
+  - first:
+      213: -2879867744450713906
+    second: LocalArms_111
+  - first:
+      213: -9046070162470705032
+    second: LocalArms_112
+  - first:
+      213: 301600091490036591
+    second: LocalArms_113
+  - first:
+      213: 3754688005016475656
+    second: LocalArms_114
+  - first:
+      213: 1111985486206805580
+    second: LocalArms_115
+  - first:
+      213: 8070748809644824241
+    second: LocalArms_116
+  - first:
+      213: 7702759743589008882
+    second: LocalArms_117
+  - first:
+      213: -917682977967840531
+    second: LocalArms_118
+  - first:
+      213: 3409858485038470645
+    second: LocalArms_119
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LocalArms_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2
+        width: 39
+        height: 63
+      alignment: 9
+      pivot: {x: 0.51282051, y: 0.07936508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 211a1f53e3e3f5570800000000000000
+      internalID: 8457547062139003154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_1
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 2
+        width: 39
+        height: 62
+      alignment: 9
+      pivot: {x: 0.51282051, y: 0.08064516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 598388a515fb72770800000000000000
+      internalID: 8586041570737272981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_2
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 2
+        width: 39
+        height: 62
+      alignment: 9
+      pivot: {x: 0.51282051, y: 0.08064516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddcfda447d2a3cb40800000000000000
+      internalID: 5459386218757094621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_3
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 2
+        width: 39
+        height: 62
+      alignment: 9
+      pivot: {x: 0.51282051, y: 0.08064516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c88acc6cafa1510800000000000000
+      internalID: 1520803555935030328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_4
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 2
+        width: 39
+        height: 61
+      alignment: 9
+      pivot: {x: 0.51282051, y: 0.08196721}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c8aac1a7b5d31270800000000000000
+      internalID: 8220148729551431878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_5
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 2
+        width: 39
+        height: 62
+      alignment: 9
+      pivot: {x: 0.51282051, y: 0.08064516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7672123159b9dc090800000000000000
+      internalID: -8012577097448872089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_6
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 2
+        width: 39
+        height: 62
+      alignment: 9
+      pivot: {x: 0.51282051, y: 0.08064516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a19f316f80345350800000000000000
+      internalID: 6004477595561726372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_7
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 2
+        width: 39
+        height: 62
+      alignment: 9
+      pivot: {x: 0.51282051, y: 0.08064516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9effd49c354837e30800000000000000
+      internalID: 4500085948067741673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_8
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 2
+        width: 34
+        height: 64
+      alignment: 9
+      pivot: {x: 0.67647059, y: 0.07812500}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cfabc608a5e18070800000000000000
+      internalID: 8107013314074881991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_9
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 2
+        width: 34
+        height: 63
+      alignment: 9
+      pivot: {x: 0.67647059, y: 0.07936508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4f16d80fc5d14a0800000000000000
+      internalID: -6621033688930847549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_10
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 2
+        width: 34
+        height: 63
+      alignment: 9
+      pivot: {x: 0.67647059, y: 0.07936508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d30949d3caa043180800000000000000
+      internalID: -9136666009144094659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_11
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 95
+        width: 34
+        height: 63
+      alignment: 9
+      pivot: {x: 0.67647059, y: 0.07936508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c406a103eea6bfae0800000000000000
+      internalID: -1514499278438244276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_12
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 95
+        width: 34
+        height: 62
+      alignment: 9
+      pivot: {x: 0.67647059, y: 0.08064516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfce6d3fa527dc1a0800000000000000
+      internalID: -6787643328413897476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_13
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 95
+        width: 34
+        height: 63
+      alignment: 9
+      pivot: {x: 0.67647059, y: 0.07936508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22a3a1a93a9c99e0800000000000000
+      internalID: -1613244994189811153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_14
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 95
+        width: 34
+        height: 63
+      alignment: 9
+      pivot: {x: 0.67647059, y: 0.07936508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597bb66bc07e01b20800000000000000
+      internalID: 3103234185044408213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_15
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 95
+        width: 34
+        height: 63
+      alignment: 9
+      pivot: {x: 0.67647059, y: 0.07936508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d8f2ffb02cba580800000000000000
+      internalID: -8814738488865878631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_16
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 95
+        width: 28
+        height: 63
+      alignment: 9
+      pivot: {x: 0.75000000, y: 0.07936508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e79f181112957a0800000000000000
+      internalID: -6388038237369565696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_17
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 95
+        width: 28
+        height: 63
+      alignment: 9
+      pivot: {x: 0.75000000, y: 0.07936508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8199a01dd5bf9d700800000000000000
+      internalID: 565759608569370904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_18
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 95
+        width: 28
+        height: 62
+      alignment: 9
+      pivot: {x: 0.75000000, y: 0.08064516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 608997eefe2207e70800000000000000
+      internalID: 9110820460063987718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_19
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 95
+        width: 28
+        height: 62
+      alignment: 9
+      pivot: {x: 0.75000000, y: 0.08064516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 959c8059e710402c0800000000000000
+      internalID: -4466443287266801319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_20
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 95
+        width: 28
+        height: 62
+      alignment: 9
+      pivot: {x: 0.75000000, y: 0.08064516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25eba1b76ba524880800000000000000
+      internalID: -8628234196292551086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_21
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 95
+        width: 28
+        height: 62
+      alignment: 9
+      pivot: {x: 0.75000000, y: 0.08064516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a910efe1d940e700800000000000000
+      internalID: 567534719070116257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_22
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 188
+        width: 28
+        height: 62
+      alignment: 9
+      pivot: {x: 0.75000000, y: 0.08064516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e5f1eba91fb6360800000000000000
+      internalID: 7164085279179890212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_23
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 188
+        width: 28
+        height: 63
+      alignment: 9
+      pivot: {x: 0.75000000, y: 0.07936508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 710b7852a135e27e0800000000000000
+      internalID: -1788400630255603689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_24
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 188
+        width: 38
+        height: 62
+      alignment: 9
+      pivot: {x: 0.71052632, y: 0.06451613}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b13c4ef47e7f46620800000000000000
+      internalID: 2766608643962225435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_25
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 188
+        width: 38
+        height: 62
+      alignment: 9
+      pivot: {x: 0.71052632, y: 0.06451613}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d78b1005c4c970510800000000000000
+      internalID: 1515351651207198845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_26
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 188
+        width: 38
+        height: 62
+      alignment: 9
+      pivot: {x: 0.71052632, y: 0.06451613}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1daf0a6e705c18740800000000000000
+      internalID: 5152616086413310673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_27
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 188
+        width: 38
+        height: 61
+      alignment: 9
+      pivot: {x: 0.71052632, y: 0.06557377}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bb156a50d987e4a0800000000000000
+      internalID: -6564126403906430027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_28
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 188
+        width: 38
+        height: 61
+      alignment: 9
+      pivot: {x: 0.71052632, y: 0.06557377}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c995abbe9e8ef7400800000000000000
+      internalID: 324233789573847452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_29
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 188
+        width: 38
+        height: 61
+      alignment: 9
+      pivot: {x: 0.71052632, y: 0.06557377}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c65bd646f9f5cfd0800000000000000
+      internalID: -2322175196693571897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_30
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 188
+        width: 38
+        height: 62
+      alignment: 9
+      pivot: {x: 0.71052632, y: 0.06451613}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d31f99fa5a7fab90800000000000000
+      internalID: -7228424345752759344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_31
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 188
+        width: 38
+        height: 62
+      alignment: 9
+      pivot: {x: 0.71052632, y: 0.06451613}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce93e5ce635201680800000000000000
+      internalID: -8786481955175777812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_32
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 188
+        width: 39
+        height: 64
+      alignment: 9
+      pivot: {x: 0.48717949, y: 0.09375000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e641b1f754486b0800000000000000
+      internalID: -5295030849663373730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_33
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 281
+        width: 39
+        height: 64
+      alignment: 9
+      pivot: {x: 0.48717949, y: 0.09375000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cccf610ebfe55cc60800000000000000
+      internalID: 7837775162397621452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_34
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 281
+        width: 39
+        height: 64
+      alignment: 9
+      pivot: {x: 0.48717949, y: 0.09375000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ff3a9a321f731b0800000000000000
+      internalID: -5676803669804974251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_35
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 281
+        width: 39
+        height: 63
+      alignment: 9
+      pivot: {x: 0.48717949, y: 0.09523810}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dece6567bed609390800000000000000
+      internalID: -7813624495417660179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_36
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 281
+        width: 39
+        height: 63
+      alignment: 9
+      pivot: {x: 0.48717949, y: 0.09523810}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7f5055c4e87df20800000000000000
+      internalID: 3447380498270517223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_37
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 281
+        width: 39
+        height: 63
+      alignment: 9
+      pivot: {x: 0.48717949, y: 0.09523810}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4eeb52e65716ee70800000000000000
+      internalID: 9144021755354672719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_38
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 281
+        width: 39
+        height: 64
+      alignment: 9
+      pivot: {x: 0.48717949, y: 0.09375000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c04d8b766fb7bf770800000000000000
+      internalID: 8645640207900136460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_39
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 281
+        width: 39
+        height: 64
+      alignment: 9
+      pivot: {x: 0.48717949, y: 0.09375000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e7e53dc91103ff0800000000000000
+      internalID: -58527429897060738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_40
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 281
+        width: 39
+        height: 63
+      alignment: 9
+      pivot: {x: 0.51282051, y: 0.07936508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a68e723df4863830800000000000000
+      internalID: 4050571137875084962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_41
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 281
+        width: 39
+        height: 68
+      alignment: 9
+      pivot: {x: 0.51282051, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b13408045fcfbf60800000000000000
+      internalID: 8052382618580431281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_42
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 281
+        width: 39
+        height: 69
+      alignment: 9
+      pivot: {x: 0.51282051, y: 0.13043478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0775fce4e2d845fe0800000000000000
+      internalID: -1201179970570856592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_43
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 281
+        width: 39
+        height: 64
+      alignment: 9
+      pivot: {x: 0.51282051, y: 0.06250000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d0492c038940430800000000000000
+      internalID: 3748288125069430022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_44
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 374
+        width: 39
+        height: 59
+      alignment: 9
+      pivot: {x: 0.51282051, y: 0.01694915}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7505abf6d8f0dd50800000000000000
+      internalID: 6760176642911700350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_45
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 374
+        width: 39
+        height: 65
+      alignment: 9
+      pivot: {x: 0.51282051, y: 0.07692308}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b76c6cf031e3d8c0800000000000000
+      internalID: -3975586445528373324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_46
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 374
+        width: 39
+        height: 65
+      alignment: 9
+      pivot: {x: 0.51282051, y: 0.09230769}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9eeb6039183e2950800000000000000
+      internalID: 6426135399141994141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_47
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 374
+        width: 39
+        height: 61
+      alignment: 9
+      pivot: {x: 0.51282051, y: 0.01639344}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82d0901aa1b23390800000000000000
+      internalID: -7840008657318129012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_48
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 374
+        width: 34
+        height: 65
+      alignment: 9
+      pivot: {x: 0.67647059, y: 0.07692308}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba25032c894b1e00800000000000000
+      internalID: 1016487007133969073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_49
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 374
+        width: 31
+        height: 70
+      alignment: 9
+      pivot: {x: 0.74193548, y: 0.11428571}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0b8379812c7a520800000000000000
+      internalID: 2713350711386091702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_50
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 374
+        width: 33
+        height: 71
+      alignment: 9
+      pivot: {x: 0.69696970, y: 0.12676056}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8149017ace1dd570800000000000000
+      internalID: 8492978327119282570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_51
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 374
+        width: 31
+        height: 66
+      alignment: 9
+      pivot: {x: 0.74193548, y: 0.06060606}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99bfae02621c346b0800000000000000
+      internalID: -5313190765861864551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_52
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 374
+        width: 34
+        height: 60
+      alignment: 9
+      pivot: {x: 0.67647059, y: 0.00000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdde12656120721c0800000000000000
+      internalID: -4528648605340144164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_53
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 374
+        width: 39
+        height: 62
+      alignment: 9
+      pivot: {x: 0.74358974, y: 0.04838710}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b308935f7c9755f0800000000000000
+      internalID: -767973140766129229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_54
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 374
+        width: 42
+        height: 62
+      alignment: 9
+      pivot: {x: 0.73809524, y: 0.04838710}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3121a2db4b1a5f310800000000000000
+      internalID: 1438233453654577683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_55
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 467
+        width: 39
+        height: 62
+      alignment: 9
+      pivot: {x: 0.74358974, y: 0.04838710}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49eb11d516a3c77a0800000000000000
+      internalID: -6378158782415782252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_56
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 467
+        width: 28
+        height: 64
+      alignment: 9
+      pivot: {x: 0.75000000, y: 0.07812500}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddd2af30a904d5ab0800000000000000
+      internalID: -5017783379584995875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_57
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 467
+        width: 43
+        height: 63
+      alignment: 9
+      pivot: {x: 0.67441860, y: 0.07936508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3ed11dddefcfb40800000000000000
+      internalID: 5475531475625305013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_58
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 467
+        width: 49
+        height: 62
+      alignment: 9
+      pivot: {x: 0.65306122, y: 0.08064516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc4429189011da90800000000000000
+      internalID: -7291028076293239554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_59
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 467
+        width: 43
+        height: 59
+      alignment: 9
+      pivot: {x: 0.67441860, y: 0.01694915}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06fb351775a4cd540800000000000000
+      internalID: 5033980222917295968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_60
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 467
+        width: 28
+        height: 60
+      alignment: 9
+      pivot: {x: 0.75000000, y: 0.01666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962bb497a9e5f5bd0800000000000000
+      internalID: -2639286839062842775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_61
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 467
+        width: 30
+        height: 59
+      alignment: 9
+      pivot: {x: 0.76666667, y: 0.01694915}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3462545f930753ea0800000000000000
+      internalID: -5893681143114029501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_62
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 467
+        width: 37
+        height: 62
+      alignment: 9
+      pivot: {x: 0.72972973, y: 0.08064516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af6b4142e1a13920800000000000000
+      internalID: 2968331622544011177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_63
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 467
+        width: 30
+        height: 63
+      alignment: 9
+      pivot: {x: 0.76666667, y: 0.07936508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 023083fde2d50b8d0800000000000000
+      internalID: -2832661709721173216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_64
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 467
+        width: 38
+        height: 63
+      alignment: 9
+      pivot: {x: 0.71052632, y: 0.06349206}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 363ba72f808989ec0800000000000000
+      internalID: -3559928341241089181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_65
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 467
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.70212766, y: 0.03389831}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02897cf9e031b32f0800000000000000
+      internalID: -992178339373934560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_66
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 560
+        width: 51
+        height: 63
+      alignment: 9
+      pivot: {x: 0.68627451, y: 0.11111111}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50fa4e108bc7545b0800000000000000
+      internalID: -5384760649703969019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_67
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 560
+        width: 47
+        height: 63
+      alignment: 9
+      pivot: {x: 0.70212766, y: 0.09523810}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14824cce4e33666e0800000000000000
+      internalID: -1844729939043801023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_68
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 560
+        width: 38
+        height: 62
+      alignment: 9
+      pivot: {x: 0.71052632, y: 0.04838710}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fe15c522b6055d40800000000000000
+      internalID: 5572367476148477682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_69
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 560
+        width: 35
+        height: 59
+      alignment: 9
+      pivot: {x: 0.77142857, y: 0.03389831}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a9ebd9b072a1ba0800000000000000
+      internalID: -6117534212984759692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_70
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 560
+        width: 34
+        height: 63
+      alignment: 9
+      pivot: {x: 0.79411765, y: 0.11111111}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65cde1b764ef8d410800000000000000
+      internalID: 1502230054394846294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_71
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 560
+        width: 35
+        height: 63
+      alignment: 9
+      pivot: {x: 0.77142857, y: 0.09523810}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ce5a5a1b83cc3030800000000000000
+      internalID: 3475868014633180866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_72
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 560
+        width: 39
+        height: 61
+      alignment: 9
+      pivot: {x: 0.48717949, y: 0.03278689}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89688b00db61a0b10800000000000000
+      internalID: 1948394789807883928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_73
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 560
+        width: 39
+        height: 62
+      alignment: 9
+      pivot: {x: 0.48717949, y: 0.08064516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b17d03bb5701a1c0800000000000000
+      internalID: -4494302862711623247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_74
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 560
+        width: 39
+        height: 65
+      alignment: 9
+      pivot: {x: 0.48717949, y: 0.15384615}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 826e5b5a7916af690800000000000000
+      internalID: -7567628919894579672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_75
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 560
+        width: 39
+        height: 66
+      alignment: 9
+      pivot: {x: 0.48717949, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a53bec7a233b260800000000000000
+      internalID: 7112083932856932971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_76
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 560
+        width: 39
+        height: 65
+      alignment: 9
+      pivot: {x: 0.48717949, y: 0.09230769}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09fbe051a70116550800000000000000
+      internalID: 6152216682490150800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_77
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 653
+        width: 39
+        height: 59
+      alignment: 9
+      pivot: {x: 0.48717949, y: 0.03389831}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8843d86b8ee93a0800000000000000
+      internalID: -6656627328456292169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_78
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 653
+        width: 39
+        height: 62
+      alignment: 9
+      pivot: {x: 0.48717949, y: 0.11290323}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6809afddbedb5f2f0800000000000000
+      internalID: -939636126497730426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_79
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 653
+        width: 39
+        height: 63
+      alignment: 9
+      pivot: {x: 0.48717949, y: 0.09523810}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be640d1c121d239e0800000000000000
+      internalID: -1643020971121031445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_80
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 653
+        width: 62
+        height: 63
+      alignment: 9
+      pivot: {x: 0.32258065, y: 0.07936508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40da131fb6498d3b0800000000000000
+      internalID: -5487472954621973244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_81
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 653
+        width: 54
+        height: 63
+      alignment: 9
+      pivot: {x: 0.35185185, y: 0.07936508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b32f537c6d8368c40800000000000000
+      internalID: 5514157288878109243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_82
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 653
+        width: 47
+        height: 64
+      alignment: 9
+      pivot: {x: 0.38297872, y: 0.07812500}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4563b1bbf910c3840800000000000000
+      internalID: 5205037054884001364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_83
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 653
+        width: 35
+        height: 65
+      alignment: 9
+      pivot: {x: 0.48571429, y: 0.07692308}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c689c294734e8c010800000000000000
+      internalID: 1209467426050971756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_84
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 653
+        width: 33
+        height: 71
+      alignment: 9
+      pivot: {x: 0.51515152, y: 0.07042254}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a6e7991ac63f440800000000000000
+      internalID: 4968434255240522367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_85
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 653
+        width: 33
+        height: 68
+      alignment: 9
+      pivot: {x: 0.51515152, y: 0.07352941}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef81504f9da6d650800000000000000
+      internalID: 6257379631768375278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_86
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 653
+        width: 36
+        height: 63
+      alignment: 9
+      pivot: {x: 0.52777778, y: 0.07936508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 305c31a2e84cf5080800000000000000
+      internalID: -9196415799196924669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_87
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 653
+        width: 48
+        height: 63
+      alignment: 9
+      pivot: {x: 0.41666667, y: 0.07936508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eebe213ac8200f3c0800000000000000
+      internalID: -4327956438848443410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_88
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 746
+        width: 65
+        height: 63
+      alignment: 9
+      pivot: {x: 0.36923077, y: 0.07936508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc0d0127e51bdea0800000000000000
+      internalID: -5847055608774325069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_89
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 746
+        width: 56
+        height: 63
+      alignment: 9
+      pivot: {x: 0.48214286, y: 0.07936508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec877d74a2bfa7f40800000000000000
+      internalID: 5727166035167508686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_90
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 746
+        width: 48
+        height: 67
+      alignment: 9
+      pivot: {x: 0.64583333, y: 0.08955224}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0322ad88fc9e44300800000000000000
+      internalID: 235570158093607472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_91
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 746
+        width: 39
+        height: 67
+      alignment: 9
+      pivot: {x: 0.84615385, y: 0.08955224}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e3ed1b0e16c11a0800000000000000
+      internalID: -6837482516570554725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_92
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 746
+        width: 39
+        height: 66
+      alignment: 9
+      pivot: {x: 0.84615385, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f449aa2cf812310800000000000000
+      internalID: 1378541027200356096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_93
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 746
+        width: 40
+        height: 65
+      alignment: 9
+      pivot: {x: 0.85000000, y: 0.09230769}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1169254ba6362340800000000000000
+      internalID: 4838614958883823902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_94
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 746
+        width: 35
+        height: 63
+      alignment: 9
+      pivot: {x: 0.74285714, y: 0.07936508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba3ff430e936d480800000000000000
+      internalID: -8874842380562384208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_95
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 746
+        width: 42
+        height: 63
+      alignment: 9
+      pivot: {x: 0.57142857, y: 0.07936508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99953f245c43edb30800000000000000
+      internalID: 4313943514903959961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_96
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 746
+        width: 33
+        height: 72
+      alignment: 9
+      pivot: {x: 0.48484848, y: 0.06944444}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e2202bebe1de330800000000000000
+      internalID: 3741680669793857070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_97
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 746
+        width: 29
+        height: 69
+      alignment: 9
+      pivot: {x: 0.75862069, y: 0.07246377}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f729faa00fc7e60800000000000000
+      internalID: 7961502169970147112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_98
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 746
+        width: 36
+        height: 67
+      alignment: 9
+      pivot: {x: 0.80555556, y: 0.07462687}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db68da99e59cd290800000000000000
+      internalID: -7864246018737935402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_99
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 839
+        width: 40
+        height: 62
+      alignment: 9
+      pivot: {x: 0.82500000, y: 0.08064516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e0ce20876ed6b50800000000000000
+      internalID: 6588175233032392278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_100
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 839
+        width: 51
+        height: 62
+      alignment: 9
+      pivot: {x: 0.86274510, y: 0.08064516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbfc5b75cad7a67e0800000000000000
+      internalID: -1771465324257488961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_101
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 839
+        width: 51
+        height: 62
+      alignment: 9
+      pivot: {x: 0.86274510, y: 0.08064516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f28d51b3250f00d0800000000000000
+      internalID: -3454536738312191245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_102
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 839
+        width: 30
+        height: 62
+      alignment: 9
+      pivot: {x: 0.76666667, y: 0.08064516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dd8030bfbb36aed0800000000000000
+      internalID: -2403167656674816553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_103
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 839
+        width: 24
+        height: 63
+      alignment: 9
+      pivot: {x: 0.70833333, y: 0.07936508}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d34e23d95090c8790800000000000000
+      internalID: -7526630957526096835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_104
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 839
+        width: 31
+        height: 70
+      alignment: 9
+      pivot: {x: 0.64516129, y: 0.05714286}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f7cab2f842831d0800000000000000
+      internalID: -3370904123755167974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_105
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 839
+        width: 32
+        height: 65
+      alignment: 9
+      pivot: {x: 0.68750000, y: 0.06153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c516e587551a230800000000000000
+      internalID: 3648291148614687817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_106
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 839
+        width: 36
+        height: 60
+      alignment: 9
+      pivot: {x: 0.72222222, y: 0.06666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9688ca4d6b483dc70800000000000000
+      internalID: 8994678801576003689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_107
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 839
+        width: 39
+        height: 59
+      alignment: 9
+      pivot: {x: 0.74358974, y: 0.06779661}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc275ea2da987f960800000000000000
+      internalID: 7635723070071993037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_108
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 839
+        width: 42
+        height: 58
+      alignment: 9
+      pivot: {x: 0.76190476, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c234b48d1ae8d4ef0800000000000000
+      internalID: -122284789099445460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_109
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 839
+        width: 40
+        height: 59
+      alignment: 9
+      pivot: {x: 0.75000000, y: 0.06779661}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e380eddbc5b4a7f10800000000000000
+      internalID: 2268208224028985406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_110
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 932
+        width: 35
+        height: 61
+      alignment: 9
+      pivot: {x: 0.71428571, y: 0.06557377}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2bdc3a6c02b3b730800000000000000
+      internalID: 4013747459308968746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_111
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 932
+        width: 32
+        height: 62
+      alignment: 9
+      pivot: {x: 0.68750000, y: 0.06451613}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6e8eb6b87a808d0800000000000000
+      internalID: -2879867744450713906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_112
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 932
+        width: 62
+        height: 64
+      alignment: 9
+      pivot: {x: 0.67741935, y: 0.09375000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8786ca88d17e57280800000000000000
+      internalID: -9046070162470705032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_113
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 932
+        width: 54
+        height: 63
+      alignment: 9
+      pivot: {x: 0.64814815, y: 0.09523810}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b2d7d6faf7f2400800000000000000
+      internalID: 301600091490036591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_114
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 932
+        width: 47
+        height: 61
+      alignment: 9
+      pivot: {x: 0.61702128, y: 0.09836066}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8085d6de8d45b1430800000000000000
+      internalID: 3754688005016475656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_115
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 932
+        width: 35
+        height: 60
+      alignment: 9
+      pivot: {x: 0.51428571, y: 0.10000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c462fbc78e09e6f00800000000000000
+      internalID: 1111985486206805580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_116
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 932
+        width: 33
+        height: 59
+      alignment: 9
+      pivot: {x: 0.48484848, y: 0.10169492}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b6594e184f010070800000000000000
+      internalID: 8070748809644824241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_117
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 932
+        width: 33
+        height: 60
+      alignment: 9
+      pivot: {x: 0.48484848, y: 0.10000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f54dc20d23b5ea60800000000000000
+      internalID: 7702759743589008882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_118
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 932
+        width: 36
+        height: 62
+      alignment: 9
+      pivot: {x: 0.47222222, y: 0.09677419}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de2edc1913cb343f0800000000000000
+      internalID: -917682977967840531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LocalArms_119
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 932
+        width: 47
+        height: 64
+      alignment: 9
+      pivot: {x: 0.57446809, y: 0.09375000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f5d117d930425f20800000000000000
+      internalID: 3409858485038470645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LocalArms_0: 8457547062139003154
+      LocalArms_1: 8586041570737272981
+      LocalArms_10: -9136666009144094659
+      LocalArms_100: -1771465324257488961
+      LocalArms_101: -3454536738312191245
+      LocalArms_102: -2403167656674816553
+      LocalArms_103: -7526630957526096835
+      LocalArms_104: -3370904123755167974
+      LocalArms_105: 3648291148614687817
+      LocalArms_106: 8994678801576003689
+      LocalArms_107: 7635723070071993037
+      LocalArms_108: -122284789099445460
+      LocalArms_109: 2268208224028985406
+      LocalArms_11: -1514499278438244276
+      LocalArms_110: 4013747459308968746
+      LocalArms_111: -2879867744450713906
+      LocalArms_112: -9046070162470705032
+      LocalArms_113: 301600091490036591
+      LocalArms_114: 3754688005016475656
+      LocalArms_115: 1111985486206805580
+      LocalArms_116: 8070748809644824241
+      LocalArms_117: 7702759743589008882
+      LocalArms_118: -917682977967840531
+      LocalArms_119: 3409858485038470645
+      LocalArms_12: -6787643328413897476
+      LocalArms_13: -1613244994189811153
+      LocalArms_14: 3103234185044408213
+      LocalArms_15: -8814738488865878631
+      LocalArms_16: -6388038237369565696
+      LocalArms_17: 565759608569370904
+      LocalArms_18: 9110820460063987718
+      LocalArms_19: -4466443287266801319
+      LocalArms_2: 5459386218757094621
+      LocalArms_20: -8628234196292551086
+      LocalArms_21: 567534719070116257
+      LocalArms_22: 7164085279179890212
+      LocalArms_23: -1788400630255603689
+      LocalArms_24: 2766608643962225435
+      LocalArms_25: 1515351651207198845
+      LocalArms_26: 5152616086413310673
+      LocalArms_27: -6564126403906430027
+      LocalArms_28: 324233789573847452
+      LocalArms_29: -2322175196693571897
+      LocalArms_3: 1520803555935030328
+      LocalArms_30: -7228424345752759344
+      LocalArms_31: -8786481955175777812
+      LocalArms_32: -5295030849663373730
+      LocalArms_33: 7837775162397621452
+      LocalArms_34: -5676803669804974251
+      LocalArms_35: -7813624495417660179
+      LocalArms_36: 3447380498270517223
+      LocalArms_37: 9144021755354672719
+      LocalArms_38: 8645640207900136460
+      LocalArms_39: -58527429897060738
+      LocalArms_4: 8220148729551431878
+      LocalArms_40: 4050571137875084962
+      LocalArms_41: 8052382618580431281
+      LocalArms_42: -1201179970570856592
+      LocalArms_43: 3748288125069430022
+      LocalArms_44: 6760176642911700350
+      LocalArms_45: -3975586445528373324
+      LocalArms_46: 6426135399141994141
+      LocalArms_47: -7840008657318129012
+      LocalArms_48: 1016487007133969073
+      LocalArms_49: 2713350711386091702
+      LocalArms_5: -8012577097448872089
+      LocalArms_50: 8492978327119282570
+      LocalArms_51: -5313190765861864551
+      LocalArms_52: -4528648605340144164
+      LocalArms_53: -767973140766129229
+      LocalArms_54: 1438233453654577683
+      LocalArms_55: -6378158782415782252
+      LocalArms_56: -5017783379584995875
+      LocalArms_57: 5475531475625305013
+      LocalArms_58: -7291028076293239554
+      LocalArms_59: 5033980222917295968
+      LocalArms_6: 6004477595561726372
+      LocalArms_60: -2639286839062842775
+      LocalArms_61: -5893681143114029501
+      LocalArms_62: 2968331622544011177
+      LocalArms_63: -2832661709721173216
+      LocalArms_64: -3559928341241089181
+      LocalArms_65: -992178339373934560
+      LocalArms_66: -5384760649703969019
+      LocalArms_67: -1844729939043801023
+      LocalArms_68: 5572367476148477682
+      LocalArms_69: -6117534212984759692
+      LocalArms_7: 4500085948067741673
+      LocalArms_70: 1502230054394846294
+      LocalArms_71: 3475868014633180866
+      LocalArms_72: 1948394789807883928
+      LocalArms_73: -4494302862711623247
+      LocalArms_74: -7567628919894579672
+      LocalArms_75: 7112083932856932971
+      LocalArms_76: 6152216682490150800
+      LocalArms_77: -6656627328456292169
+      LocalArms_78: -939636126497730426
+      LocalArms_79: -1643020971121031445
+      LocalArms_8: 8107013314074881991
+      LocalArms_80: -5487472954621973244
+      LocalArms_81: 5514157288878109243
+      LocalArms_82: 5205037054884001364
+      LocalArms_83: 1209467426050971756
+      LocalArms_84: 4968434255240522367
+      LocalArms_85: 6257379631768375278
+      LocalArms_86: -9196415799196924669
+      LocalArms_87: -4327956438848443410
+      LocalArms_88: -5847055608774325069
+      LocalArms_89: 5727166035167508686
+      LocalArms_9: -6621033688930847549
+      LocalArms_90: 235570158093607472
+      LocalArms_91: -6837482516570554725
+      LocalArms_92: 1378541027200356096
+      LocalArms_93: 4838614958883823902
+      LocalArms_94: -8874842380562384208
+      LocalArms_95: 4313943514903959961
+      LocalArms_96: 3741680669793857070
+      LocalArms_97: 7961502169970147112
+      LocalArms_98: -7864246018737935402
+      LocalArms_99: 6588175233032392278
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

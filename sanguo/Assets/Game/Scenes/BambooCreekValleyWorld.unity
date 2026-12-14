@@ -1,0 +1,512 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!29 &1
+OcclusionCullingSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_OcclusionBakeSettings:
+    smallestOccluder: 5
+    smallestHole: 0.25
+    backfaceThreshold: 100
+  m_SceneGUID: 00000000000000000000000000000000
+  m_OcclusionCullingData: {fileID: 0}
+--- !u!104 &2
+RenderSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 10
+  m_Fog: 0
+  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_FogMode: 3
+  m_FogDensity: 0.01
+  m_LinearFogStart: 0
+  m_LinearFogEnd: 300
+  m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
+  m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
+  m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
+  m_AmbientIntensity: 1
+  m_AmbientMode: 3
+  m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
+  m_SkyboxMaterial: {fileID: 0}
+  m_HaloStrength: 0.5
+  m_FlareStrength: 1
+  m_FlareFadeSpeed: 3
+  m_HaloTexture: {fileID: 0}
+  m_SpotCookie: {fileID: 10001, guid: 0000000000000000e000000000000000, type: 0}
+  m_DefaultReflectionMode: 0
+  m_DefaultReflectionResolution: 128
+  m_ReflectionBounces: 1
+  m_ReflectionIntensity: 1
+  m_CustomReflection: {fileID: 0}
+  m_Sun: {fileID: 0}
+  m_UseRadianceAmbientProbe: 0
+--- !u!157 &3
+LightmapSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 13
+  m_BakeOnSceneLoad: 0
+  m_GISettings:
+    serializedVersion: 2
+    m_BounceScale: 1
+    m_IndirectOutputScale: 1
+    m_AlbedoBoost: 1
+    m_EnvironmentLightingMode: 0
+    m_EnableBakedLightmaps: 0
+    m_EnableRealtimeLightmaps: 0
+  m_LightmapEditorSettings:
+    serializedVersion: 12
+    m_Resolution: 2
+    m_BakeResolution: 40
+    m_AtlasSize: 1024
+    m_AO: 0
+    m_AOMaxDistance: 1
+    m_CompAOExponent: 1
+    m_CompAOExponentDirect: 0
+    m_ExtractAmbientOcclusion: 0
+    m_Padding: 2
+    m_LightmapParameters: {fileID: 0}
+    m_LightmapsBakeMode: 1
+    m_TextureCompression: 1
+    m_ReflectionCompression: 2
+    m_MixedBakeMode: 2
+    m_BakeBackend: 2
+    m_PVRSampling: 1
+    m_PVRDirectSampleCount: 32
+    m_PVRSampleCount: 512
+    m_PVRBounces: 2
+    m_PVREnvironmentSampleCount: 256
+    m_PVREnvironmentReferencePointCount: 2048
+    m_PVRFilteringMode: 1
+    m_PVRDenoiserTypeDirect: 1
+    m_PVRDenoiserTypeIndirect: 1
+    m_PVRDenoiserTypeAO: 1
+    m_PVRFilterTypeDirect: 0
+    m_PVRFilterTypeIndirect: 0
+    m_PVRFilterTypeAO: 0
+    m_PVREnvironmentMIS: 1
+    m_PVRCulling: 1
+    m_PVRFilteringGaussRadiusDirect: 1
+    m_PVRFilteringGaussRadiusIndirect: 1
+    m_PVRFilteringGaussRadiusAO: 1
+    m_PVRFilteringAtrousPositionSigmaDirect: 0.5
+    m_PVRFilteringAtrousPositionSigmaIndirect: 2
+    m_PVRFilteringAtrousPositionSigmaAO: 1
+    m_ExportTrainingData: 0
+    m_TrainingDataDestination: TrainingData
+    m_LightProbeSampleCountMultiplier: 4
+  m_LightingDataAsset: {fileID: 20201, guid: 0000000000000000f000000000000000, type: 0}
+  m_LightingSettings: {fileID: 0}
+--- !u!196 &4
+NavMeshSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_BuildSettings:
+    serializedVersion: 3
+    agentTypeID: 0
+    agentRadius: 0.5
+    agentHeight: 2
+    agentSlope: 45
+    agentClimb: 0.4
+    ledgeDropHeight: 0
+    maxJumpAcrossDistance: 0
+    minRegionArea: 2
+    manualCellSize: 0
+    cellSize: 0.16666667
+    manualTileSize: 0
+    tileSize: 256
+    buildHeightMesh: 0
+    maxJobWorkers: 0
+    preserveTilesOutsideBounds: 0
+    debug:
+      m_Flags: 0
+  m_NavMeshData: {fileID: 0}
+--- !u!1 &993767998
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 993768002}
+  - component: {fileID: 993768001}
+  - component: {fileID: 993768000}
+  - component: {fileID: 993767999}
+  m_Layer: 0
+  m_Name: Portrait Camera
+  m_TagString: MainCamera
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &993767999
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 993767998}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1175bc5b177a24549a65a080026b7e7a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sanguo.Runtime::Sanguo.Streaming.BiomeWorldStreaming
+  worldBounds:
+    serializedVersion: 2
+    x: -198
+    y: -480
+    width: 528
+    height: 960
+  tiles:
+  - bounds:
+      serializedVersion: 2
+      x: -198
+      y: -480
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/BambooCreekValley/World/tile-0-0/Tile.prefab
+    resource:
+      key: tile-0-0
+      relativeFile: tile-0-0.bundle
+      assetName: assets/game/content/biomes/bamboocreekvalley/world/tile-0-0/tile.prefab
+      sha256: 2b9e8762a47dba3dd66fa764286454a4ad308553ad8af24b704b0929a8b70715
+      crc: 3462338773
+  - bounds:
+      serializedVersion: 2
+      x: -66
+      y: -480
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/BambooCreekValley/World/tile-1-0/Tile.prefab
+    resource:
+      key: tile-1-0
+      relativeFile: tile-1-0.bundle
+      assetName: assets/game/content/biomes/bamboocreekvalley/world/tile-1-0/tile.prefab
+      sha256: 5db13619d44cf2fc423ba4673a50b9d9f1d6b3fbb1acd821d1218716ac0aadc2
+      crc: 654988840
+  - bounds:
+      serializedVersion: 2
+      x: 66
+      y: -480
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/BambooCreekValley/World/tile-2-0/Tile.prefab
+    resource:
+      key: tile-2-0
+      relativeFile: tile-2-0.bundle
+      assetName: assets/game/content/biomes/bamboocreekvalley/world/tile-2-0/tile.prefab
+      sha256: 8ab75b044e45c1d04d0133cbb2cb9c5fe6b1335d4deedfc03c44c29bcdfa5e24
+      crc: 2894548981
+  - bounds:
+      serializedVersion: 2
+      x: 198
+      y: -480
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/BambooCreekValley/World/tile-3-0/Tile.prefab
+    resource:
+      key: tile-3-0
+      relativeFile: tile-3-0.bundle
+      assetName: assets/game/content/biomes/bamboocreekvalley/world/tile-3-0/tile.prefab
+      sha256: 8fd06b4986a56f551608c9f01f87207d30615ba7e5a97504090d387a27311188
+      crc: 2709132840
+  - bounds:
+      serializedVersion: 2
+      x: -198
+      y: -288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/BambooCreekValley/World/tile-0-1/Tile.prefab
+    resource:
+      key: tile-0-1
+      relativeFile: tile-0-1.bundle
+      assetName: assets/game/content/biomes/bamboocreekvalley/world/tile-0-1/tile.prefab
+      sha256: 399b1d1cfa861a51080e28e6d047314d40ff4815d9b009785e8e431d3bb6cfdc
+      crc: 2581845651
+  - bounds:
+      serializedVersion: 2
+      x: -66
+      y: -288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/BambooCreekValley/World/tile-1-1/Tile.prefab
+    resource:
+      key: tile-1-1
+      relativeFile: tile-1-1.bundle
+      assetName: assets/game/content/biomes/bamboocreekvalley/world/tile-1-1/tile.prefab
+      sha256: ebd402628f132b2ac1234158c09a8c795c47a9ec5aaab2d689cc55ca56d93f4d
+      crc: 219780614
+  - bounds:
+      serializedVersion: 2
+      x: 66
+      y: -288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/BambooCreekValley/World/tile-2-1/Tile.prefab
+    resource:
+      key: tile-2-1
+      relativeFile: tile-2-1.bundle
+      assetName: assets/game/content/biomes/bamboocreekvalley/world/tile-2-1/tile.prefab
+      sha256: 607a84286d0caf049ec455554f9bb80ce62b5e48b0c156ac81c83b93b1602c30
+      crc: 4131719711
+  - bounds:
+      serializedVersion: 2
+      x: 198
+      y: -288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/BambooCreekValley/World/tile-3-1/Tile.prefab
+    resource:
+      key: tile-3-1
+      relativeFile: tile-3-1.bundle
+      assetName: assets/game/content/biomes/bamboocreekvalley/world/tile-3-1/tile.prefab
+      sha256: eaf5d229c103916766897856d82f94e81c7366df679c70e9f7f212bfb0a3ceca
+      crc: 3685885864
+  - bounds:
+      serializedVersion: 2
+      x: -198
+      y: -96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/BambooCreekValley/World/tile-0-2/Tile.prefab
+    resource:
+      key: tile-0-2
+      relativeFile: tile-0-2.bundle
+      assetName: assets/game/content/biomes/bamboocreekvalley/world/tile-0-2/tile.prefab
+      sha256: 4681aebb65ad6b795d322525ff20459cb7a8464611149a297d61e3f5222d0837
+      crc: 100231850
+  - bounds:
+      serializedVersion: 2
+      x: -66
+      y: -96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/BambooCreekValley/World/Center/Tile.prefab
+    resource:
+      key: tile-1-2
+      relativeFile: tile-1-2.bundle
+      assetName: assets/game/content/biomes/bamboocreekvalley/world/center/tile.prefab
+      sha256: 30aba2118fcb8cc65b7a4194c2cf6a7efd2c56a885c5a4505bf45d057e03b1f8
+      crc: 459606500
+  - bounds:
+      serializedVersion: 2
+      x: 66
+      y: -96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/BambooCreekValley/World/tile-2-2/Tile.prefab
+    resource:
+      key: tile-2-2
+      relativeFile: tile-2-2.bundle
+      assetName: assets/game/content/biomes/bamboocreekvalley/world/tile-2-2/tile.prefab
+      sha256: ba31e3e317b1a859a3933a07613a48b05be646bdddbcd3a050959cf53ff511ee
+      crc: 1926233941
+  - bounds:
+      serializedVersion: 2
+      x: 198
+      y: -96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/BambooCreekValley/World/tile-3-2/Tile.prefab
+    resource:
+      key: tile-3-2
+      relativeFile: tile-3-2.bundle
+      assetName: assets/game/content/biomes/bamboocreekvalley/world/tile-3-2/tile.prefab
+      sha256: ea5fd2ab71b8e39f25f447f6b9efd2d1ebdad83c8f7b1098e86cf9cdaff18ff7
+      crc: 1192118739
+  - bounds:
+      serializedVersion: 2
+      x: -198
+      y: 96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/BambooCreekValley/World/tile-0-3/Tile.prefab
+    resource:
+      key: tile-0-3
+      relativeFile: tile-0-3.bundle
+      assetName: assets/game/content/biomes/bamboocreekvalley/world/tile-0-3/tile.prefab
+      sha256: bad54ea558824b486538b47947b46679851bc339ac607d4d311bafba810dbd22
+      crc: 853158991
+  - bounds:
+      serializedVersion: 2
+      x: -66
+      y: 96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/BambooCreekValley/World/tile-1-3/Tile.prefab
+    resource:
+      key: tile-1-3
+      relativeFile: tile-1-3.bundle
+      assetName: assets/game/content/biomes/bamboocreekvalley/world/tile-1-3/tile.prefab
+      sha256: 920d9b2d270ca09b08b3bdbf39f69cce9b06b1bbacf6e4a062f3abe1dd45bb1f
+      crc: 1365839544
+  - bounds:
+      serializedVersion: 2
+      x: 66
+      y: 96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/BambooCreekValley/World/tile-2-3/Tile.prefab
+    resource:
+      key: tile-2-3
+      relativeFile: tile-2-3.bundle
+      assetName: assets/game/content/biomes/bamboocreekvalley/world/tile-2-3/tile.prefab
+      sha256: 04dfafd316ee597b8298a60cfa42ac97537a66781cfcf92a84fb387ed27610a2
+      crc: 834077320
+  - bounds:
+      serializedVersion: 2
+      x: 198
+      y: 96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/BambooCreekValley/World/tile-3-3/Tile.prefab
+    resource:
+      key: tile-3-3
+      relativeFile: tile-3-3.bundle
+      assetName: assets/game/content/biomes/bamboocreekvalley/world/tile-3-3/tile.prefab
+      sha256: cd0af7ff71b99fd32f417a9d8df6063c95124d516ece97245ff4bc913b4f5177
+      crc: 3889718348
+  - bounds:
+      serializedVersion: 2
+      x: -198
+      y: 288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/BambooCreekValley/World/tile-0-4/Tile.prefab
+    resource:
+      key: tile-0-4
+      relativeFile: tile-0-4.bundle
+      assetName: assets/game/content/biomes/bamboocreekvalley/world/tile-0-4/tile.prefab
+      sha256: f12d07d0e5cfaa356a574aa20d807b0ebabd13c7c8728b520500055440e27cb8
+      crc: 421155556
+  - bounds:
+      serializedVersion: 2
+      x: -66
+      y: 288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/BambooCreekValley/World/tile-1-4/Tile.prefab
+    resource:
+      key: tile-1-4
+      relativeFile: tile-1-4.bundle
+      assetName: assets/game/content/biomes/bamboocreekvalley/world/tile-1-4/tile.prefab
+      sha256: 673b6c5158b11d31378e10aba867250cfa5e758a1b7f2f4b76399aa1a8b7ec1b
+      crc: 402749231
+  - bounds:
+      serializedVersion: 2
+      x: 66
+      y: 288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/BambooCreekValley/World/tile-2-4/Tile.prefab
+    resource:
+      key: tile-2-4
+      relativeFile: tile-2-4.bundle
+      assetName: assets/game/content/biomes/bamboocreekvalley/world/tile-2-4/tile.prefab
+      sha256: 692b75b1d8f7c5c8d10f45e26cfa0c6504cc9efd332a000779a39e19dda14f46
+      crc: 2070243364
+  - bounds:
+      serializedVersion: 2
+      x: 198
+      y: 288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/BambooCreekValley/World/tile-3-4/Tile.prefab
+    resource:
+      key: tile-3-4
+      relativeFile: tile-3-4.bundle
+      assetName: assets/game/content/biomes/bamboocreekvalley/world/tile-3-4/tile.prefab
+      sha256: 3867d7169a910fc8c4d6c97a6778cac42c8e9a30d7f7ea10780f0355bc5d335f
+      crc: 3068853982
+  palette:
+    key: palette
+    relativeFile: palette.bundle
+    assetName: assets/game/content/biomes/bamboocreekvalley/world/palette.mat
+    sha256: 8cf2cbffc534099b6b476779a453af75e8c5c6f62317d2e660493676f7202ab8
+    crc: 3088873025
+  minimumZoomSize: 16
+  maximumZoomSize: 64
+  simplifiedDetailSize: 38
+  reducedCanopySize: 51
+--- !u!114 &993768000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 993767998}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: feecd19477fb5064b9db8638f5bd3a9c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sanguo.Runtime::Sanguo.Presentation.AutumnFoothillsCamera
+--- !u!20 &993768001
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 993767998}
+  m_Enabled: 1
+  serializedVersion: 2
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 0.55, g: 0.58, b: 0.43, a: 1}
+  m_projectionMatrixMode: 1
+  m_GateFitMode: 2
+  m_FOVAxisMode: 0
+  m_Iso: 200
+  m_ShutterSpeed: 0.005
+  m_Aperture: 16
+  m_FocusDistance: 10
+  m_FocalLength: 50
+  m_BladeCount: 5
+  m_Curvature: {x: 2, y: 11}
+  m_BarrelClipping: 0.25
+  m_Anamorphism: 0
+  m_SensorSize: {x: 36, y: 24}
+  m_LensShift: {x: 0, y: 0}
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.3
+  far clip plane: 1000
+  field of view: 60
+  orthographic: 1
+  orthographic size: 31
+  m_Depth: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 0}
+  m_TargetDisplay: 0
+  m_TargetEye: 3
+  m_HDR: 0
+  m_AllowMSAA: 0
+  m_AllowDynamicResolution: 0
+  m_ForceIntoRT: 0
+  m_OcclusionCulling: 1
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
+--- !u!4 &993768002
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 993767998}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.34067684, y: -0.26848102, z: 0.10217073, w: 0.8952198}
+  m_LocalPosition: {x: 21.5, y: 48, z: -43.5}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1660057539 &9223372036854775807
+SceneRoots:
+  m_ObjectHideFlags: 0
+  m_Roots:
+  - {fileID: 993768002}

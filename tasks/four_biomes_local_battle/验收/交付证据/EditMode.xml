@@ -1,0 +1,702 @@
+<?xml version='1.0' encoding='utf-8'?>
+<four-biomes-historical-extract originalSha256="02e7d7bf9e91818d54fb6c100ebab79fa1dabf96dc461cbff6522027db1b308a" originalCaseCount="294" retainedCaseCount="116"><test-case id="1500" name="CornerPaint_RebuildsNeighborsAndReusesDistantGeometry" fullname="Sanguo.Tests.IncrementalMapTests.CornerPaint_RebuildsNeighborsAndReusesDistantGeometry" methodname="CornerPaint_RebuildsNeighborsAndReusesDistantGeometry" classname="Sanguo.Tests.IncrementalMapTests" runstate="Runnable" seed="369100877" result="Passed" start-time="2026-12-11 21:31:29Z" end-time="2026-12-11 21:31:29Z" duration="0.043046" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1505" name="CrossChunkWallChange_RebuildsBothReferencesAndSharedPortal" fullname="Sanguo.Tests.IncrementalMapTests.CrossChunkWallChange_RebuildsBothReferencesAndSharedPortal" methodname="CrossChunkWallChange_RebuildsBothReferencesAndSharedPortal" classname="Sanguo.Tests.IncrementalMapTests" runstate="Runnable" seed="2043194063" result="Passed" start-time="2026-12-11 21:31:29Z" end-time="2026-12-11 21:31:29Z" duration="0.052578" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1501" name="DirectInspectorMoveAndDelete_InvalidateOldAndNewFootprintsWithoutTouch" fullname="Sanguo.Tests.IncrementalMapTests.DirectInspectorMoveAndDelete_InvalidateOldAndNewFootprintsWithoutTouch" methodname="DirectInspectorMoveAndDelete_InvalidateOldAndNewFootprintsWithoutTouch" classname="Sanguo.Tests.IncrementalMapTests" runstate="Runnable" seed="623904304" result="Passed" start-time="2026-12-11 21:31:29Z" end-time="2026-12-11 21:31:30Z" duration="0.089266" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1514" name="GateStateChange_ChangesLinksWithoutRebakingGeometry" fullname="Sanguo.Tests.IncrementalMapTests.GateStateChange_ChangesLinksWithoutRebakingGeometry" methodname="GateStateChange_ChangesLinksWithoutRebakingGeometry" classname="Sanguo.Tests.IncrementalMapTests" runstate="Runnable" seed="1897638878" result="Passed" start-time="2026-12-11 21:31:30Z" end-time="2026-12-11 21:31:30Z" duration="0.119528" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1504" name="InconsistentChunkBounds_AreRejectedBeforeUsingAnyCachedTile" fullname="Sanguo.Tests.IncrementalMapTests.InconsistentChunkBounds_AreRejectedBeforeUsingAnyCachedTile" methodname="InconsistentChunkBounds_AreRejectedBeforeUsingAnyCachedTile" classname="Sanguo.Tests.IncrementalMapTests" runstate="Runnable" seed="1276085954" result="Passed" start-time="2026-12-11 21:31:30Z" end-time="2026-12-11 21:31:30Z" duration="0.026663" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1502" name="InvalidIntermediateSource_DoesNotPoisonLastValidCache" fullname="Sanguo.Tests.IncrementalMapTests.InvalidIntermediateSource_DoesNotPoisonLastValidCache" methodname="InvalidIntermediateSource_DoesNotPoisonLastValidCache" classname="Sanguo.Tests.IncrementalMapTests" runstate="Runnable" seed="1445046345" result="Passed" start-time="2026-12-11 21:31:30Z" end-time="2026-12-11 21:31:30Z" duration="0.036627" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1513" name="MovedModule_UpdatesCachedOldAndNewGridFootprints" fullname="Sanguo.Tests.IncrementalMapTests.MovedModule_UpdatesCachedOldAndNewGridFootprints" methodname="MovedModule_UpdatesCachedOldAndNewGridFootprints" classname="Sanguo.Tests.IncrementalMapTests" runstate="Runnable" seed="1463341484" result="Passed" start-time="2026-12-11 21:31:30Z" end-time="2026-12-11 21:31:30Z" duration="0.107020" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1508" name="NegativeExpansion_PreservesSeamRouteAndMatchesColdNavMesh(0.5f)" fullname="Sanguo.Tests.IncrementalMapTests.NegativeExpansion_PreservesSeamRouteAndMatchesColdNavMesh(0.5f)" methodname="NegativeExpansion_PreservesSeamRouteAndMatchesColdNavMesh" classname="Sanguo.Tests.IncrementalMapTests" runstate="Runnable" seed="656525757" result="Passed" start-time="2026-12-11 21:31:30Z" end-time="2026-12-11 21:31:30Z" duration="0.179983" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1509" name="NegativeExpansion_PreservesSeamRouteAndMatchesColdNavMesh(0.3f)" fullname="Sanguo.Tests.IncrementalMapTests.NegativeExpansion_PreservesSeamRouteAndMatchesColdNavMesh(0.3f)" methodname="NegativeExpansion_PreservesSeamRouteAndMatchesColdNavMesh" classname="Sanguo.Tests.IncrementalMapTests" runstate="Runnable" seed="1373410355" result="Passed" start-time="2026-12-11 21:31:30Z" end-time="2026-12-11 21:31:30Z" duration="0.183852" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            <test-case id="1515" name="ProfileRadiusChange_RequiresAnotherNativeBakeEvenWithSameProfileId" fullname="Sanguo.Tests.IncrementalMapTests.ProfileRadiusChange_RequiresAnotherNativeBakeEvenWithSameProfileId" methodname="ProfileRadiusChange_RequiresAnotherNativeBakeEvenWithSameProfileId" classname="Sanguo.Tests.IncrementalMapTests" runstate="Runnable" seed="1838070530" result="Passed" start-time="2026-12-11 21:31:30Z" end-time="2026-12-11 21:31:30Z" duration="0.075116" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1511" name="RemovedChunk_RejectsOldDestinationAndRemovesNativePoints" fullname="Sanguo.Tests.IncrementalMapTests.RemovedChunk_RejectsOldDestinationAndRemovesNativePoints" methodname="RemovedChunk_RejectsOldDestinationAndRemovesNativePoints" classname="Sanguo.Tests.IncrementalMapTests" runstate="Runnable" seed="793561942" result="Passed" start-time="2026-12-11 21:31:30Z" end-time="2026-12-11 21:31:30Z" duration="0.123265" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1512" name="RoadCostEdit_RefreshesCachedWeightsAndChoosesCheaperRoute" fullname="Sanguo.Tests.IncrementalMapTests.RoadCostEdit_RefreshesCachedWeightsAndChoosesCheaperRoute" methodname="RoadCostEdit_RefreshesCachedWeightsAndChoosesCheaperRoute" classname="Sanguo.Tests.IncrementalMapTests" runstate="Runnable" seed="880268704" result="Passed" start-time="2026-12-11 21:31:30Z" end-time="2026-12-11 21:31:31Z" duration="0.160502" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1503" name="StaleOwnerAfterCrossChunkInspectorMove_IsRejectedUntilMetadataIsRebuilt" fullname="Sanguo.Tests.IncrementalMapTests.StaleOwnerAfterCrossChunkInspectorMove_IsRejectedUntilMetadataIsRebuilt" methodname="StaleOwnerAfterCrossChunkInspectorMove_IsRejectedUntilMetadataIsRebuilt" classname="Sanguo.Tests.IncrementalMapTests" runstate="Runnable" seed="222075111" result="Passed" start-time="2026-12-11 21:31:31Z" end-time="2026-12-11 21:31:31Z" duration="0.026484" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1499" name="UnchangedBuild_ReusesAllChunksAndDoesNotAliasSnapshots" fullname="Sanguo.Tests.IncrementalMapTests.UnchangedBuild_ReusesAllChunksAndDoesNotAliasSnapshots" methodname="UnchangedBuild_ReusesAllChunksAndDoesNotAliasSnapshots" classname="Sanguo.Tests.IncrementalMapTests" runstate="Runnable" seed="1666358213" result="Passed" start-time="2026-12-11 21:31:31Z" end-time="2026-12-11 21:31:31Z" duration="0.022140" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1506" name="WarmNavigation_ReusesNativeBakeAndMatchesColdPath" fullname="Sanguo.Tests.IncrementalMapTests.WarmNavigation_ReusesNativeBakeAndMatchesColdPath" methodname="WarmNavigation_ReusesNativeBakeAndMatchesColdPath" classname="Sanguo.Tests.IncrementalMapTests" runstate="Runnable" seed="78687773" result="Passed" start-time="2026-12-11 21:31:31Z" end-time="2026-12-11 21:31:31Z" duration="0.101856" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1507" name="WaterAtChunkCorner_InvalidatesDiagonalFootprintHalo" fullname="Sanguo.Tests.IncrementalMapTests.WaterAtChunkCorner_InvalidatesDiagonalFootprintHalo" methodname="WaterAtChunkCorner_InvalidatesDiagonalFootprintHalo" classname="Sanguo.Tests.IncrementalMapTests" runstate="Runnable" seed="1986361955" result="Passed" start-time="2026-12-11 21:31:31Z" end-time="2026-12-11 21:31:31Z" duration="0.069744" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          <test-case id="1534" name="BattleEnds(1,1,Draw)" fullname="Sanguo.Tests.LocalBattleTests.BattleEnds(1,1,Draw)" methodname="BattleEnds" classname="Sanguo.Tests.LocalBattleTests" runstate="Runnable" seed="1535790927" result="Passed" start-time="2026-12-11 21:31:31Z" end-time="2026-12-11 21:31:31Z" duration="0.183234" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1535" name="BattleEnds(2,1,Red)" fullname="Sanguo.Tests.LocalBattleTests.BattleEnds(2,1,Red)" methodname="BattleEnds" classname="Sanguo.Tests.LocalBattleTests" runstate="Runnable" seed="633778292" result="Passed" start-time="2026-12-11 21:31:31Z" end-time="2026-12-11 21:31:31Z" duration="0.163710" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1536" name="BattleEnds(1,2,Blue)" fullname="Sanguo.Tests.LocalBattleTests.BattleEnds(1,2,Blue)" methodname="BattleEnds" classname="Sanguo.Tests.LocalBattleTests" runstate="Runnable" seed="2028083777" result="Passed" start-time="2026-12-11 21:31:31Z" end-time="2026-12-11 21:31:31Z" duration="0.154627" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1537" name="BattleEnds(3,3,Draw)" fullname="Sanguo.Tests.LocalBattleTests.BattleEnds(3,3,Draw)" methodname="BattleEnds" classname="Sanguo.Tests.LocalBattleTests" runstate="Runnable" seed="302818410" result="Passed" start-time="2026-12-11 21:31:31Z" end-time="2026-12-11 21:31:32Z" duration="0.205834" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            <test-case id="1543" name="BlockedSpawnRejected" fullname="Sanguo.Tests.LocalBattleTests.BlockedSpawnRejected" methodname="BlockedSpawnRejected" classname="Sanguo.Tests.LocalBattleTests" runstate="Runnable" seed="517380912" result="Passed" start-time="2026-12-11 21:31:32Z" end-time="2026-12-11 21:31:32Z" duration="0.040045" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1539" name="CachedMarchRejectsNewOccupantAndRetriesAfterRelease" fullname="Sanguo.Tests.LocalBattleTests.CachedMarchRejectsNewOccupantAndRetriesAfterRelease" methodname="CachedMarchRejectsNewOccupantAndRetriesAfterRelease" classname="Sanguo.Tests.LocalBattleTests" runstate="Runnable" seed="122800647" result="Passed" start-time="2026-12-11 21:31:32Z" end-time="2026-12-11 21:31:32Z" duration="0.153918" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1541" name="HoldStrengthReplaysRegardlessOfDisplay" fullname="Sanguo.Tests.LocalBattleTests.HoldStrengthReplaysRegardlessOfDisplay" methodname="HoldStrengthReplaysRegardlessOfDisplay" classname="Sanguo.Tests.LocalBattleTests" runstate="Runnable" seed="322026731" result="Passed" start-time="2026-12-11 21:31:32Z" end-time="2026-12-11 21:31:32Z" duration="0.503472" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1540" name="MarchReturnsAndKeepsStrength" fullname="Sanguo.Tests.LocalBattleTests.MarchReturnsAndKeepsStrength" methodname="MarchReturnsAndKeepsStrength" classname="Sanguo.Tests.LocalBattleTests" runstate="Runnable" seed="410250997" result="Passed" start-time="2026-12-11 21:31:32Z" end-time="2026-12-11 21:31:32Z" duration="0.152192" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1531" name="MeasureFixedLoad(March)" fullname="Sanguo.Tests.LocalBattleTests.MeasureFixedLoad(March)" methodname="MeasureFixedLoad" classname="Sanguo.Tests.LocalBattleTests" runstate="Runnable" seed="984088755" result="Passed" start-time="2026-12-11 21:31:32Z" end-time="2026-12-11 21:31:33Z" duration="0.959326" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output>FixedLoad March ms=522.611 heapDelta=0 samples=60 gc=0 queries=0 hash=3227489761
+</output>
+              </test-case>
+              <test-case id="1532" name="MeasureFixedLoad(Contact)" fullname="Sanguo.Tests.LocalBattleTests.MeasureFixedLoad(Contact)" methodname="MeasureFixedLoad" classname="Sanguo.Tests.LocalBattleTests" runstate="Runnable" seed="731722427" result="Passed" start-time="2026-12-11 21:31:33Z" end-time="2026-12-11 21:31:34Z" duration="0.243671" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output>FixedLoad Contact ms=1.297 heapDelta=0 samples=60 gc=0 queries=0 hash=2567522649
+</output>
+              </test-case>
+            <test-case id="1542" name="RedirectStopAndDetourAroundBlockedCells" fullname="Sanguo.Tests.LocalBattleTests.RedirectStopAndDetourAroundBlockedCells" methodname="RedirectStopAndDetourAroundBlockedCells" classname="Sanguo.Tests.LocalBattleTests" runstate="Runnable" seed="1600073426" result="Passed" start-time="2026-12-11 21:31:34Z" end-time="2026-12-11 21:31:34Z" duration="0.198972" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          <test-case id="1568" name="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(0.0f,-0.13f,1.28f,True)" fullname="Sanguo.Tests.NarrowGridRepairTests.ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(0.0f,-0.13f,1.28f,True)" methodname="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer" classname="Sanguo.Tests.NarrowGridRepairTests" runstate="Runnable" seed="591058787" result="Passed" start-time="2026-12-11 21:31:34Z" end-time="2026-12-11 21:31:34Z" duration="0.545603" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1569" name="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(0.0f,0.0f,1.28f,True)" fullname="Sanguo.Tests.NarrowGridRepairTests.ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(0.0f,0.0f,1.28f,True)" methodname="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer" classname="Sanguo.Tests.NarrowGridRepairTests" runstate="Runnable" seed="1326256026" result="Passed" start-time="2026-12-11 21:31:34Z" end-time="2026-12-11 21:31:35Z" duration="0.369708" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1570" name="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(0.0f,0.17f,1.28f,True)" fullname="Sanguo.Tests.NarrowGridRepairTests.ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(0.0f,0.17f,1.28f,True)" methodname="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer" classname="Sanguo.Tests.NarrowGridRepairTests" runstate="Runnable" seed="1317867861" result="Passed" start-time="2026-12-11 21:31:35Z" end-time="2026-12-11 21:31:35Z" duration="0.394242" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1571" name="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(15.0f,-0.13f,1.28f,True)" fullname="Sanguo.Tests.NarrowGridRepairTests.ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(15.0f,-0.13f,1.28f,True)" methodname="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer" classname="Sanguo.Tests.NarrowGridRepairTests" runstate="Runnable" seed="265910251" result="Passed" start-time="2026-12-11 21:31:35Z" end-time="2026-12-11 21:31:36Z" duration="0.476315" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1572" name="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(15.0f,0.0f,1.28f,True)" fullname="Sanguo.Tests.NarrowGridRepairTests.ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(15.0f,0.0f,1.28f,True)" methodname="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer" classname="Sanguo.Tests.NarrowGridRepairTests" runstate="Runnable" seed="54542227" result="Passed" start-time="2026-12-11 21:31:36Z" end-time="2026-12-11 21:31:36Z" duration="0.446298" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1573" name="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(15.0f,0.17f,1.28f,True)" fullname="Sanguo.Tests.NarrowGridRepairTests.ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(15.0f,0.17f,1.28f,True)" methodname="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer" classname="Sanguo.Tests.NarrowGridRepairTests" runstate="Runnable" seed="742650132" result="Passed" start-time="2026-12-11 21:31:36Z" end-time="2026-12-11 21:31:37Z" duration="0.476248" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1574" name="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(30.0f,-0.13f,1.28f,True)" fullname="Sanguo.Tests.NarrowGridRepairTests.ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(30.0f,-0.13f,1.28f,True)" methodname="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer" classname="Sanguo.Tests.NarrowGridRepairTests" runstate="Runnable" seed="1698927329" result="Passed" start-time="2026-12-11 21:31:37Z" end-time="2026-12-11 21:31:37Z" duration="0.432477" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1575" name="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(30.0f,0.0f,1.28f,True)" fullname="Sanguo.Tests.NarrowGridRepairTests.ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(30.0f,0.0f,1.28f,True)" methodname="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer" classname="Sanguo.Tests.NarrowGridRepairTests" runstate="Runnable" seed="2085284518" result="Passed" start-time="2026-12-11 21:31:37Z" end-time="2026-12-11 21:31:37Z" duration="0.483893" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1576" name="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(30.0f,0.17f,1.28f,True)" fullname="Sanguo.Tests.NarrowGridRepairTests.ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(30.0f,0.17f,1.28f,True)" methodname="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer" classname="Sanguo.Tests.NarrowGridRepairTests" runstate="Runnable" seed="621735372" result="Passed" start-time="2026-12-11 21:31:37Z" end-time="2026-12-11 21:31:38Z" duration="0.420916" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1577" name="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(45.0f,-0.13f,1.28f,True)" fullname="Sanguo.Tests.NarrowGridRepairTests.ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(45.0f,-0.13f,1.28f,True)" methodname="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer" classname="Sanguo.Tests.NarrowGridRepairTests" runstate="Runnable" seed="562142472" result="Passed" start-time="2026-12-11 21:31:38Z" end-time="2026-12-11 21:31:38Z" duration="0.394188" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1578" name="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(45.0f,0.0f,1.28f,True)" fullname="Sanguo.Tests.NarrowGridRepairTests.ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(45.0f,0.0f,1.28f,True)" methodname="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer" classname="Sanguo.Tests.NarrowGridRepairTests" runstate="Runnable" seed="298344661" result="Passed" start-time="2026-12-11 21:31:38Z" end-time="2026-12-11 21:31:39Z" duration="0.578599" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1579" name="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(45.0f,0.17f,1.28f,True)" fullname="Sanguo.Tests.NarrowGridRepairTests.ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(45.0f,0.17f,1.28f,True)" methodname="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer" classname="Sanguo.Tests.NarrowGridRepairTests" runstate="Runnable" seed="139331283" result="Passed" start-time="2026-12-11 21:31:39Z" end-time="2026-12-11 21:31:39Z" duration="0.406572" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1580" name="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(60.0f,-0.13f,1.28f,True)" fullname="Sanguo.Tests.NarrowGridRepairTests.ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(60.0f,-0.13f,1.28f,True)" methodname="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer" classname="Sanguo.Tests.NarrowGridRepairTests" runstate="Runnable" seed="1645474416" result="Passed" start-time="2026-12-11 21:31:39Z" end-time="2026-12-11 21:31:40Z" duration="0.409280" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1581" name="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(60.0f,0.0f,1.28f,True)" fullname="Sanguo.Tests.NarrowGridRepairTests.ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(60.0f,0.0f,1.28f,True)" methodname="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer" classname="Sanguo.Tests.NarrowGridRepairTests" runstate="Runnable" seed="1933331289" result="Passed" start-time="2026-12-11 21:31:40Z" end-time="2026-12-11 21:31:40Z" duration="0.379085" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1582" name="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(60.0f,0.17f,1.28f,True)" fullname="Sanguo.Tests.NarrowGridRepairTests.ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(60.0f,0.17f,1.28f,True)" methodname="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer" classname="Sanguo.Tests.NarrowGridRepairTests" runstate="Runnable" seed="1820690206" result="Passed" start-time="2026-12-11 21:31:40Z" end-time="2026-12-11 21:31:40Z" duration="0.380710" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1583" name="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(90.0f,-0.13f,1.28f,True)" fullname="Sanguo.Tests.NarrowGridRepairTests.ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(90.0f,-0.13f,1.28f,True)" methodname="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer" classname="Sanguo.Tests.NarrowGridRepairTests" runstate="Runnable" seed="2040567066" result="Passed" start-time="2026-12-11 21:31:40Z" end-time="2026-12-11 21:31:41Z" duration="0.352926" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1584" name="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(90.0f,0.0f,1.28f,True)" fullname="Sanguo.Tests.NarrowGridRepairTests.ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(90.0f,0.0f,1.28f,True)" methodname="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer" classname="Sanguo.Tests.NarrowGridRepairTests" runstate="Runnable" seed="1507951362" result="Passed" start-time="2026-12-11 21:31:41Z" end-time="2026-12-11 21:31:41Z" duration="0.394873" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1585" name="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(90.0f,0.17f,1.28f,True)" fullname="Sanguo.Tests.NarrowGridRepairTests.ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(90.0f,0.17f,1.28f,True)" methodname="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer" classname="Sanguo.Tests.NarrowGridRepairTests" runstate="Runnable" seed="1299718488" result="Passed" start-time="2026-12-11 21:31:41Z" end-time="2026-12-11 21:31:42Z" duration="0.377941" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1586" name="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(0.0f,0.13f,1.04f,True)" fullname="Sanguo.Tests.NarrowGridRepairTests.ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(0.0f,0.13f,1.04f,True)" methodname="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer" classname="Sanguo.Tests.NarrowGridRepairTests" runstate="Runnable" seed="9887642" result="Passed" start-time="2026-12-11 21:31:42Z" end-time="2026-12-11 21:31:42Z" duration="0.410909" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1587" name="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(0.0f,0.13f,0.96f,False)" fullname="Sanguo.Tests.NarrowGridRepairTests.ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(0.0f,0.13f,0.96f,False)" methodname="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer" classname="Sanguo.Tests.NarrowGridRepairTests" runstate="Runnable" seed="320795295" result="Passed" start-time="2026-12-11 21:31:42Z" end-time="2026-12-11 21:31:42Z" duration="0.371248" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1588" name="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(30.0f,0.13f,1.04f,True)" fullname="Sanguo.Tests.NarrowGridRepairTests.ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(30.0f,0.13f,1.04f,True)" methodname="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer" classname="Sanguo.Tests.NarrowGridRepairTests" runstate="Runnable" seed="269424851" result="Passed" start-time="2026-12-11 21:31:42Z" end-time="2026-12-11 21:31:43Z" duration="0.479685" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1589" name="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(30.0f,0.13f,0.96f,False)" fullname="Sanguo.Tests.NarrowGridRepairTests.ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(30.0f,0.13f,0.96f,False)" methodname="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer" classname="Sanguo.Tests.NarrowGridRepairTests" runstate="Runnable" seed="852731466" result="Passed" start-time="2026-12-11 21:31:43Z" end-time="2026-12-11 21:31:43Z" duration="0.404143" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1590" name="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(90.0f,0.13f,1.04f,True)" fullname="Sanguo.Tests.NarrowGridRepairTests.ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(90.0f,0.13f,1.04f,True)" methodname="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer" classname="Sanguo.Tests.NarrowGridRepairTests" runstate="Runnable" seed="970994646" result="Passed" start-time="2026-12-11 21:31:43Z" end-time="2026-12-11 21:31:44Z" duration="0.381058" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1591" name="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(90.0f,0.13f,0.96f,False)" fullname="Sanguo.Tests.NarrowGridRepairTests.ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer(90.0f,0.13f,0.96f,False)" methodname="ThinHallBetweenCoarseSamplesPreservesFootprintAndLayer" classname="Sanguo.Tests.NarrowGridRepairTests" runstate="Runnable" seed="804951372" result="Passed" start-time="2026-12-11 21:31:44Z" end-time="2026-12-11 21:31:44Z" duration="0.361971" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            <test-case id="1853" name="HeightAndHorizontalClearanceMustOverlapAtTheSameParameters(0.7f,False)" fullname="Sanguo.Tests.RegimentTrafficGeometryTests.HeightAndHorizontalClearanceMustOverlapAtTheSameParameters(0.7f,False)" methodname="HeightAndHorizontalClearanceMustOverlapAtTheSameParameters" classname="Sanguo.Tests.RegimentTrafficGeometryTests" runstate="Runnable" seed="535104229" result="Passed" start-time="2026-12-11 21:32:50Z" end-time="2026-12-11 21:32:50Z" duration="0.001513" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1854" name="HeightAndHorizontalClearanceMustOverlapAtTheSameParameters(0.5f,True)" fullname="Sanguo.Tests.RegimentTrafficGeometryTests.HeightAndHorizontalClearanceMustOverlapAtTheSameParameters(0.5f,True)" methodname="HeightAndHorizontalClearanceMustOverlapAtTheSameParameters" classname="Sanguo.Tests.RegimentTrafficGeometryTests" runstate="Runnable" seed="1513766314" result="Passed" start-time="2026-12-11 21:32:50Z" end-time="2026-12-11 21:32:50Z" duration="0.000213" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            <test-case id="1856" name="ProjectedCrossingConflictsOnlyWhereTheHeightsAreClose(False)" fullname="Sanguo.Tests.RegimentTrafficGeometryTests.ProjectedCrossingConflictsOnlyWhereTheHeightsAreClose(False)" methodname="ProjectedCrossingConflictsOnlyWhereTheHeightsAreClose" classname="Sanguo.Tests.RegimentTrafficGeometryTests" runstate="Runnable" seed="1968489054" result="Passed" start-time="2026-12-11 21:32:50Z" end-time="2026-12-11 21:32:50Z" duration="0.000516" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1857" name="ProjectedCrossingConflictsOnlyWhereTheHeightsAreClose(True)" fullname="Sanguo.Tests.RegimentTrafficGeometryTests.ProjectedCrossingConflictsOnlyWhereTheHeightsAreClose(True)" methodname="ProjectedCrossingConflictsOnlyWhereTheHeightsAreClose" classname="Sanguo.Tests.RegimentTrafficGeometryTests" runstate="Runnable" seed="1674519542" result="Passed" start-time="2026-12-11 21:32:50Z" end-time="2026-12-11 21:32:50Z" duration="0.000103" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            <test-case id="1859" name="SameSurfaceRetainsThePhysicalBodyHorizontalClearanceRule" fullname="Sanguo.Tests.RegimentTrafficGeometryTests.SameSurfaceRetainsThePhysicalBodyHorizontalClearanceRule" methodname="SameSurfaceRetainsThePhysicalBodyHorizontalClearanceRule" classname="Sanguo.Tests.RegimentTrafficGeometryTests" runstate="Runnable" seed="1835234105" result="Passed" start-time="2026-12-11 21:32:50Z" end-time="2026-12-11 21:32:50Z" duration="0.000496" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          <test-case id="1873" name="FollowingRegimentWaitsOutsideAndThenTraversesWithoutMemberQueues(False)" fullname="Sanguo.Tests.RegimentTrafficTests.FollowingRegimentWaitsOutsideAndThenTraversesWithoutMemberQueues(False)" methodname="FollowingRegimentWaitsOutsideAndThenTraversesWithoutMemberQueues" classname="Sanguo.Tests.RegimentTrafficTests" runstate="Runnable" seed="1537727571" result="Passed" start-time="2026-12-11 21:32:50Z" end-time="2026-12-11 21:32:50Z" duration="0.321404" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1874" name="FollowingRegimentWaitsOutsideAndThenTraversesWithoutMemberQueues(True)" fullname="Sanguo.Tests.RegimentTrafficTests.FollowingRegimentWaitsOutsideAndThenTraversesWithoutMemberQueues(True)" methodname="FollowingRegimentWaitsOutsideAndThenTraversesWithoutMemberQueues" classname="Sanguo.Tests.RegimentTrafficTests" runstate="Runnable" seed="1578787848" result="Passed" start-time="2026-12-11 21:32:50Z" end-time="2026-12-11 21:32:50Z" duration="0.314704" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            <test-case id="1876" name="GroundAndElevatedNarrowRoutesCanMoveConcurrently(False)" fullname="Sanguo.Tests.RegimentTrafficTests.GroundAndElevatedNarrowRoutesCanMoveConcurrently(False)" methodname="GroundAndElevatedNarrowRoutesCanMoveConcurrently" classname="Sanguo.Tests.RegimentTrafficTests" runstate="Runnable" seed="709831979" result="Passed" start-time="2026-12-11 21:32:50Z" end-time="2026-12-11 21:32:51Z" duration="0.370982" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1877" name="GroundAndElevatedNarrowRoutesCanMoveConcurrently(True)" fullname="Sanguo.Tests.RegimentTrafficTests.GroundAndElevatedNarrowRoutesCanMoveConcurrently(True)" methodname="GroundAndElevatedNarrowRoutesCanMoveConcurrently" classname="Sanguo.Tests.RegimentTrafficTests" runstate="Runnable" seed="1083298967" result="Passed" start-time="2026-12-11 21:32:51Z" end-time="2026-12-11 21:32:51Z" duration="0.277482" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            <test-case id="1861" name="OpposingRegimentsWaitBeforeEnteringAndBothReachTheirDestinations(False)" fullname="Sanguo.Tests.RegimentTrafficTests.OpposingRegimentsWaitBeforeEnteringAndBothReachTheirDestinations(False)" methodname="OpposingRegimentsWaitBeforeEnteringAndBothReachTheirDestinations" classname="Sanguo.Tests.RegimentTrafficTests" runstate="Runnable" seed="654028137" result="Passed" start-time="2026-12-11 21:32:51Z" end-time="2026-12-11 21:32:51Z" duration="0.277742" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1862" name="OpposingRegimentsWaitBeforeEnteringAndBothReachTheirDestinations(True)" fullname="Sanguo.Tests.RegimentTrafficTests.OpposingRegimentsWaitBeforeEnteringAndBothReachTheirDestinations(True)" methodname="OpposingRegimentsWaitBeforeEnteringAndBothReachTheirDestinations" classname="Sanguo.Tests.RegimentTrafficTests" runstate="Runnable" seed="1383229723" result="Passed" start-time="2026-12-11 21:32:51Z" end-time="2026-12-11 21:32:51Z" duration="0.253401" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            <test-case id="1870" name="OwnerDeathRemovesReservationAndLetsWaitingRegimentPass(False)" fullname="Sanguo.Tests.RegimentTrafficTests.OwnerDeathRemovesReservationAndLetsWaitingRegimentPass(False)" methodname="OwnerDeathRemovesReservationAndLetsWaitingRegimentPass" classname="Sanguo.Tests.RegimentTrafficTests" runstate="Runnable" seed="1170497075" result="Passed" start-time="2026-12-11 21:32:51Z" end-time="2026-12-11 21:32:52Z" duration="0.232674" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1871" name="OwnerDeathRemovesReservationAndLetsWaitingRegimentPass(True)" fullname="Sanguo.Tests.RegimentTrafficTests.OwnerDeathRemovesReservationAndLetsWaitingRegimentPass(True)" methodname="OwnerDeathRemovesReservationAndLetsWaitingRegimentPass" classname="Sanguo.Tests.RegimentTrafficTests" runstate="Runnable" seed="385664112" result="Passed" start-time="2026-12-11 21:32:52Z" end-time="2026-12-11 21:32:52Z" duration="0.175201" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            <test-case id="1867" name="StoppedOccupantCanRedirectOutBeforeQueuedOppositeRegiment(False)" fullname="Sanguo.Tests.RegimentTrafficTests.StoppedOccupantCanRedirectOutBeforeQueuedOppositeRegiment(False)" methodname="StoppedOccupantCanRedirectOutBeforeQueuedOppositeRegiment" classname="Sanguo.Tests.RegimentTrafficTests" runstate="Runnable" seed="1283531092" result="Passed" start-time="2026-12-11 21:32:52Z" end-time="2026-12-11 21:32:52Z" duration="0.260112" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1868" name="StoppedOccupantCanRedirectOutBeforeQueuedOppositeRegiment(True)" fullname="Sanguo.Tests.RegimentTrafficTests.StoppedOccupantCanRedirectOutBeforeQueuedOppositeRegiment(True)" methodname="StoppedOccupantCanRedirectOutBeforeQueuedOppositeRegiment" classname="Sanguo.Tests.RegimentTrafficTests" runstate="Runnable" seed="673740344" result="Passed" start-time="2026-12-11 21:32:52Z" end-time="2026-12-11 21:32:52Z" duration="0.334076" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            <test-case id="1864" name="WaitingStopWithdrawsIntentAndPartialCasualtyKeepsOneBody(False)" fullname="Sanguo.Tests.RegimentTrafficTests.WaitingStopWithdrawsIntentAndPartialCasualtyKeepsOneBody(False)" methodname="WaitingStopWithdrawsIntentAndPartialCasualtyKeepsOneBody" classname="Sanguo.Tests.RegimentTrafficTests" runstate="Runnable" seed="1670083676" result="Passed" start-time="2026-12-11 21:32:52Z" end-time="2026-12-11 21:32:53Z" duration="0.286291" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1865" name="WaitingStopWithdrawsIntentAndPartialCasualtyKeepsOneBody(True)" fullname="Sanguo.Tests.RegimentTrafficTests.WaitingStopWithdrawsIntentAndPartialCasualtyKeepsOneBody(True)" methodname="WaitingStopWithdrawsIntentAndPartialCasualtyKeepsOneBody" classname="Sanguo.Tests.RegimentTrafficTests" runstate="Runnable" seed="1288196086" result="Passed" start-time="2026-12-11 21:32:53Z" end-time="2026-12-11 21:32:53Z" duration="0.268204" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            <test-case id="1880" name="PassingCertificateCoversBothSideLanesAndRejectsInsufficientMargins(&quot;open&quot;,True)" fullname="Sanguo.Tests.RegimentWideRouteTests.PassingCertificateCoversBothSideLanesAndRejectsInsufficientMargins(&quot;open&quot;,True)" methodname="PassingCertificateCoversBothSideLanesAndRejectsInsufficientMargins" classname="Sanguo.Tests.RegimentWideRouteTests" runstate="Runnable" seed="548580697" result="Passed" start-time="2026-12-11 21:32:53Z" end-time="2026-12-11 21:32:53Z" duration="0.004805" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1881" name="PassingCertificateCoversBothSideLanesAndRejectsInsufficientMargins(&quot;rock&quot;,False)" fullname="Sanguo.Tests.RegimentWideRouteTests.PassingCertificateCoversBothSideLanesAndRejectsInsufficientMargins(&quot;rock&quot;,False)" methodname="PassingCertificateCoversBothSideLanesAndRejectsInsufficientMargins" classname="Sanguo.Tests.RegimentWideRouteTests" runstate="Runnable" seed="543690520" result="Passed" start-time="2026-12-11 21:32:53Z" end-time="2026-12-11 21:32:53Z" duration="0.004145" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1882" name="PassingCertificateCoversBothSideLanesAndRejectsInsufficientMargins(&quot;water&quot;,False)" fullname="Sanguo.Tests.RegimentWideRouteTests.PassingCertificateCoversBothSideLanesAndRejectsInsufficientMargins(&quot;water&quot;,False)" methodname="PassingCertificateCoversBothSideLanesAndRejectsInsufficientMargins" classname="Sanguo.Tests.RegimentWideRouteTests" runstate="Runnable" seed="2036233952" result="Passed" start-time="2026-12-11 21:32:53Z" end-time="2026-12-11 21:32:53Z" duration="0.002257" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1883" name="PassingCertificateCoversBothSideLanesAndRejectsInsufficientMargins(&quot;edge&quot;,False)" fullname="Sanguo.Tests.RegimentWideRouteTests.PassingCertificateCoversBothSideLanesAndRejectsInsufficientMargins(&quot;edge&quot;,False)" methodname="PassingCertificateCoversBothSideLanesAndRejectsInsufficientMargins" classname="Sanguo.Tests.RegimentWideRouteTests" runstate="Runnable" seed="1836369567" result="Passed" start-time="2026-12-11 21:32:53Z" end-time="2026-12-11 21:32:53Z" duration="0.002075" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            <test-case id="1940" name="CasualtyStaysAtDeathPositionWhileLivingMembersMoveTogether" fullname="Sanguo.Tests.SingleCellRegimentMovementTests.CasualtyStaysAtDeathPositionWhileLivingMembersMoveTogether" methodname="CasualtyStaysAtDeathPositionWhileLivingMembersMoveTogether" classname="Sanguo.Tests.SingleCellRegimentMovementTests" runstate="Runnable" seed="173483887" result="Passed" start-time="2026-12-11 21:32:58Z" end-time="2026-12-11 21:32:58Z" duration="0.117721" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1946" name="ClosingGateAdmitsOnlyOriginalOccupantAndDeathReleasesClosure" fullname="Sanguo.Tests.SingleCellRegimentMovementTests.ClosingGateAdmitsOnlyOriginalOccupantAndDeathReleasesClosure" methodname="ClosingGateAdmitsOnlyOriginalOccupantAndDeathReleasesClosure" classname="Sanguo.Tests.SingleCellRegimentMovementTests" runstate="Runnable" seed="139296852" result="Passed" start-time="2026-12-11 21:32:58Z" end-time="2026-12-11 21:32:59Z" duration="0.422623" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1938" name="EntireRegimentCrossesGateWithoutAnyMemberDispatch" fullname="Sanguo.Tests.SingleCellRegimentMovementTests.EntireRegimentCrossesGateWithoutAnyMemberDispatch" methodname="EntireRegimentCrossesGateWithoutAnyMemberDispatch" classname="Sanguo.Tests.SingleCellRegimentMovementTests" runstate="Runnable" seed="1108607124" result="Passed" start-time="2026-12-11 21:32:59Z" end-time="2026-12-11 21:32:59Z" duration="0.295995" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1944" name="InvalidReplacementPreservesCurrentRouteAndValidReplacementIsImmediate" fullname="Sanguo.Tests.SingleCellRegimentMovementTests.InvalidReplacementPreservesCurrentRouteAndValidReplacementIsImmediate" methodname="InvalidReplacementPreservesCurrentRouteAndValidReplacementIsImmediate" classname="Sanguo.Tests.SingleCellRegimentMovementTests" runstate="Runnable" seed="1583561780" result="Passed" start-time="2026-12-11 21:32:59Z" end-time="2026-12-11 21:32:59Z" duration="0.242184" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1933" name="OneBodyAndOneQueryMoveEveryLivingMemberTogether(1,1)" fullname="Sanguo.Tests.SingleCellRegimentMovementTests.OneBodyAndOneQueryMoveEveryLivingMemberTogether(1,1)" methodname="OneBodyAndOneQueryMoveEveryLivingMemberTogether" classname="Sanguo.Tests.SingleCellRegimentMovementTests" runstate="Runnable" seed="1129768590" result="Passed" start-time="2026-12-11 21:32:59Z" end-time="2026-12-11 21:32:59Z" duration="0.097119" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1934" name="OneBodyAndOneQueryMoveEveryLivingMemberTogether(36,6)" fullname="Sanguo.Tests.SingleCellRegimentMovementTests.OneBodyAndOneQueryMoveEveryLivingMemberTogether(36,6)" methodname="OneBodyAndOneQueryMoveEveryLivingMemberTogether" classname="Sanguo.Tests.SingleCellRegimentMovementTests" runstate="Runnable" seed="798674650" result="Passed" start-time="2026-12-11 21:32:59Z" end-time="2026-12-11 21:33:00Z" duration="0.144116" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1935" name="OneBodyAndOneQueryMoveEveryLivingMemberTogether(256,16)" fullname="Sanguo.Tests.SingleCellRegimentMovementTests.OneBodyAndOneQueryMoveEveryLivingMemberTogether(256,16)" methodname="OneBodyAndOneQueryMoveEveryLivingMemberTogether" classname="Sanguo.Tests.SingleCellRegimentMovementTests" runstate="Runnable" seed="729468785" result="Passed" start-time="2026-12-11 21:33:00Z" end-time="2026-12-11 21:33:00Z" duration="0.593619" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            <test-case id="1947" name="OverlappingProxySpawnRejectsAtomicallyWhileOverlappingVisualsAreAllowed" fullname="Sanguo.Tests.SingleCellRegimentMovementTests.OverlappingProxySpawnRejectsAtomicallyWhileOverlappingVisualsAreAllowed" methodname="OverlappingProxySpawnRejectsAtomicallyWhileOverlappingVisualsAreAllowed" classname="Sanguo.Tests.SingleCellRegimentMovementTests" runstate="Runnable" seed="299473039" result="Passed" start-time="2026-12-11 21:33:00Z" end-time="2026-12-11 21:33:00Z" duration="0.032100" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1941" name="StairTraversalKeepsOneAnchorLayerAndAllowsImmediateStopAndRedirect(False)" fullname="Sanguo.Tests.SingleCellRegimentMovementTests.StairTraversalKeepsOneAnchorLayerAndAllowsImmediateStopAndRedirect(False)" methodname="StairTraversalKeepsOneAnchorLayerAndAllowsImmediateStopAndRedirect" classname="Sanguo.Tests.SingleCellRegimentMovementTests" runstate="Runnable" seed="1252697488" result="Passed" start-time="2026-12-11 21:33:00Z" end-time="2026-12-11 21:33:01Z" duration="0.400803" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1942" name="StairTraversalKeepsOneAnchorLayerAndAllowsImmediateStopAndRedirect(True)" fullname="Sanguo.Tests.SingleCellRegimentMovementTests.StairTraversalKeepsOneAnchorLayerAndAllowsImmediateStopAndRedirect(True)" methodname="StairTraversalKeepsOneAnchorLayerAndAllowsImmediateStopAndRedirect" classname="Sanguo.Tests.SingleCellRegimentMovementTests" runstate="Runnable" seed="1923404002" result="Passed" start-time="2026-12-11 21:33:01Z" end-time="2026-12-11 21:33:01Z" duration="0.231669" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            <test-case id="1939" name="StopInsideGateKeepsOneBodyOccupiedAndRedirectsWithoutRegrouping" fullname="Sanguo.Tests.SingleCellRegimentMovementTests.StopInsideGateKeepsOneBodyOccupiedAndRedirectsWithoutRegrouping" methodname="StopInsideGateKeepsOneBodyOccupiedAndRedirectsWithoutRegrouping" classname="Sanguo.Tests.SingleCellRegimentMovementTests" runstate="Runnable" seed="973154037" result="Passed" start-time="2026-12-11 21:33:01Z" end-time="2026-12-11 21:33:01Z" duration="0.254701" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1945" name="TwoProxiesBlockBodiesButAllowVisibleFormationsToOverlap" fullname="Sanguo.Tests.SingleCellRegimentMovementTests.TwoProxiesBlockBodiesButAllowVisibleFormationsToOverlap" methodname="TwoProxiesBlockBodiesButAllowVisibleFormationsToOverlap" classname="Sanguo.Tests.SingleCellRegimentMovementTests" runstate="Runnable" seed="2083963923" result="Passed" start-time="2026-12-11 21:33:01Z" end-time="2026-12-11 21:33:01Z" duration="0.120094" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1937" name="VisibleMembersCanOverlapWallsWhileBodyAnchorRemainsLegal" fullname="Sanguo.Tests.SingleCellRegimentMovementTests.VisibleMembersCanOverlapWallsWhileBodyAnchorRemainsLegal" methodname="VisibleMembersCanOverlapWallsWhileBodyAnchorRemainsLegal" classname="Sanguo.Tests.SingleCellRegimentMovementTests" runstate="Runnable" seed="231741765" result="Passed" start-time="2026-12-11 21:33:01Z" end-time="2026-12-11 21:33:02Z" duration="0.244388" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          <test-case id="2018" name="DiagonalNearRockCorner_RejectsSweptFootprintEvenWhenBothEndsAreLegal" fullname="Sanguo.Tests.SurfaceNavigationTests.DiagonalNearRockCorner_RejectsSweptFootprintEvenWhenBothEndsAreLegal" methodname="DiagonalNearRockCorner_RejectsSweptFootprintEvenWhenBothEndsAreLegal" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="96677265" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.002275" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="2028" name="DirectedPortal_ProvidesSupportButDoesNotGrantReverseTravel" fullname="Sanguo.Tests.SurfaceNavigationTests.DirectedPortal_ProvidesSupportButDoesNotGrantReverseTravel" methodname="DirectedPortal_ProvidesSupportButDoesNotGrantReverseTravel" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="457846127" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.022703" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="2032" name="EditedSourceOrOldCompilerSnapshot_CannotStartNavigation" fullname="Sanguo.Tests.SurfaceNavigationTests.EditedSourceOrOldCompilerSnapshot_CannotStartNavigation" methodname="EditedSourceOrOldCompilerSnapshot_CannotStartNavigation" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="1111668574" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.002588" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="2023" name="GateClosedOpenDestroyed_ChangesGroundRouteButNotWallTopConnectivity" fullname="Sanguo.Tests.SurfaceNavigationTests.GateClosedOpenDestroyed_ChangesGroundRouteButNotWallTopConnectivity" methodname="GateClosedOpenDestroyed_ChangesGroundRouteButNotWallTopConnectivity" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="1122991616" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.030893" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="2006" name="GeometryBatchMatchesUncachedQueriesWithMutableProfileAndReleasesOnDispose" fullname="Sanguo.Tests.SurfaceNavigationTests.GeometryBatchMatchesUncachedQueriesWithMutableProfileAndReleasesOnDispose" methodname="GeometryBatchMatchesUncachedQueriesWithMutableProfileAndReleasesOnDispose" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="1698717608" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.147653" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="2008" name="GeometryBatchNestingSharesResultsAndRejectsOutOfOrderDispose" fullname="Sanguo.Tests.SurfaceNavigationTests.GeometryBatchNestingSharesResultsAndRejectsOutOfOrderDispose" methodname="GeometryBatchNestingSharesResultsAndRejectsOutOfOrderDispose" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="1269921121" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.003171" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="2007" name="GeometryBatchSeparatesGateChangesEvenWithoutRevisionAndReplacementObjects" fullname="Sanguo.Tests.SurfaceNavigationTests.GeometryBatchSeparatesGateChangesEvenWithoutRevisionAndReplacementObjects" methodname="GeometryBatchSeparatesGateChangesEvenWithoutRevisionAndReplacementObjects" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="1120417849" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.004737" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="2020" name="GroundStairWallRoute_IsBidirectionalAndHasContinuousHeight(False)" fullname="Sanguo.Tests.SurfaceNavigationTests.GroundStairWallRoute_IsBidirectionalAndHasContinuousHeight(False)" methodname="GroundStairWallRoute_IsBidirectionalAndHasContinuousHeight" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="1446796896" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.022695" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2021" name="GroundStairWallRoute_IsBidirectionalAndHasContinuousHeight(True)" fullname="Sanguo.Tests.SurfaceNavigationTests.GroundStairWallRoute_IsBidirectionalAndHasContinuousHeight(True)" methodname="GroundStairWallRoute_IsBidirectionalAndHasContinuousHeight" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="743119493" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.019392" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            <test-case id="2029" name="MissingDiagonalChunks_DoNotAllowCornerTeleport" fullname="Sanguo.Tests.SurfaceNavigationTests.MissingDiagonalChunks_DoNotAllowCornerTeleport" methodname="MissingDiagonalChunks_DoNotAllowCornerTeleport" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="1177188463" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.013011" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="2030" name="NegativeChunkExpansion_HasContinuousCrossSeamRoute" fullname="Sanguo.Tests.SurfaceNavigationTests.NegativeChunkExpansion_HasContinuousCrossSeamRoute" methodname="NegativeChunkExpansion_HasContinuousCrossSeamRoute" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="1952103742" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.015061" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="2025" name="OccupantOnWallTop_DoesNotPreventGroundGateClosing" fullname="Sanguo.Tests.SurfaceNavigationTests.OccupantOnWallTop_DoesNotPreventGroundGateClosing" methodname="OccupantOnWallTop_DoesNotPreventGroundGateClosing" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="1574264857" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.002457" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="2024" name="OccupiedGate_DefersClosingAndDeadMemberReleasesIt" fullname="Sanguo.Tests.SurfaceNavigationTests.OccupiedGate_DefersClosingAndDeadMemberReleasesIt" methodname="OccupiedGate_DefersClosingAndDeadMemberReleasesIt" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="299779785" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.002765" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="2004" name="PathQueryGeometryReuseEndsBeforeNextUnscopedQuery" fullname="Sanguo.Tests.SurfaceNavigationTests.PathQueryGeometryReuseEndsBeforeNextUnscopedQuery" methodname="PathQueryGeometryReuseEndsBeforeNextUnscopedQuery" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="1116655594" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.010027" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="2005" name="PathQueryJoinsCallerGeometryScopeWithoutDisposingIt" fullname="Sanguo.Tests.SurfaceNavigationTests.PathQueryJoinsCallerGeometryScopeWithoutDisposingIt" methodname="PathQueryJoinsCallerGeometryScopeWithoutDisposingIt" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="1934252574" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.010578" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="2012" name="PortalFootprintKeepsWaterAndMissingChunkBoundaries(False,4.4f,False)" fullname="Sanguo.Tests.SurfaceNavigationTests.PortalFootprintKeepsWaterAndMissingChunkBoundaries(False,4.4f,False)" methodname="PortalFootprintKeepsWaterAndMissingChunkBoundaries" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="1844449471" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.003657" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2013" name="PortalFootprintKeepsWaterAndMissingChunkBoundaries(False,4.6f,True)" fullname="Sanguo.Tests.SurfaceNavigationTests.PortalFootprintKeepsWaterAndMissingChunkBoundaries(False,4.6f,True)" methodname="PortalFootprintKeepsWaterAndMissingChunkBoundaries" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="1518764782" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.002874" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2014" name="PortalFootprintKeepsWaterAndMissingChunkBoundaries(True,7.6f,True)" fullname="Sanguo.Tests.SurfaceNavigationTests.PortalFootprintKeepsWaterAndMissingChunkBoundaries(True,7.6f,True)" methodname="PortalFootprintKeepsWaterAndMissingChunkBoundaries" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="1484506881" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.006634" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2015" name="PortalFootprintKeepsWaterAndMissingChunkBoundaries(True,8.4f,False)" fullname="Sanguo.Tests.SurfaceNavigationTests.PortalFootprintKeepsWaterAndMissingChunkBoundaries(True,8.4f,False)" methodname="PortalFootprintKeepsWaterAndMissingChunkBoundaries" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="1137662544" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.016453" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            <test-case id="2026" name="PortalJointFootprint_PassesOpeningWithoutShrinkingEachRoomClosed" fullname="Sanguo.Tests.SurfaceNavigationTests.PortalJointFootprint_PassesOpeningWithoutShrinkingEachRoomClosed" methodname="PortalJointFootprint_PassesOpeningWithoutShrinkingEachRoomClosed" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="620127646" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.029849" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="2009" name="PortalSupportBatchMatchesFreshGeometryAcrossGateAndProfileChanges(0.18f)" fullname="Sanguo.Tests.SurfaceNavigationTests.PortalSupportBatchMatchesFreshGeometryAcrossGateAndProfileChanges(0.18f)" methodname="PortalSupportBatchMatchesFreshGeometryAcrossGateAndProfileChanges" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="746710946" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.034903" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2010" name="PortalSupportBatchMatchesFreshGeometryAcrossGateAndProfileChanges(0.5f)" fullname="Sanguo.Tests.SurfaceNavigationTests.PortalSupportBatchMatchesFreshGeometryAcrossGateAndProfileChanges(0.5f)" methodname="PortalSupportBatchMatchesFreshGeometryAcrossGateAndProfileChanges" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="2056123494" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.024120" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            <test-case id="2027" name="PortalTooNarrowAndUnknownProfile_AreRejected" fullname="Sanguo.Tests.SurfaceNavigationTests.PortalTooNarrowAndUnknownProfile_AreRejected" methodname="PortalTooNarrowAndUnknownProfile_AreRejected" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="2009341239" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.027051" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="2019" name="ProjectedOverlap_DoesNotConnectGroundToWallWithoutStairs" fullname="Sanguo.Tests.SurfaceNavigationTests.ProjectedOverlap_DoesNotConnectGroundToWallWithoutStairs" methodname="ProjectedOverlap_DoesNotConnectGroundToWallWithoutStairs" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="2066420409" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.041475" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="2034" name="RebuiltAssetObject_InvalidatesAnExistingNavigatorAndItsFollower" fullname="Sanguo.Tests.SurfaceNavigationTests.RebuiltAssetObject_InvalidatesAnExistingNavigatorAndItsFollower" methodname="RebuiltAssetObject_InvalidatesAnExistingNavigatorAndItsFollower" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="262901196" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.016118" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="2001" name="ReentrantSearchAndObserverFailureLeaveOuterAndLaterSearchesIndependent(False)" fullname="Sanguo.Tests.SurfaceNavigationTests.ReentrantSearchAndObserverFailureLeaveOuterAndLaterSearchesIndependent(False)" methodname="ReentrantSearchAndObserverFailureLeaveOuterAndLaterSearchesIndependent" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="1397376574" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.011329" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2002" name="ReentrantSearchAndObserverFailureLeaveOuterAndLaterSearchesIndependent(True)" fullname="Sanguo.Tests.SurfaceNavigationTests.ReentrantSearchAndObserverFailureLeaveOuterAndLaterSearchesIndependent(True)" methodname="ReentrantSearchAndObserverFailureLeaveOuterAndLaterSearchesIndependent" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="86195326" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.009415" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            <test-case id="2000" name="RepeatedSearchDoesNotMutateEarlierPathResults" fullname="Sanguo.Tests.SurfaceNavigationTests.RepeatedSearchDoesNotMutateEarlierPathResults" methodname="RepeatedSearchDoesNotMutateEarlierPathResults" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="1003317877" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.010650" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="2033" name="RoadCost_PrefersASafeCheaperRoadDetour" fullname="Sanguo.Tests.SurfaceNavigationTests.RoadCost_PrefersASafeCheaperRoadDetour" methodname="RoadCost_PrefersASafeCheaperRoadDetour" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="885097139" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.020497" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="2031" name="RoadPaint_DoesNotMakeWaterWalkable" fullname="Sanguo.Tests.SurfaceNavigationTests.RoadPaint_DoesNotMakeWaterWalkable" methodname="RoadPaint_DoesNotMakeWaterWalkable" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="1563186999" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.008159" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="2017" name="RockDetour_UsesFootprintSafeSegmentsNotStraightThroughObstacle" fullname="Sanguo.Tests.SurfaceNavigationTests.RockDetour_UsesFootprintSafeSegmentsNotStraightThroughObstacle" methodname="RockDetour_UsesFootprintSafeSegmentsNotStraightThroughObstacle" classname="Sanguo.Tests.SurfaceNavigationTests" runstate="Runnable" seed="1656447983" result="Passed" start-time="2026-12-11 21:33:02Z" end-time="2026-12-11 21:33:02Z" duration="0.010447" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </four-biomes-historical-extract>

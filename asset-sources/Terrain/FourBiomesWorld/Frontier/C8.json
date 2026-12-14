@@ -1,0 +1,65 @@
+{
+  "source": "项目内由 build_frontier.py 制作网格和 UV，再从模型绘制图集。",
+  "license": "项目原创。未引入外部模型或贴图。",
+  "generatorSha256": "CCFD490CD45A747CA117985B17D5C7B875B81E7224DB5521AE5951B625AF085C",
+  "originalExportGeneratorSha256": "80F56B6D963B61187702A58560488389009DA0ECA23E2E6B23413D7F63A8163A",
+  "sharedSourceNote": "生成器增加地域城分支，原版模型、图集和可编辑工程保持 r2 原文件。原导出时脚本哈希单独保留。",
+  "records": [
+    {
+      "assetId": "FrontierLandmarks",
+      "familyId": "FourBiomesFrontier",
+      "revision": 2,
+      "toolMode": "Blender 5.1.2",
+      "referenceRoles": [
+        "四境构图与色彩",
+        "系统城与高地导航面"
+      ],
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/Frontier/Frontier.blend",
+      "rawFileHash": "A5C224E0C771D03164367120F1130A23C3DEBD40117473B9330FF88905CB671E",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/Frontier/Resources/FourBiomesFrontier/Frontier.fbx",
+      "runtimeFileHash": "F93C40FCA5E155D85C9B5FAF9CC3F357C4516DE4C2006B09C934989348D9145D",
+      "atlasGroup": "FourBiomesFrontier",
+      "footprintRef": "SystemCityGeometry / TerraceGeometry",
+      "occlusionRef": "FrontierView",
+      "qaState": "editor-verified",
+      "evidence": [
+        "tasks/frontier_look/README.md",
+        "tasks/frontier_look/index.html"
+      ],
+      "triangles": {
+        "Citadel": 10852,
+        "Door": 420,
+        "Terrace": 3451
+      },
+      "alphaMode": "vertex shadow opacity"
+    },
+    {
+      "assetId": "FrontierPaint",
+      "familyId": "FourBiomesFrontier",
+      "revision": 2,
+      "toolMode": "Blender 5.1.2",
+      "referenceRoles": [
+        "四境构图与色彩",
+        "系统城与高地导航面"
+      ],
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/Frontier/paint_atlas.py",
+      "rawFileHash": "AF4095BFDCB9AB779C584C5A9357B6FCAC8EA8D1D3844774A76384BE2E1FECA3",
+      "originalExportRawSha256": "72415AA89E11593AC4A3A9BDF959A3938A71BA770D5F0F39C0AE1B3D73690888",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/Frontier/Resources/FourBiomesFrontier/FrontierPaint.png",
+      "runtimeFileHash": "CD147040B30D7AA9C1462A730798A497399168BAD5A33A5ACA91F690EEB5ED75",
+      "atlasGroup": "FourBiomesFrontier",
+      "footprintRef": "SystemCityGeometry / TerraceGeometry",
+      "occlusionRef": "FrontierView",
+      "qaState": "editor-verified",
+      "evidence": [
+        "tasks/frontier_look/README.md",
+        "tasks/frontier_look/index.html"
+      ],
+      "canvasPx": {
+        "x": 1024,
+        "y": 1024
+      },
+      "alphaMode": "opaque"
+    }
+  ]
+}

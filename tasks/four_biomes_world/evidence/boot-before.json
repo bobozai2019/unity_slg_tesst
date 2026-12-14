@@ -1,0 +1,202 @@
+[
+  {
+    "network": "lan",
+    "engine_ready_ms": 1720,
+    "first_map_ms": 4954,
+    "pan_verified_ms": 5565,
+    "events": [
+      [
+        4122,
+        "[BiomeWorld] lod=2 size=59.00"
+      ],
+      [
+        4245,
+        "[BiomeWorld] load tile-3-4 | loads=1 unloads=0 bundles=3 failures=0 allocated=69347617"
+      ],
+      [
+        4623,
+        "[BiomeWorld] load tile-4-4 | loads=2 unloads=0 bundles=3 failures=0 allocated=70521140"
+      ],
+      [
+        4758,
+        "[BiomeWorld] load tile-3-5 | loads=3 unloads=0 bundles=5 failures=0 allocated=74804529"
+      ],
+      [
+        4772,
+        "[BiomeWorld] load tile-4-5 | loads=4 unloads=0 bundles=5 failures=0 allocated=76266440"
+      ]
+    ],
+    "resources": [
+      [
+        "http://100.102.125.4:18754/TemplateData/style.css",
+        143,
+        1448
+      ],
+      [
+        "http://100.102.125.4:18754/Build/FourBiomesWorld.loader.js?v=four-v2",
+        168.19999998807907,
+        26982
+      ],
+      [
+        "http://100.102.125.4:18754/TemplateData/unity-logo-dark.png",
+        175.5,
+        3042
+      ],
+      [
+        "http://100.102.125.4:18754/TemplateData/progress-bar-empty-dark.png",
+        174.59999999403954,
+        96
+      ],
+      [
+        "http://100.102.125.4:18754/TemplateData/progress-bar-full-dark.png",
+        175.69999998807907,
+        74
+      ],
+      [
+        "http://100.102.125.4:18754/Build/FourBiomesWorld.framework.js.gz?v=four-v2",
+        326.09999999403954,
+        89995
+      ],
+      [
+        "http://100.102.125.4:18754/Build/FourBiomesWorld.data.gz?v=four-v2",
+        719.4000000059605,
+        5239107
+      ],
+      [
+        "http://100.102.125.4:18754/Build/FourBiomesWorld.wasm.gz?v=four-v2",
+        888.3000000119209,
+        14124866
+      ],
+      [
+        "http://100.102.125.4:18754/TemplateData/favicon.ico",
+        699.1999999880791,
+        2305
+      ],
+      [
+        "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/palette.bundle?v=1a21cb69e0aab791ba519154533786917dad7fb6b224ef07841702b980db3041",
+        4052.9000000059605,
+        207236
+      ],
+      [
+        "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-4-4.bundle?v=d0476a98ebec82a2fac16239462e54b65f83ed305c8b10a3aa4988481cc383fb",
+        4146.4000000059605,
+        1039209
+      ],
+      [
+        "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-3-4.bundle?v=23769f9a19fa0f047e61df734f3c2d386be3a64d38de91db9947e51dc9b2d96f",
+        4142.4000000059605,
+        2017736
+      ],
+      [
+        "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-4-5.bundle?v=6e5abdf9afb6ccbe1348bd8f0d2539e3597c1a8951c286a969be17469c75bfeb",
+        4636,
+        1203938
+      ],
+      [
+        "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-3-5.bundle?v=7fd6e5625f1784c33ce65d8e08cb792808362a406aa20b75be80d65b8d271982",
+        4630.9000000059605,
+        1166123
+      ]
+    ]
+  },
+  {
+    "network": "20Mbps-40ms",
+    "engine_ready_ms": 9188,
+    "first_map_ms": 12980,
+    "pan_verified_ms": 14187,
+    "events": [
+      [
+        11663,
+        "[BiomeWorld] lod=2 size=59.00"
+      ],
+      [
+        12598,
+        "[BiomeWorld] load tile-4-4 | loads=1 unloads=0 bundles=2 failures=0 allocated=66392984"
+      ],
+      [
+        13054,
+        "[BiomeWorld] load tile-3-4 | loads=2 unloads=0 bundles=3 failures=0 allocated=70824540"
+      ],
+      [
+        13897,
+        "[BiomeWorld] load tile-4-5 | loads=3 unloads=0 bundles=4 failures=0 allocated=74625471"
+      ],
+      [
+        14012,
+        "[BiomeWorld] load tile-3-5 | loads=4 unloads=0 bundles=5 failures=0 allocated=76270216"
+      ]
+    ],
+    "resources": [
+      [
+        "http://100.102.125.4:18754/TemplateData/style.css",
+        97.59999999403954,
+        1448
+      ],
+      [
+        "http://100.102.125.4:18754/Build/FourBiomesWorld.loader.js?v=four-v2",
+        198.5,
+        26982
+      ],
+      [
+        "http://100.102.125.4:18754/TemplateData/unity-logo-dark.png",
+        194.19999998807907,
+        3042
+      ],
+      [
+        "http://100.102.125.4:18754/TemplateData/progress-bar-empty-dark.png",
+        191.80000001192093,
+        96
+      ],
+      [
+        "http://100.102.125.4:18754/TemplateData/progress-bar-full-dark.png",
+        192,
+        74
+      ],
+      [
+        "http://100.102.125.4:18754/Build/FourBiomesWorld.framework.js.gz?v=four-v2",
+        320.90000000596046,
+        89995
+      ],
+      [
+        "http://100.102.125.4:18754/Build/FourBiomesWorld.data.gz?v=four-v2",
+        4501.4000000059605,
+        5239107
+      ],
+      [
+        "http://100.102.125.4:18754/Build/FourBiomesWorld.wasm.gz?v=four-v2",
+        8370.90000000596,
+        14124866
+      ],
+      [
+        "http://100.102.125.4:18754/TemplateData/favicon.ico",
+        395,
+        2305
+      ],
+      [
+        "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/palette.bundle?v=1a21cb69e0aab791ba519154533786917dad7fb6b224ef07841702b980db3041",
+        11632.199999988079,
+        207236
+      ],
+      [
+        "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-4-4.bundle?v=d0476a98ebec82a2fac16239462e54b65f83ed305c8b10a3aa4988481cc383fb",
+        12558.59999999404,
+        1039209
+      ],
+      [
+        "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-3-4.bundle?v=23769f9a19fa0f047e61df734f3c2d386be3a64d38de91db9947e51dc9b2d96f",
+        13015,
+        2017736
+      ],
+      [
+        "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-4-5.bundle?v=6e5abdf9afb6ccbe1348bd8f0d2539e3597c1a8951c286a969be17469c75bfeb",
+        13865.300000011921,
+        1203938
+      ],
+      [
+        "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-3-5.bundle?v=7fd6e5625f1784c33ce65d8e08cb792808362a406aa20b75be80d65b8d271982",
+        13961,
+        1166123
+      ]
+    ]
+  }
+]

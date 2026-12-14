@@ -1,0 +1,675 @@
+{
+  "startup_asset_requests_including_palette": 5,
+  "peak_tiles": 9,
+  "return_tiles": 4,
+  "peak_resident_splat_bytes": 4718592,
+  "return_resident_splat_bytes": 2097152,
+  "route_fps": 59.12,
+  "route_p95_ms": 16.8,
+  "route_p99_ms": 18.6,
+  "route_max_ms": 83.3,
+  "requests": [
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/palette.bundle?v=1a21cb69e0aab791ba519154533786917dad7fb6b224ef07841702b980db3041",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-4-4.bundle?v=d0476a98ebec82a2fac16239462e54b65f83ed305c8b10a3aa4988481cc383fb",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-3-4.bundle?v=23769f9a19fa0f047e61df734f3c2d386be3a64d38de91db9947e51dc9b2d96f",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-4-5.bundle?v=6e5abdf9afb6ccbe1348bd8f0d2539e3597c1a8951c286a969be17469c75bfeb",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-3-5.bundle?v=7fd6e5625f1784c33ce65d8e08cb792808362a406aa20b75be80d65b8d271982",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-2-4.bundle?v=c484bea64e8df805d29b4d674f13a4c45ef08ecd3732bdc329ef543b17d02a17",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-2-5.bundle?v=9aaaf809955c14a5762e9e206fe03f22107810af66aa715db8194b432b41aea9",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-3-3.bundle?v=5ab190442ad479940d1c87e4d2983d2fb36d321cf5d51f40a0d7d5594e069485",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-4-3.bundle?v=6b5566b4dee13c60f85a06f61b435dbe7568cac5c79ad296dc92386e78f5fce1",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-2-3.bundle?v=24e1c70c4ce24d98900c8d93c243842bee5470b023d0232eee0dbb11be69297c",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-1-3.bundle?v=a7932e5ad7bc109d8ee7539fe49afef9eda208a06d8488119c9eb095e6f3b1e6",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-1-4.bundle?v=c980c6f8278cb7dda3e33e853c3de768387b0e4202f51b48513ff8785a361022",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-4-4.bundle?v=d0476a98ebec82a2fac16239462e54b65f83ed305c8b10a3aa4988481cc383fb",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-4-3.bundle?v=6b5566b4dee13c60f85a06f61b435dbe7568cac5c79ad296dc92386e78f5fce1",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-5-4.bundle?v=ca88fccf66bface74337ae422b77ed2063fe9a24d83dccad042fa68b156a13c4",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-5-3.bundle?v=3346c27c6dfc8b5722d6f417ccb3199023e171bb35beb488a8b9cd0ffdb87b7b",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-6-4.bundle?v=e22a91fc14f9bb99a458e8ed1355975e20d2d088505024ecec3c52cb56a4fff4",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-6-3.bundle?v=33d58c42cb85871c5deb6dd24bf8166b2968b32bbf15a3b645abd376443a57b7",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-4-5.bundle?v=6e5abdf9afb6ccbe1348bd8f0d2539e3597c1a8951c286a969be17469c75bfeb",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-5-5.bundle?v=b874100fa691be805558d3d8afbba6c01f6ad5e96961bb794479a30d24db5d0d",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-6-5.bundle?v=9634f54df29292b8fd77798fcf7309675dc9d657d73636318fd6cdd1acd24a46",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-5-6.bundle?v=564c39791cf3473c09b6268eaecc2f75d926ed9097969d36a52843d84c361478",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-4-6.bundle?v=6b2c6b5008b5fda85a8d8bf6c052312b7a7d07c8f2a4a3d689711d4800151946",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-6-6.bundle?v=9f9c054cfd8230cc26700c46c003593fd8d34e0815c57062182d728325a1db10",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-3-5.bundle?v=7fd6e5625f1784c33ce65d8e08cb792808362a406aa20b75be80d65b8d271982",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-3-6.bundle?v=6ea537404040cbbfcca486c182a4c77e2c27535a8022f8fb5158ba9d767d3633",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-2-5.bundle?v=9aaaf809955c14a5762e9e206fe03f22107810af66aa715db8194b432b41aea9",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-2-6.bundle?v=f423d1f3dce6aaa1d08769faa1f2ac7d5afae4c2b366e47fd774eff79ee05b84",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-1-5.bundle?v=b0e0cca59b422f3fd08882fa494721d68abd6cea0281c78781164cb1ed434d94",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-1-6.bundle?v=98314cfcb03e11c7a70dee9ba760f8658ee252dc29e81a465ee53dab9c2b095c",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-1-4.bundle?v=c980c6f8278cb7dda3e33e853c3de768387b0e4202f51b48513ff8785a361022",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-2-4.bundle?v=c484bea64e8df805d29b4d674f13a4c45ef08ecd3732bdc329ef543b17d02a17",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-3-4.bundle?v=23769f9a19fa0f047e61df734f3c2d386be3a64d38de91db9947e51dc9b2d96f",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-0-4.bundle?v=6ed73cc4e32032a15f46a192efef5afd40664f09432c163c96ea3b5db7bfe261",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-0-5.bundle?v=01278bd6cb557c1635185cae5bc1c12d9db5d908b3e0094f031aad803a9ffdd8",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-3-4.bundle?v=23769f9a19fa0f047e61df734f3c2d386be3a64d38de91db9947e51dc9b2d96f",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-3-5.bundle?v=7fd6e5625f1784c33ce65d8e08cb792808362a406aa20b75be80d65b8d271982",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-4-4.bundle?v=d0476a98ebec82a2fac16239462e54b65f83ed305c8b10a3aa4988481cc383fb",
+      200
+    ],
+    [
+      "http://100.102.125.4:18754/StreamingAssets/BiomeWorld/tile-4-5.bundle?v=6e5abdf9afb6ccbe1348bd8f0d2539e3597c1a8951c286a969be17469c75bfeb",
+      200
+    ]
+  ],
+  "events": [
+    {
+      "operation": "load",
+      "tile": "tile-4-4",
+      "bundles": 3,
+      "allocated_bytes": 67473528,
+      "resident_splat_texel_bytes": 524288
+    },
+    {
+      "operation": "load",
+      "tile": "tile-3-4",
+      "bundles": 3,
+      "allocated_bytes": 70520992,
+      "resident_splat_texel_bytes": 1048576
+    },
+    {
+      "operation": "load",
+      "tile": "tile-4-5",
+      "bundles": 5,
+      "allocated_bytes": 74873096,
+      "resident_splat_texel_bytes": 1572864
+    },
+    {
+      "operation": "load",
+      "tile": "tile-3-5",
+      "bundles": 5,
+      "allocated_bytes": 76266332,
+      "resident_splat_texel_bytes": 2097152
+    },
+    {
+      "operation": "load",
+      "tile": "tile-2-4",
+      "bundles": 7,
+      "allocated_bytes": 82790815,
+      "resident_splat_texel_bytes": 2621440
+    },
+    {
+      "operation": "load",
+      "tile": "tile-2-5",
+      "bundles": 7,
+      "allocated_bytes": 84328128,
+      "resident_splat_texel_bytes": 3145728
+    },
+    {
+      "operation": "load",
+      "tile": "tile-3-3",
+      "bundles": 8,
+      "allocated_bytes": 89350639,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "load",
+      "tile": "tile-4-3",
+      "bundles": 9,
+      "allocated_bytes": 92027939,
+      "resident_splat_texel_bytes": 4194304
+    },
+    {
+      "operation": "load",
+      "tile": "tile-2-3",
+      "bundles": 10,
+      "allocated_bytes": 95709927,
+      "resident_splat_texel_bytes": 4718592
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-4-5",
+      "bundles": 9,
+      "allocated_bytes": 92776564,
+      "resident_splat_texel_bytes": 4194304
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-4-3",
+      "bundles": 8,
+      "allocated_bytes": 90436779,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-4-4",
+      "bundles": 7,
+      "allocated_bytes": 87938192,
+      "resident_splat_texel_bytes": 3145728
+    },
+    {
+      "operation": "load",
+      "tile": "tile-1-3",
+      "bundles": 8,
+      "allocated_bytes": 94460016,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "load",
+      "tile": "tile-1-4",
+      "bundles": 9,
+      "allocated_bytes": 97553103,
+      "resident_splat_texel_bytes": 4194304
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-2-5",
+      "bundles": 8,
+      "allocated_bytes": 94613716,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-3-5",
+      "bundles": 7,
+      "allocated_bytes": 91817517,
+      "resident_splat_texel_bytes": 3145728
+    },
+    {
+      "operation": "load",
+      "tile": "tile-4-4",
+      "bundles": 9,
+      "allocated_bytes": 95507396,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "load",
+      "tile": "tile-4-3",
+      "bundles": 9,
+      "allocated_bytes": 96654538,
+      "resident_splat_texel_bytes": 4194304
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-1-3",
+      "bundles": 8,
+      "allocated_bytes": 92271111,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-1-4",
+      "bundles": 7,
+      "allocated_bytes": 87050035,
+      "resident_splat_texel_bytes": 3145728
+    },
+    {
+      "operation": "load",
+      "tile": "tile-5-4",
+      "bundles": 9,
+      "allocated_bytes": 90454237,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "load",
+      "tile": "tile-5-3",
+      "bundles": 9,
+      "allocated_bytes": 91140423,
+      "resident_splat_texel_bytes": 4194304
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-2-3",
+      "bundles": 8,
+      "allocated_bytes": 86900328,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-2-4",
+      "bundles": 7,
+      "allocated_bytes": 81798628,
+      "resident_splat_texel_bytes": 3145728
+    },
+    {
+      "operation": "load",
+      "tile": "tile-6-4",
+      "bundles": 9,
+      "allocated_bytes": 85139874,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "load",
+      "tile": "tile-6-3",
+      "bundles": 9,
+      "allocated_bytes": 85861366,
+      "resident_splat_texel_bytes": 4194304
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-3-3",
+      "bundles": 8,
+      "allocated_bytes": 80844971,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-3-4",
+      "bundles": 7,
+      "allocated_bytes": 75454059,
+      "resident_splat_texel_bytes": 3145728
+    },
+    {
+      "operation": "load",
+      "tile": "tile-4-5",
+      "bundles": 8,
+      "allocated_bytes": 78390709,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "load",
+      "tile": "tile-5-5",
+      "bundles": 9,
+      "allocated_bytes": 81468072,
+      "resident_splat_texel_bytes": 4194304
+    },
+    {
+      "operation": "load",
+      "tile": "tile-6-5",
+      "bundles": 10,
+      "allocated_bytes": 84327848,
+      "resident_splat_texel_bytes": 4718592
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-6-3",
+      "bundles": 9,
+      "allocated_bytes": 82622683,
+      "resident_splat_texel_bytes": 4194304
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-4-3",
+      "bundles": 8,
+      "allocated_bytes": 80282098,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-5-3",
+      "bundles": 7,
+      "allocated_bytes": 78544093,
+      "resident_splat_texel_bytes": 3145728
+    },
+    {
+      "operation": "load",
+      "tile": "tile-5-6",
+      "bundles": 9,
+      "allocated_bytes": 82021955,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "load",
+      "tile": "tile-4-6",
+      "bundles": 9,
+      "allocated_bytes": 83469300,
+      "resident_splat_texel_bytes": 4194304
+    },
+    {
+      "operation": "load",
+      "tile": "tile-6-6",
+      "bundles": 10,
+      "allocated_bytes": 85765375,
+      "resident_splat_texel_bytes": 4718592
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-6-4",
+      "bundles": 9,
+      "allocated_bytes": 83409598,
+      "resident_splat_texel_bytes": 4194304
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-4-4",
+      "bundles": 8,
+      "allocated_bytes": 80906328,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-5-4",
+      "bundles": 7,
+      "allocated_bytes": 78555349,
+      "resident_splat_texel_bytes": 3145728
+    },
+    {
+      "operation": "load",
+      "tile": "tile-3-5",
+      "bundles": 9,
+      "allocated_bytes": 82882377,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "load",
+      "tile": "tile-3-6",
+      "bundles": 9,
+      "allocated_bytes": 84459984,
+      "resident_splat_texel_bytes": 4194304
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-6-5",
+      "bundles": 8,
+      "allocated_bytes": 81604127,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-6-6",
+      "bundles": 7,
+      "allocated_bytes": 79311683,
+      "resident_splat_texel_bytes": 3145728
+    },
+    {
+      "operation": "load",
+      "tile": "tile-2-5",
+      "bundles": 9,
+      "allocated_bytes": 83623878,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "load",
+      "tile": "tile-2-6",
+      "bundles": 9,
+      "allocated_bytes": 84833774,
+      "resident_splat_texel_bytes": 4194304
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-5-5",
+      "bundles": 8,
+      "allocated_bytes": 81762844,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-5-6",
+      "bundles": 7,
+      "allocated_bytes": 79656256,
+      "resident_splat_texel_bytes": 3145728
+    },
+    {
+      "operation": "load",
+      "tile": "tile-1-5",
+      "bundles": 9,
+      "allocated_bytes": 83792734,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "load",
+      "tile": "tile-1-6",
+      "bundles": 9,
+      "allocated_bytes": 84798452,
+      "resident_splat_texel_bytes": 4194304
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-4-5",
+      "bundles": 8,
+      "allocated_bytes": 81859713,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-4-6",
+      "bundles": 7,
+      "allocated_bytes": 79044596,
+      "resident_splat_texel_bytes": 3145728
+    },
+    {
+      "operation": "load",
+      "tile": "tile-1-4",
+      "bundles": 8,
+      "allocated_bytes": 84262911,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "load",
+      "tile": "tile-2-4",
+      "bundles": 9,
+      "allocated_bytes": 89369414,
+      "resident_splat_texel_bytes": 4194304
+    },
+    {
+      "operation": "load",
+      "tile": "tile-3-4",
+      "bundles": 10,
+      "allocated_bytes": 94764063,
+      "resident_splat_texel_bytes": 4718592
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-3-6",
+      "bundles": 9,
+      "allocated_bytes": 91656681,
+      "resident_splat_texel_bytes": 4194304
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-3-4",
+      "bundles": 8,
+      "allocated_bytes": 86264266,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-3-5",
+      "bundles": 7,
+      "allocated_bytes": 83468067,
+      "resident_splat_texel_bytes": 3145728
+    },
+    {
+      "operation": "load",
+      "tile": "tile-0-4",
+      "bundles": 9,
+      "allocated_bytes": 89853007,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "load",
+      "tile": "tile-0-5",
+      "bundles": 9,
+      "allocated_bytes": 91344248,
+      "resident_splat_texel_bytes": 4194304
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-1-6",
+      "bundles": 8,
+      "allocated_bytes": 89090083,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-2-6",
+      "bundles": 7,
+      "allocated_bytes": 86508465,
+      "resident_splat_texel_bytes": 3145728
+    },
+    {
+      "operation": "load",
+      "tile": "tile-3-4",
+      "bundles": 8,
+      "allocated_bytes": 91897752,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "load",
+      "tile": "tile-3-5",
+      "bundles": 9,
+      "allocated_bytes": 94959736,
+      "resident_splat_texel_bytes": 4194304
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-0-4",
+      "bundles": 8,
+      "allocated_bytes": 90009131,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-0-5",
+      "bundles": 7,
+      "allocated_bytes": 87084323,
+      "resident_splat_texel_bytes": 3145728
+    },
+    {
+      "operation": "load",
+      "tile": "tile-4-4",
+      "bundles": 8,
+      "allocated_bytes": 89561666,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "load",
+      "tile": "tile-4-5",
+      "bundles": 9,
+      "allocated_bytes": 92504158,
+      "resident_splat_texel_bytes": 4194304
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-1-4",
+      "bundles": 8,
+      "allocated_bytes": 87283234,
+      "resident_splat_texel_bytes": 3670016
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-1-5",
+      "bundles": 7,
+      "allocated_bytes": 84396599,
+      "resident_splat_texel_bytes": 3145728
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-2-4",
+      "bundles": 6,
+      "allocated_bytes": 79285317,
+      "resident_splat_texel_bytes": 2621440
+    },
+    {
+      "operation": "unload",
+      "tile": "tile-2-5",
+      "bundles": 5,
+      "allocated_bytes": 76343746,
+      "resident_splat_texel_bytes": 2097152
+    }
+  ]
+}

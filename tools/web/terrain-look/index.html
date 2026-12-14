@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>四境 · 地图画质对照</title>
+<link rel="stylesheet" href="lab.css">
+</head>
+<body>
+<main>
+  <section class="screen" aria-label="竖屏地图">
+    <canvas id="map" width="540" height="960" aria-label="Unity 地图，拖动平移，滚轮或双指缩放"></canvas>
+    <div id="loading"><b>四境</b><span>加载地图</span><progress max="1" value="0"></progress></div>
+    <div id="label"></div>
+  </section>
+  <section class="desk">
+    <header><h1>四境 <small>3D 林木与地表对照</small></h1><button id="reset">复位镜头</button></header>
+    <div id="regions" class="row" aria-label="地貌"></div>
+    <div class="metrics">
+      <div>帧率 <small>FPS</small><strong id="fps">—</strong></div>
+      <div>帧间隔 P95 <small>ms</small><strong id="p95">—</strong></div>
+      <div>提交三角形<strong id="tris">—</strong></div>
+      <div>绘制调用<strong id="calls">—</strong></div>
+    </div>
+    <div id="modes" class="row" aria-label="画质预设"></div>
+    <div class="pair"><button id="hold">按住看原版</button><button id="compare">四档同机位采样</button></div>
+    <section id="results" hidden aria-live="polite"></section>
+    <section id="tuning">
+      <div id="sliders"></div>
+      <div class="view">
+        <label>画布<select id="res"><option value="360">360 × 640</option><option value="540" selected>540 × 960</option><option value="720">720 × 1280</option></select></label>
+        <button id="save">保存自定义</button><button id="recall">载入</button>
+      </div>
+    </section>
+    <footer>均衡档按地貌配比 · 拖动平移 · 滚轮或双指缩放 · 空格对照<br>单区块样板，指标来自本页 WebGL 和浏览器帧间隔。采样期间请保持页面在前台。保存仅限本机浏览器。</footer>
+  </section>
+</main>
+<script>window.buildName="__BUILD__"</script>
+<script src="Build/__BUILD__.loader.js"></script>
+<script src="lab.js"></script>
+</body>
+</html>

@@ -1,0 +1,512 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!29 &1
+OcclusionCullingSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_OcclusionBakeSettings:
+    smallestOccluder: 5
+    smallestHole: 0.25
+    backfaceThreshold: 100
+  m_SceneGUID: 00000000000000000000000000000000
+  m_OcclusionCullingData: {fileID: 0}
+--- !u!104 &2
+RenderSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 10
+  m_Fog: 0
+  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_FogMode: 3
+  m_FogDensity: 0.01
+  m_LinearFogStart: 0
+  m_LinearFogEnd: 300
+  m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
+  m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
+  m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
+  m_AmbientIntensity: 1
+  m_AmbientMode: 3
+  m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
+  m_SkyboxMaterial: {fileID: 0}
+  m_HaloStrength: 0.5
+  m_FlareStrength: 1
+  m_FlareFadeSpeed: 3
+  m_HaloTexture: {fileID: 0}
+  m_SpotCookie: {fileID: 10001, guid: 0000000000000000e000000000000000, type: 0}
+  m_DefaultReflectionMode: 0
+  m_DefaultReflectionResolution: 128
+  m_ReflectionBounces: 1
+  m_ReflectionIntensity: 1
+  m_CustomReflection: {fileID: 0}
+  m_Sun: {fileID: 0}
+  m_UseRadianceAmbientProbe: 0
+--- !u!157 &3
+LightmapSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 13
+  m_BakeOnSceneLoad: 0
+  m_GISettings:
+    serializedVersion: 2
+    m_BounceScale: 1
+    m_IndirectOutputScale: 1
+    m_AlbedoBoost: 1
+    m_EnvironmentLightingMode: 0
+    m_EnableBakedLightmaps: 0
+    m_EnableRealtimeLightmaps: 0
+  m_LightmapEditorSettings:
+    serializedVersion: 12
+    m_Resolution: 2
+    m_BakeResolution: 40
+    m_AtlasSize: 1024
+    m_AO: 0
+    m_AOMaxDistance: 1
+    m_CompAOExponent: 1
+    m_CompAOExponentDirect: 0
+    m_ExtractAmbientOcclusion: 0
+    m_Padding: 2
+    m_LightmapParameters: {fileID: 0}
+    m_LightmapsBakeMode: 1
+    m_TextureCompression: 1
+    m_ReflectionCompression: 2
+    m_MixedBakeMode: 2
+    m_BakeBackend: 2
+    m_PVRSampling: 1
+    m_PVRDirectSampleCount: 32
+    m_PVRSampleCount: 512
+    m_PVRBounces: 2
+    m_PVREnvironmentSampleCount: 256
+    m_PVREnvironmentReferencePointCount: 2048
+    m_PVRFilteringMode: 1
+    m_PVRDenoiserTypeDirect: 1
+    m_PVRDenoiserTypeIndirect: 1
+    m_PVRDenoiserTypeAO: 1
+    m_PVRFilterTypeDirect: 0
+    m_PVRFilterTypeIndirect: 0
+    m_PVRFilterTypeAO: 0
+    m_PVREnvironmentMIS: 1
+    m_PVRCulling: 1
+    m_PVRFilteringGaussRadiusDirect: 1
+    m_PVRFilteringGaussRadiusIndirect: 1
+    m_PVRFilteringGaussRadiusAO: 1
+    m_PVRFilteringAtrousPositionSigmaDirect: 0.5
+    m_PVRFilteringAtrousPositionSigmaIndirect: 2
+    m_PVRFilteringAtrousPositionSigmaAO: 1
+    m_ExportTrainingData: 0
+    m_TrainingDataDestination: TrainingData
+    m_LightProbeSampleCountMultiplier: 4
+  m_LightingDataAsset: {fileID: 20201, guid: 0000000000000000f000000000000000, type: 0}
+  m_LightingSettings: {fileID: 0}
+--- !u!196 &4
+NavMeshSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_BuildSettings:
+    serializedVersion: 3
+    agentTypeID: 0
+    agentRadius: 0.5
+    agentHeight: 2
+    agentSlope: 45
+    agentClimb: 0.4
+    ledgeDropHeight: 0
+    maxJumpAcrossDistance: 0
+    minRegionArea: 2
+    manualCellSize: 0
+    cellSize: 0.16666667
+    manualTileSize: 0
+    tileSize: 256
+    buildHeightMesh: 0
+    maxJobWorkers: 0
+    preserveTilesOutsideBounds: 0
+    debug:
+      m_Flags: 0
+  m_NavMeshData: {fileID: 0}
+--- !u!1 &808395392
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 808395396}
+  - component: {fileID: 808395395}
+  - component: {fileID: 808395394}
+  - component: {fileID: 808395393}
+  m_Layer: 0
+  m_Name: Portrait Camera
+  m_TagString: MainCamera
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &808395393
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 808395392}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1175bc5b177a24549a65a080026b7e7a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sanguo.Runtime::Sanguo.Streaming.BiomeWorldStreaming
+  worldBounds:
+    serializedVersion: 2
+    x: -198
+    y: -480
+    width: 528
+    height: 960
+  tiles:
+  - bounds:
+      serializedVersion: 2
+      x: -198
+      y: -480
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/AutumnRiceWaterways/World/tile-0-0/Tile.prefab
+    resource:
+      key: tile-0-0
+      relativeFile: tile-0-0.bundle
+      assetName: assets/game/content/biomes/autumnricewaterways/world/tile-0-0/tile.prefab
+      sha256: e47b0dc35b721dc6b110421a610ffa095ddbd4e76c56d749b61f1e9561793c2f
+      crc: 4018038485
+  - bounds:
+      serializedVersion: 2
+      x: -66
+      y: -480
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/AutumnRiceWaterways/World/tile-1-0/Tile.prefab
+    resource:
+      key: tile-1-0
+      relativeFile: tile-1-0.bundle
+      assetName: assets/game/content/biomes/autumnricewaterways/world/tile-1-0/tile.prefab
+      sha256: 9140ab3ad0457f44329905c6c2d62f87840a80ef3e74e6d0ab34d42523b9d3aa
+      crc: 2955057096
+  - bounds:
+      serializedVersion: 2
+      x: 66
+      y: -480
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/AutumnRiceWaterways/World/tile-2-0/Tile.prefab
+    resource:
+      key: tile-2-0
+      relativeFile: tile-2-0.bundle
+      assetName: assets/game/content/biomes/autumnricewaterways/world/tile-2-0/tile.prefab
+      sha256: 0139ec9a7a7b8106c122dc6f62605fdf38a601726fa4d2b9d095f75d34e5dac5
+      crc: 730526714
+  - bounds:
+      serializedVersion: 2
+      x: 198
+      y: -480
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/AutumnRiceWaterways/World/tile-3-0/Tile.prefab
+    resource:
+      key: tile-3-0
+      relativeFile: tile-3-0.bundle
+      assetName: assets/game/content/biomes/autumnricewaterways/world/tile-3-0/tile.prefab
+      sha256: 804c3acc52a8feb49d5608ab6e9bf93ab524aa3186dfbe74035bda0f99782f5b
+      crc: 670518327
+  - bounds:
+      serializedVersion: 2
+      x: -198
+      y: -288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/AutumnRiceWaterways/World/tile-0-1/Tile.prefab
+    resource:
+      key: tile-0-1
+      relativeFile: tile-0-1.bundle
+      assetName: assets/game/content/biomes/autumnricewaterways/world/tile-0-1/tile.prefab
+      sha256: 059db93291287c57476551d4daa90e155ec029a45168a0c50baeb05d04da6b9e
+      crc: 2595286645
+  - bounds:
+      serializedVersion: 2
+      x: -66
+      y: -288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/AutumnRiceWaterways/World/tile-1-1/Tile.prefab
+    resource:
+      key: tile-1-1
+      relativeFile: tile-1-1.bundle
+      assetName: assets/game/content/biomes/autumnricewaterways/world/tile-1-1/tile.prefab
+      sha256: c7b33b4b9104197b059368c6143ec965b35d40873f23119656a87d03ba6f7a22
+      crc: 1694686223
+  - bounds:
+      serializedVersion: 2
+      x: 66
+      y: -288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/AutumnRiceWaterways/World/tile-2-1/Tile.prefab
+    resource:
+      key: tile-2-1
+      relativeFile: tile-2-1.bundle
+      assetName: assets/game/content/biomes/autumnricewaterways/world/tile-2-1/tile.prefab
+      sha256: 0a397044271127aee21dc805aff416cff1dfded8566720c3c5c372d6480cf0e8
+      crc: 1228559874
+  - bounds:
+      serializedVersion: 2
+      x: 198
+      y: -288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/AutumnRiceWaterways/World/tile-3-1/Tile.prefab
+    resource:
+      key: tile-3-1
+      relativeFile: tile-3-1.bundle
+      assetName: assets/game/content/biomes/autumnricewaterways/world/tile-3-1/tile.prefab
+      sha256: cbf25c9abb782f9af4b889ee3a0913cc2dbda4e365522253141da3e40b7923a1
+      crc: 222021278
+  - bounds:
+      serializedVersion: 2
+      x: -198
+      y: -96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/AutumnRiceWaterways/World/tile-0-2/Tile.prefab
+    resource:
+      key: tile-0-2
+      relativeFile: tile-0-2.bundle
+      assetName: assets/game/content/biomes/autumnricewaterways/world/tile-0-2/tile.prefab
+      sha256: f1358c687278c3d57911f5787bf120e0cc0dbba3909d37e6798cbf97666fb01f
+      crc: 451805686
+  - bounds:
+      serializedVersion: 2
+      x: -66
+      y: -96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/AutumnRiceWaterways/World/Center/Tile.prefab
+    resource:
+      key: tile-1-2
+      relativeFile: tile-1-2.bundle
+      assetName: assets/game/content/biomes/autumnricewaterways/world/center/tile.prefab
+      sha256: f950bb3fcf5ec78f79c2597a1589c10964f1e4489a95aedae1bdfef8f3476200
+      crc: 2005051683
+  - bounds:
+      serializedVersion: 2
+      x: 66
+      y: -96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/AutumnRiceWaterways/World/tile-2-2/Tile.prefab
+    resource:
+      key: tile-2-2
+      relativeFile: tile-2-2.bundle
+      assetName: assets/game/content/biomes/autumnricewaterways/world/tile-2-2/tile.prefab
+      sha256: 1f81219825ce6111100ec2a0fc2562f23ba4e4a400cbba45448494b7fa9b54d3
+      crc: 584472337
+  - bounds:
+      serializedVersion: 2
+      x: 198
+      y: -96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/AutumnRiceWaterways/World/tile-3-2/Tile.prefab
+    resource:
+      key: tile-3-2
+      relativeFile: tile-3-2.bundle
+      assetName: assets/game/content/biomes/autumnricewaterways/world/tile-3-2/tile.prefab
+      sha256: de880f3c3487741c57c43cdb2d6924e996ee22f195492ef74c2ea08df2f2301f
+      crc: 879875844
+  - bounds:
+      serializedVersion: 2
+      x: -198
+      y: 96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/AutumnRiceWaterways/World/tile-0-3/Tile.prefab
+    resource:
+      key: tile-0-3
+      relativeFile: tile-0-3.bundle
+      assetName: assets/game/content/biomes/autumnricewaterways/world/tile-0-3/tile.prefab
+      sha256: 5ab97e60663f8f25c9e810ec7a53bcce067b385b5dac3e387b3d0f37a17fb315
+      crc: 1127749277
+  - bounds:
+      serializedVersion: 2
+      x: -66
+      y: 96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/AutumnRiceWaterways/World/tile-1-3/Tile.prefab
+    resource:
+      key: tile-1-3
+      relativeFile: tile-1-3.bundle
+      assetName: assets/game/content/biomes/autumnricewaterways/world/tile-1-3/tile.prefab
+      sha256: 91ae1e16e05abc19cd81586d0ecb7c4f0fa6ad04f36fdbbb980ddd1caa22ee6b
+      crc: 2553013475
+  - bounds:
+      serializedVersion: 2
+      x: 66
+      y: 96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/AutumnRiceWaterways/World/tile-2-3/Tile.prefab
+    resource:
+      key: tile-2-3
+      relativeFile: tile-2-3.bundle
+      assetName: assets/game/content/biomes/autumnricewaterways/world/tile-2-3/tile.prefab
+      sha256: ed51a208a9660fc5ca1c35b1bb24322d8cddab6ea1fa7cd46ea330b288977a19
+      crc: 2907736450
+  - bounds:
+      serializedVersion: 2
+      x: 198
+      y: 96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/AutumnRiceWaterways/World/tile-3-3/Tile.prefab
+    resource:
+      key: tile-3-3
+      relativeFile: tile-3-3.bundle
+      assetName: assets/game/content/biomes/autumnricewaterways/world/tile-3-3/tile.prefab
+      sha256: 6958d73e57632176867759376cc3b0c5dd668dd6e6fe8fb55dfa343d19bbbaca
+      crc: 2659350264
+  - bounds:
+      serializedVersion: 2
+      x: -198
+      y: 288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/AutumnRiceWaterways/World/tile-0-4/Tile.prefab
+    resource:
+      key: tile-0-4
+      relativeFile: tile-0-4.bundle
+      assetName: assets/game/content/biomes/autumnricewaterways/world/tile-0-4/tile.prefab
+      sha256: 730a58e2d53fb529a1bd01904a0bff7661f90eefdbf673eb5f23f74b67632b51
+      crc: 4178486156
+  - bounds:
+      serializedVersion: 2
+      x: -66
+      y: 288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/AutumnRiceWaterways/World/tile-1-4/Tile.prefab
+    resource:
+      key: tile-1-4
+      relativeFile: tile-1-4.bundle
+      assetName: assets/game/content/biomes/autumnricewaterways/world/tile-1-4/tile.prefab
+      sha256: 02cfec22b5b573ff75d9a2efbe3e8dc7edbe859644be5d8ab93f1cccd30d9dd7
+      crc: 696616743
+  - bounds:
+      serializedVersion: 2
+      x: 66
+      y: 288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/AutumnRiceWaterways/World/tile-2-4/Tile.prefab
+    resource:
+      key: tile-2-4
+      relativeFile: tile-2-4.bundle
+      assetName: assets/game/content/biomes/autumnricewaterways/world/tile-2-4/tile.prefab
+      sha256: 45b18db9937dcd9834bfef4a28692f228b54795b7ac37a92513e5678c8e0db4a
+      crc: 4283145233
+  - bounds:
+      serializedVersion: 2
+      x: 198
+      y: 288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/AutumnRiceWaterways/World/tile-3-4/Tile.prefab
+    resource:
+      key: tile-3-4
+      relativeFile: tile-3-4.bundle
+      assetName: assets/game/content/biomes/autumnricewaterways/world/tile-3-4/tile.prefab
+      sha256: 86f5570efaaa7d0984585ac455b514941ad449a9f8ce185d4fb3586b94649caa
+      crc: 1605149949
+  palette:
+    key: palette
+    relativeFile: palette.bundle
+    assetName: assets/game/content/biomes/autumnricewaterways/world/palette.mat
+    sha256: ee6901692877120c9105e182d01a6a332eac5bf2135637604400860ddf5d0e85
+    crc: 798409560
+  minimumZoomSize: 16
+  maximumZoomSize: 64
+  simplifiedDetailSize: 38
+  reducedCanopySize: 51
+--- !u!114 &808395394
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 808395392}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: feecd19477fb5064b9db8638f5bd3a9c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sanguo.Runtime::Sanguo.Presentation.AutumnFoothillsCamera
+--- !u!20 &808395395
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 808395392}
+  m_Enabled: 1
+  serializedVersion: 2
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 0.55, g: 0.58, b: 0.43, a: 1}
+  m_projectionMatrixMode: 1
+  m_GateFitMode: 2
+  m_FOVAxisMode: 0
+  m_Iso: 200
+  m_ShutterSpeed: 0.005
+  m_Aperture: 16
+  m_FocusDistance: 10
+  m_FocalLength: 50
+  m_BladeCount: 5
+  m_Curvature: {x: 2, y: 11}
+  m_BarrelClipping: 0.25
+  m_Anamorphism: 0
+  m_SensorSize: {x: 36, y: 24}
+  m_LensShift: {x: 0, y: 0}
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.3
+  far clip plane: 1000
+  field of view: 60
+  orthographic: 1
+  orthographic size: 35
+  m_Depth: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 0}
+  m_TargetDisplay: 0
+  m_TargetEye: 3
+  m_HDR: 0
+  m_AllowMSAA: 0
+  m_AllowDynamicResolution: 0
+  m_ForceIntoRT: 0
+  m_OcclusionCulling: 1
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
+--- !u!4 &808395396
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 808395392}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.34067684, y: -0.26848102, z: 0.10217073, w: 0.8952198}
+  m_LocalPosition: {x: 34, y: 48, z: -42.2}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1660057539 &9223372036854775807
+SceneRoots:
+  m_ObjectHideFlags: 0
+  m_Roots:
+  - {fileID: 808395396}

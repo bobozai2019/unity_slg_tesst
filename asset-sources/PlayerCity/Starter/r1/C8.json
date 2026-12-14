@@ -1,0 +1,226 @@
+{
+  "license": "起始建筑为项目内按文字原创生成，未上传参考图。远景城标为项目原创程序几何。",
+  "prompts": {
+    "1": "Create one distinct original transparent game sprite for a fictional late-Han-inspired Chinese strategy city. City magistrate hall. One raised rectangular warm limestone dais, broad front stair centered, one low charcoal gray hip roof behind a distinctive central two-tier roof with understated dark turquoise ridges, blue-green slim pennants hung beside red-brown timber entry, two narrow side wings. Palace scale but an austere historic county seat. 3D hand-painted miniature diorama look, softened gray slate, warm limestone, muted timber, lighting from the upper-left. Slight orthographic top-down three-quarter view, see front and right faces, camera elevation about 35 degrees, no horizon and no extreme perspective. Isolated centered whole object with visible foundation, keep all parts well inside the canvas, transparent empty background, no external cast shadow, no environmental ground beyond its small own foundation, no text, no lettering, no logos, no characters, high silhouette clarity for a mobile city at very small sizes. Turquoise fabrics only if described and clear of green reflections.",
+    "7": "Create one distinct original transparent game sprite for a fictional late-Han-inspired Chinese strategy city. Worker dwelling. One low and long asymmetrical single-storey gray tiled cottage with a short attached side lean-to; one saturated turquoise canvas awning at front, brown posts, stacked chopped firewood, modest earthen threshold. Horizontal silhouette. 3D hand-painted miniature diorama look, softened gray slate, warm limestone, muted timber, lighting from the upper-left. Slight orthographic top-down three-quarter view, see front and right faces, camera elevation about 35 degrees, no horizon and no extreme perspective. Isolated centered whole object with visible foundation, keep all parts well inside the canvas, transparent empty background, no external cast shadow, no environmental ground beyond its small own foundation, no text, no lettering, no logos, no characters, high silhouette clarity for a mobile city at very small sizes. Turquoise fabrics only if described and clear of green reflections.",
+    "9": "Create one distinct original transparent game sprite for a fictional late-Han-inspired Chinese strategy city. Infantry barracks. Low U of timber shed wings facing a clear drill yard, dark blue-gray tiled roof ridges, rear taller unornamented long hall, two distinct cerulean drill banners, wooden training posts and weapon rack. Broad open courtyard silhouette. 3D hand-painted miniature diorama look, softened gray slate, warm limestone, muted timber, lighting from the upper-left. Slight orthographic top-down three-quarter view, see front and right faces, camera elevation about 35 degrees, no horizon and no extreme perspective. Isolated centered whole object with visible foundation, keep all parts well inside the canvas, transparent empty background, no external cast shadow, no environmental ground beyond its small own foundation, no text, no lettering, no logos, no characters, high silhouette clarity for a mobile city at very small sizes. Turquoise fabrics only if described and clear of green reflections.",
+    "14": "Create one distinct original transparent game sprite for a fictional late-Han-inspired Chinese strategy city. Clinic. Compact asymmetrical short timber clinic with light lime-plaster walls, a pale cream gable panel, clusters of herbs drying at carved front rail, one highly readable teal linen canopy. Low stone steps and restrained silhouette. 3D hand-painted miniature diorama look, softened gray slate, warm limestone, muted timber, lighting from the upper-left. Slight orthographic top-down three-quarter view, see front and right faces, camera elevation about 35 degrees, no horizon and no extreme perspective. Isolated centered whole object with visible foundation, keep all parts well inside the canvas, transparent empty background, no external cast shadow, no environmental ground beyond its small own foundation, no text, no lettering, no logos, no characters, high silhouette clarity for a mobile city at very small sizes. Turquoise fabrics only if described and clear of green reflections.",
+    "15": "Create one distinct original transparent game sprite for a fictional late-Han-inspired Chinese strategy city. Storage depot. Low massive dark brown windowless single-roof warehouse with two broad doors, paneled grey tiled roof, three clear honey-colored grain sacks, a compact stack of cargo timber boxes at the door, rammed-earth raised foot. No blue textiles. 3D hand-painted miniature diorama look, softened gray slate, warm limestone, muted timber, lighting from the upper-left. Slight orthographic top-down three-quarter view, see front and right faces, camera elevation about 35 degrees, no horizon and no extreme perspective. Isolated centered whole object with visible foundation, keep all parts well inside the canvas, transparent empty background, no external cast shadow, no environmental ground beyond its small own foundation, no text, no lettering, no logos, no characters, high silhouette clarity for a mobile city at very small sizes. Turquoise fabrics only if described and clear of green reflections.",
+    "29": "Create one distinct original transparent game sprite for a fictional late-Han-inspired Chinese strategy city. One antediluvian Chinese village notice board prop, dark wooden rectangular board in an open monumental timber frame, gray tile cap, two visibly separate straight legs, pale empty paper-like panels without marks, small warm stone footings, no yellow ambient shadow. 3D hand-painted miniature diorama look, softened gray slate, warm limestone, muted timber, lighting from the upper-left. Slight orthographic top-down three-quarter view, see front and right faces, camera elevation about 35 degrees, no horizon and no extreme perspective. Isolated centered whole object with visible foundation, keep all parts well inside the canvas, transparent empty background, no external cast shadow, no environmental ground beyond its small own foundation, no text, no lettering, no logos, no characters, high silhouette clarity for a mobile city at very small sizes. Turquoise fabrics only if described and clear of green reflections.",
+    "51": "Create one distinct original transparent game sprite for a fictional late-Han-inspired Chinese strategy city. One compact small dense rounded evergreen privet mound in a short hexagonal sand-colored stone planter. A low cluster of pale olive tips at top and saturated subdued leaf-green body, simplified individual leaf masses. 3D hand-painted miniature diorama look, softened gray slate, warm limestone, muted timber, lighting from the upper-left. Slight orthographic top-down three-quarter view, see front and right faces, camera elevation about 35 degrees, no horizon and no extreme perspective. Isolated centered whole object with visible foundation, keep all parts well inside the canvas, transparent empty background, no external cast shadow, no environmental ground beyond its small own foundation, no text, no lettering, no logos, no characters, high silhouette clarity for a mobile city at very small sizes. Turquoise fabrics only if described and clear of green reflections.",
+    "52": "Create one distinct original transparent game sprite for a fictional late-Han-inspired Chinese strategy city. One short narrow fan-shaped orange and rust autumn shrub in a low round dark stone garden rim. Distinct delicate branch forks visible underneath foliage, tapered peaked silhouette and Warm earth visible between trunk and rim. 3D hand-painted miniature diorama look, softened gray slate, warm limestone, muted timber, lighting from the upper-left. Slight orthographic top-down three-quarter view, see front and right faces, camera elevation about 35 degrees, no horizon and no extreme perspective. Isolated centered whole object with visible foundation, keep all parts well inside the canvas, transparent empty background, no external cast shadow, no environmental ground beyond its small own foundation, no text, no lettering, no logos, no characters, high silhouette clarity for a mobile city at very small sizes. Turquoise fabrics only if described and clear of green reflections.",
+    "53": "Create one distinct original transparent game sprite for a fictional late-Han-inspired Chinese strategy city. One upright sculptural teal-blue cypress topiary with two uneven stacked pruned tiers, in a square pale potted stone base, with wind-bent asymmetrical silhouette and dark warm trunk, no other planting. 3D hand-painted miniature diorama look, softened gray slate, warm limestone, muted timber, lighting from the upper-left. Slight orthographic top-down three-quarter view, see front and right faces, camera elevation about 35 degrees, no horizon and no extreme perspective. Isolated centered whole object with visible foundation, keep all parts well inside the canvas, transparent empty background, no external cast shadow, no environmental ground beyond its small own foundation, no text, no lettering, no logos, no characters, high silhouette clarity for a mobile city at very small sizes. Turquoise fabrics only if described and clear of green reflections."
+  },
+  "records": [
+    {
+      "assetId": "StarterArt1",
+      "familyId": "FourBiomesPlayerCityStarter",
+      "revision": 1,
+      "rawPath": "asset-sources/PlayerCity/Starter/r1/1.png",
+      "rawFileHash": "3e81207aa88c9b1446e325a53f261ab2827efc85ce9081c9cd4209262d0f6c66",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/1.png",
+      "runtimeFileHash": "cc0a4cf2762e69cf213ccb70ba707d3f5d4e3ddee825e859ce438ef060b996d9",
+      "canvasPx": {
+        "x": 1024,
+        "y": 888
+      },
+      "selection": "原创独立造型、底座落边留透明安全边",
+      "qaState": "integrated"
+    },
+    {
+      "assetId": "StarterTeam1",
+      "familyId": "FourBiomesPlayerCityStarter",
+      "revision": 1,
+      "rawPath": "asset-sources/PlayerCity/Starter/r1/1.png",
+      "rawFileHash": "3e81207aa88c9b1446e325a53f261ab2827efc85ce9081c9cd4209262d0f6c66",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/Team1.png",
+      "runtimeFileHash": "724ad9c62f8abd8217eec9b0a5214e34bf51b24ab91a8ed0f08eb59cd18dafda",
+      "canvasPx": {
+        "x": 1024,
+        "y": 888
+      },
+      "selection": "彩图同框，青色织物提取至线性红通道",
+      "qaState": "integrated"
+    },
+    {
+      "assetId": "StarterArt7",
+      "familyId": "FourBiomesPlayerCityStarter",
+      "revision": 1,
+      "rawPath": "asset-sources/PlayerCity/Starter/r1/7.png",
+      "rawFileHash": "f35879e19ce6056b08eee482b9396746f90352bcc2167358a44136e9a7f70601",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/7.png",
+      "runtimeFileHash": "a7da85cadbff577056ee90c15a233520ee5c37ea875b0ab3a00be9abe4e2e0f6",
+      "canvasPx": {
+        "x": 512,
+        "y": 442
+      },
+      "selection": "原创独立造型、底座落边留透明安全边",
+      "qaState": "integrated"
+    },
+    {
+      "assetId": "StarterTeam7",
+      "familyId": "FourBiomesPlayerCityStarter",
+      "revision": 1,
+      "rawPath": "asset-sources/PlayerCity/Starter/r1/7.png",
+      "rawFileHash": "f35879e19ce6056b08eee482b9396746f90352bcc2167358a44136e9a7f70601",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/Team7.png",
+      "runtimeFileHash": "0671a82cf696aa9e7ce84ee146b1133737458d40be4749d345cc9b3b98faa902",
+      "canvasPx": {
+        "x": 512,
+        "y": 442
+      },
+      "selection": "彩图同框，青色织物提取至线性红通道",
+      "qaState": "integrated"
+    },
+    {
+      "assetId": "StarterArt9",
+      "familyId": "FourBiomesPlayerCityStarter",
+      "revision": 1,
+      "rawPath": "asset-sources/PlayerCity/Starter/r1/9.png",
+      "rawFileHash": "8704b1f57a8d69855bf81ab9a98e04d7d49592776e450faacf8f8c3cb2d8f29b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/9.png",
+      "runtimeFileHash": "884a24c6c518b0d1891858bf2eca524de1621dd350aa9f8940d601df56d0a80c",
+      "canvasPx": {
+        "x": 512,
+        "y": 490
+      },
+      "selection": "原创独立造型、底座落边留透明安全边",
+      "qaState": "integrated"
+    },
+    {
+      "assetId": "StarterTeam9",
+      "familyId": "FourBiomesPlayerCityStarter",
+      "revision": 1,
+      "rawPath": "asset-sources/PlayerCity/Starter/r1/9.png",
+      "rawFileHash": "8704b1f57a8d69855bf81ab9a98e04d7d49592776e450faacf8f8c3cb2d8f29b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/Team9.png",
+      "runtimeFileHash": "1b055a88faf9ed970d2a3604b16c72ee14d844f5e5027696b136dfa141b40bf8",
+      "canvasPx": {
+        "x": 512,
+        "y": 490
+      },
+      "selection": "彩图同框，青色织物提取至线性红通道",
+      "qaState": "integrated"
+    },
+    {
+      "assetId": "StarterArt14",
+      "familyId": "FourBiomesPlayerCityStarter",
+      "revision": 1,
+      "rawPath": "asset-sources/PlayerCity/Starter/r1/14.png",
+      "rawFileHash": "af3e7e96fe29a5419ea80df4e10b247e9a88d165f5af1680e9d26badb0f5656c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/14.png",
+      "runtimeFileHash": "33a138243cf4878e1616ce79073bec09d3b32f5e6b0dd5eba9e28182c435b831",
+      "canvasPx": {
+        "x": 512,
+        "y": 390
+      },
+      "selection": "原创独立造型、底座落边留透明安全边",
+      "qaState": "integrated"
+    },
+    {
+      "assetId": "StarterTeam14",
+      "familyId": "FourBiomesPlayerCityStarter",
+      "revision": 1,
+      "rawPath": "asset-sources/PlayerCity/Starter/r1/14.png",
+      "rawFileHash": "af3e7e96fe29a5419ea80df4e10b247e9a88d165f5af1680e9d26badb0f5656c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/Team14.png",
+      "runtimeFileHash": "4b03f932afbadadbb43c222a4f3e50c3edb14d47482ae31e5a0d5218e1578c26",
+      "canvasPx": {
+        "x": 512,
+        "y": 390
+      },
+      "selection": "彩图同框，青色织物提取至线性红通道",
+      "qaState": "integrated"
+    },
+    {
+      "assetId": "StarterArt15",
+      "familyId": "FourBiomesPlayerCityStarter",
+      "revision": 1,
+      "rawPath": "asset-sources/PlayerCity/Starter/r1/15.png",
+      "rawFileHash": "fbad6813818d48b9b12c9c099c6548eba4110165fa92eb78cda86cb18c220280",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/15.png",
+      "runtimeFileHash": "a73ed51cab70855268c5e42187984804b9cb8d54a6f142c25a4281dcc8af40e9",
+      "canvasPx": {
+        "x": 512,
+        "y": 429
+      },
+      "selection": "原创独立造型、底座落边留透明安全边",
+      "qaState": "integrated"
+    },
+    {
+      "assetId": "StarterArt29",
+      "familyId": "FourBiomesPlayerCityStarter",
+      "revision": 1,
+      "rawPath": "asset-sources/PlayerCity/Starter/r1/29.png",
+      "rawFileHash": "dfa4976185d1b3db46bce823a90c73b700dbde962fb40d114e4148493d6b8256",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/29.png",
+      "runtimeFileHash": "215401ccd1e6f62ef1dda79cdeafdec5d65e3b203fe261fc78ebddf182b90cb9",
+      "canvasPx": {
+        "x": 400,
+        "y": 372
+      },
+      "selection": "原创独立造型、底座落边留透明安全边",
+      "qaState": "integrated"
+    },
+    {
+      "assetId": "StarterArt51",
+      "familyId": "FourBiomesPlayerCityStarter",
+      "revision": 1,
+      "rawPath": "asset-sources/PlayerCity/Starter/r1/51.png",
+      "rawFileHash": "5164fdba92edaa72a860d122d6f9a5d907d39808d710131327165a31ecbc5589",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/51.png",
+      "runtimeFileHash": "64567e5d5c10ad2efc9cd39a25acc388985917abc51f6ac45171ff0d8a8cd91b",
+      "canvasPx": {
+        "x": 333,
+        "y": 256
+      },
+      "selection": "原创独立造型、底座落边留透明安全边",
+      "qaState": "integrated"
+    },
+    {
+      "assetId": "StarterArt52",
+      "familyId": "FourBiomesPlayerCityStarter",
+      "revision": 1,
+      "rawPath": "asset-sources/PlayerCity/Starter/r1/52.png",
+      "rawFileHash": "f50dbc92bd30d0ec7b9f7ca0f81c2de41bd07314580f052c0d2da7437d5f7fee",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/52.png",
+      "runtimeFileHash": "a9e2cb33fc15e2d5516a1a20e45b24d8b534bb01e272610a2eb5967cb3aa7c79",
+      "canvasPx": {
+        "x": 304,
+        "y": 209
+      },
+      "selection": "原创独立造型、底座落边留透明安全边",
+      "qaState": "integrated"
+    },
+    {
+      "assetId": "StarterArt53",
+      "familyId": "FourBiomesPlayerCityStarter",
+      "revision": 1,
+      "rawPath": "asset-sources/PlayerCity/Starter/r1/53.png",
+      "rawFileHash": "aca61df841a08ea6b4dd15b226386de21af91e42c0e7a1c4d6c25e5caee6eb39",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/53.png",
+      "runtimeFileHash": "4786e3dfe10e22a2d21a078f345c3b07c1df02784616cf1b50c3ddfd2f07c93a",
+      "canvasPx": {
+        "x": 398,
+        "y": 281
+      },
+      "selection": "原创独立造型、底座落边留透明安全边",
+      "qaState": "integrated"
+    },
+    {
+      "assetId": "StarterWorldMark",
+      "familyId": "FourBiomesPlayerCityStarter",
+      "revision": 1,
+      "rawPath": "asset-sources/PlayerCity/Starter/r1/WorldMark.png",
+      "rawFileHash": "1137aeb5d5122c3e1131eb35aa8936d6fd624721419d70257293fe520776d0a3",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/PlayerCity/MapIcons.png",
+      "runtimeFileHash": "609e42e0d5e74cfa4061e9adf2ff33f17e9c45b2dc4a71f8d85f9f2394d486a5",
+      "canvasPx": {
+        "x": 256,
+        "y": 192
+      },
+      "selection": "独立绘制的小型带旗望楼，居中在远景圆环内",
+      "qaState": "integrated"
+    }
+  ]
+}

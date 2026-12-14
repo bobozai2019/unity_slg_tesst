@@ -1,0 +1,54 @@
+[
+  {
+    "duration": 15,
+    "load": 0,
+    "warmup": 7
+  },
+  {
+    "redSquads": 50,
+    "load": 1,
+    "duration": 15,
+    "blueSquads": 50,
+    "warmup": 7
+  },
+  {
+    "redSquads": 50,
+    "load": 2,
+    "duration": 15,
+    "blueSquads": 50,
+    "warmup": 7
+  },
+  {
+    "redSquads": 10,
+    "warmup": 7,
+    "duration": 15,
+    "blueSquads": 10
+  },
+  {
+    "redSquads": 25,
+    "warmup": 7,
+    "duration": 15,
+    "blueSquads": 25
+  },
+  {
+    "redSquads": 50,
+    "warmup": 15,
+    "duration": 60,
+    "blueSquads": 50,
+    "route": 0
+  },
+  {
+    "redSquads": 50,
+    "warmup": 15,
+    "duration": 60,
+    "blueSquads": 50,
+    "route": 1
+  },
+  {
+    "redSquads": 50,
+    "warmup": 7,
+    "duration": 30,
+    "blueSquads": 50,
+    "route": 2
+  }
+]

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="2" result="Passed" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-11 19:57:14Z" end-time="2026-12-11 19:57:25Z" duration="11.608766">
+  <test-suite type="TestSuite" id="1045" name="Sanguo First Playable" fullname="Sanguo First Playable" runstate="Runnable" testcasecount="28" result="Passed" start-time="2026-12-11 19:57:14Z" end-time="2026-12-11 19:57:25Z" duration="11.608766" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1039" name="Sanguo.PlayModeTests.dll" fullname="D:/unity/unityslg/sanguo/Library/ScriptAssemblies/Sanguo.PlayModeTests.dll" runstate="Runnable" testcasecount="28" result="Passed" start-time="2026-12-11 19:57:14Z" end-time="2026-12-11 19:57:25Z" duration="11.593568" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="10680" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1040" name="Sanguo" fullname="Sanguo" runstate="Runnable" testcasecount="28" result="Passed" start-time="2026-12-11 19:57:14Z" end-time="2026-12-11 19:57:25Z" duration="11.591843" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1041" name="Tests" fullname="Sanguo.Tests" runstate="Runnable" testcasecount="28" result="Passed" start-time="2026-12-11 19:57:14Z" end-time="2026-12-11 19:57:25Z" duration="11.590515" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1011" name="PlayerCityTests" fullname="Sanguo.Tests.PlayerCityTests" classname="Sanguo.Tests.PlayerCityTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-11 19:57:14Z" end-time="2026-12-11 19:57:25Z" duration="11.585572" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1013" name="PinchAnchorAndInterrupt" fullname="Sanguo.Tests.PlayerCityTests.PinchAnchorAndInterrupt" methodname="PinchAnchorAndInterrupt" classname="Sanguo.Tests.PlayerCityTests" runstate="Runnable" seed="1384625109" result="Passed" start-time="2026-12-11 19:57:14Z" end-time="2026-12-11 19:57:18Z" duration="4.284137" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1012" name="ZoomSelectMoveRelocateAndReload" fullname="Sanguo.Tests.PlayerCityTests.ZoomSelectMoveRelocateAndReload" methodname="ZoomSelectMoveRelocateAndReload" classname="Sanguo.Tests.PlayerCityTests" runstate="Runnable" seed="389264041" result="Passed" start-time="2026-12-11 19:57:18Z" end-time="2026-12-11 19:57:25Z" duration="7.279695" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: C:/Users/18205/AppData/LocalLow/Sanguo Prototype/Sanguo First Playable\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

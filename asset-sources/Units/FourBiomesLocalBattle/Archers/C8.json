@@ -1,0 +1,3366 @@
+{
+  "license": "项目原创程序几何、配色与动作。未使用第三方图像、模型或动画。",
+  "source": "tools/art/generate_unit_sprites.py",
+  "records": [
+    {
+      "assetId": "FourBiomes_archer_idle_N_00",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 34,
+        "y": 61
+      },
+      "sourceOffset": {
+        "x": 29,
+        "y": 19
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.08196721311475408
+      },
+      "action": "idle",
+      "direction": 0,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_N_01",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 34,
+        "y": 61
+      },
+      "sourceOffset": {
+        "x": 122,
+        "y": 19
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.08196721311475408
+      },
+      "action": "idle",
+      "direction": 0,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_N_02",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 34,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 215,
+        "y": 20
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.08333333333333337
+      },
+      "action": "idle",
+      "direction": 0,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_N_03",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 34,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 308,
+        "y": 20
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.08333333333333337
+      },
+      "action": "idle",
+      "direction": 0,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_N_04",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 34,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 401,
+        "y": 20
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.08333333333333337
+      },
+      "action": "idle",
+      "direction": 0,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_N_05",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 34,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 494,
+        "y": 20
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.08333333333333337
+      },
+      "action": "idle",
+      "direction": 0,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_N_06",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 34,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 587,
+        "y": 20
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.08333333333333337
+      },
+      "action": "idle",
+      "direction": 0,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_N_07",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 34,
+        "y": 61
+      },
+      "sourceOffset": {
+        "x": 680,
+        "y": 19
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.08196721311475408
+      },
+      "action": "idle",
+      "direction": 0,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_NW_00",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 31,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 29,
+        "y": 113
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5483870967741935,
+        "y": 0.08333333333333337
+      },
+      "action": "idle",
+      "direction": 1,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_NW_01",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 31,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 122,
+        "y": 113
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5483870967741935,
+        "y": 0.08333333333333337
+      },
+      "action": "idle",
+      "direction": 1,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_NW_02",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 31,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 215,
+        "y": 113
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5483870967741935,
+        "y": 0.08333333333333337
+      },
+      "action": "idle",
+      "direction": 1,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_NW_03",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 31,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 308,
+        "y": 114
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5483870967741935,
+        "y": 0.0847457627118644
+      },
+      "action": "idle",
+      "direction": 1,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_NW_04",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 31,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 401,
+        "y": 114
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5483870967741935,
+        "y": 0.0847457627118644
+      },
+      "action": "idle",
+      "direction": 1,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_NW_05",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 31,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 494,
+        "y": 114
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5483870967741935,
+        "y": 0.0847457627118644
+      },
+      "action": "idle",
+      "direction": 1,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_NW_06",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 31,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 587,
+        "y": 113
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5483870967741935,
+        "y": 0.08333333333333337
+      },
+      "action": "idle",
+      "direction": 1,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_NW_07",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 31,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 680,
+        "y": 113
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5483870967741935,
+        "y": 0.08333333333333337
+      },
+      "action": "idle",
+      "direction": 1,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_W_00",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 25,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 33,
+        "y": 206
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.52,
+        "y": 0.08333333333333337
+      },
+      "action": "idle",
+      "direction": 2,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_W_01",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 25,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 126,
+        "y": 206
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.52,
+        "y": 0.08333333333333337
+      },
+      "action": "idle",
+      "direction": 2,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_W_02",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 25,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 219,
+        "y": 206
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.52,
+        "y": 0.08333333333333337
+      },
+      "action": "idle",
+      "direction": 2,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_W_03",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 25,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 312,
+        "y": 207
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.52,
+        "y": 0.0847457627118644
+      },
+      "action": "idle",
+      "direction": 2,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_W_04",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 25,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 405,
+        "y": 207
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.52,
+        "y": 0.0847457627118644
+      },
+      "action": "idle",
+      "direction": 2,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_W_05",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 25,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 498,
+        "y": 207
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.52,
+        "y": 0.0847457627118644
+      },
+      "action": "idle",
+      "direction": 2,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_W_06",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 25,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 591,
+        "y": 206
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.52,
+        "y": 0.08333333333333337
+      },
+      "action": "idle",
+      "direction": 2,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_W_07",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 25,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 684,
+        "y": 206
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.52,
+        "y": 0.08333333333333337
+      },
+      "action": "idle",
+      "direction": 2,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_SW_00",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 27,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 30,
+        "y": 299
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5925925925925926,
+        "y": 0.06779661016949157
+      },
+      "action": "idle",
+      "direction": 3,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_SW_01",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 27,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 123,
+        "y": 299
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5925925925925926,
+        "y": 0.06779661016949157
+      },
+      "action": "idle",
+      "direction": 3,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_SW_02",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 27,
+        "y": 58
+      },
+      "sourceOffset": {
+        "x": 216,
+        "y": 300
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5925925925925926,
+        "y": 0.06896551724137934
+      },
+      "action": "idle",
+      "direction": 3,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_SW_03",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 27,
+        "y": 58
+      },
+      "sourceOffset": {
+        "x": 309,
+        "y": 300
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5925925925925926,
+        "y": 0.06896551724137934
+      },
+      "action": "idle",
+      "direction": 3,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_SW_04",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 27,
+        "y": 58
+      },
+      "sourceOffset": {
+        "x": 402,
+        "y": 300
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5925925925925926,
+        "y": 0.06896551724137934
+      },
+      "action": "idle",
+      "direction": 3,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_SW_05",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 27,
+        "y": 58
+      },
+      "sourceOffset": {
+        "x": 495,
+        "y": 300
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5925925925925926,
+        "y": 0.06896551724137934
+      },
+      "action": "idle",
+      "direction": 3,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_SW_06",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 27,
+        "y": 58
+      },
+      "sourceOffset": {
+        "x": 588,
+        "y": 300
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5925925925925926,
+        "y": 0.06896551724137934
+      },
+      "action": "idle",
+      "direction": 3,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_SW_07",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 27,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 681,
+        "y": 299
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5925925925925926,
+        "y": 0.06779661016949157
+      },
+      "action": "idle",
+      "direction": 3,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_S_00",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 34,
+        "y": 61
+      },
+      "sourceOffset": {
+        "x": 29,
+        "y": 392
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.09836065573770492
+      },
+      "action": "idle",
+      "direction": 4,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_S_01",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 34,
+        "y": 61
+      },
+      "sourceOffset": {
+        "x": 122,
+        "y": 392
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.09836065573770492
+      },
+      "action": "idle",
+      "direction": 4,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_S_02",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 34,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 215,
+        "y": 393
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.09999999999999998
+      },
+      "action": "idle",
+      "direction": 4,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_S_03",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 34,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 308,
+        "y": 393
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.09999999999999998
+      },
+      "action": "idle",
+      "direction": 4,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_S_04",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 34,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 401,
+        "y": 393
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.09999999999999998
+      },
+      "action": "idle",
+      "direction": 4,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_S_05",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 34,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 494,
+        "y": 393
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.09999999999999998
+      },
+      "action": "idle",
+      "direction": 4,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_S_06",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 34,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 587,
+        "y": 393
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.09999999999999998
+      },
+      "action": "idle",
+      "direction": 4,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_idle_S_07",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 34,
+        "y": 61
+      },
+      "sourceOffset": {
+        "x": 680,
+        "y": 392
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.09836065573770492
+      },
+      "action": "idle",
+      "direction": 4,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_idle.png",
+      "rawFileHash": "8eb13382fc1d79b04bbb65bd1441eca48c7683134459228e6a56f3706f990ca6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_N_00",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 34,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 29,
+        "y": 18
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.08064516129032262
+      },
+      "action": "walk",
+      "direction": 0,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_N_01",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 34,
+        "y": 66
+      },
+      "sourceOffset": {
+        "x": 122,
+        "y": 17
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.12121212121212122
+      },
+      "action": "walk",
+      "direction": 0,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_N_02",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 33,
+        "y": 67
+      },
+      "sourceOffset": {
+        "x": 216,
+        "y": 17
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.48484848484848486,
+        "y": 0.13432835820895528
+      },
+      "action": "walk",
+      "direction": 0,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_N_03",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 34,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 308,
+        "y": 17
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.06451612903225812
+      },
+      "action": "walk",
+      "direction": 0,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_N_04",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 34,
+        "y": 58
+      },
+      "sourceOffset": {
+        "x": 401,
+        "y": 18
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.017241379310344862
+      },
+      "action": "walk",
+      "direction": 0,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_N_05",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 34,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 494,
+        "y": 17
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.07936507936507942
+      },
+      "action": "walk",
+      "direction": 0,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_N_06",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 33,
+        "y": 64
+      },
+      "sourceOffset": {
+        "x": 587,
+        "y": 17
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5151515151515151,
+        "y": 0.09375
+      },
+      "action": "walk",
+      "direction": 0,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_N_07",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 34,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 680,
+        "y": 17
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.016949152542372836
+      },
+      "action": "walk",
+      "direction": 0,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_NW_00",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 31,
+        "y": 61
+      },
+      "sourceOffset": {
+        "x": 29,
+        "y": 112
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5483870967741935,
+        "y": 0.08196721311475408
+      },
+      "action": "walk",
+      "direction": 1,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_NW_01",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 30,
+        "y": 65
+      },
+      "sourceOffset": {
+        "x": 122,
+        "y": 111
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5666666666666667,
+        "y": 0.12307692307692308
+      },
+      "action": "walk",
+      "direction": 1,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_NW_02",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 30,
+        "y": 66
+      },
+      "sourceOffset": {
+        "x": 215,
+        "y": 111
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5666666666666667,
+        "y": 0.13636363636363635
+      },
+      "action": "walk",
+      "direction": 1,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_NW_03",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 30,
+        "y": 61
+      },
+      "sourceOffset": {
+        "x": 308,
+        "y": 111
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5666666666666667,
+        "y": 0.06557377049180324
+      },
+      "action": "walk",
+      "direction": 1,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_NW_04",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 31,
+        "y": 56
+      },
+      "sourceOffset": {
+        "x": 401,
+        "y": 112
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5483870967741935,
+        "y": 0.0
+      },
+      "action": "walk",
+      "direction": 1,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_NW_05",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 35,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 489,
+        "y": 111
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6285714285714286,
+        "y": 0.050000000000000044
+      },
+      "action": "walk",
+      "direction": 1,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_NW_06",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 37,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 580,
+        "y": 111
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6486486486486487,
+        "y": 0.050000000000000044
+      },
+      "action": "walk",
+      "direction": 1,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_NW_07",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 35,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 675,
+        "y": 111
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6285714285714286,
+        "y": 0.050000000000000044
+      },
+      "action": "walk",
+      "direction": 1,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_W_00",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 25,
+        "y": 61
+      },
+      "sourceOffset": {
+        "x": 33,
+        "y": 205
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.52,
+        "y": 0.08196721311475408
+      },
+      "action": "walk",
+      "direction": 2,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_W_01",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 32,
+        "y": 61
+      },
+      "sourceOffset": {
+        "x": 121,
+        "y": 205
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5625,
+        "y": 0.08196721311475408
+      },
+      "action": "walk",
+      "direction": 2,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_W_02",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 38,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 211,
+        "y": 206
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5526315789473685,
+        "y": 0.08333333333333337
+      },
+      "action": "walk",
+      "direction": 2,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_W_03",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 32,
+        "y": 57
+      },
+      "sourceOffset": {
+        "x": 307,
+        "y": 205
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5625,
+        "y": 0.01754385964912286
+      },
+      "action": "walk",
+      "direction": 2,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_W_04",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 25,
+        "y": 57
+      },
+      "sourceOffset": {
+        "x": 405,
+        "y": 205
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.52,
+        "y": 0.01754385964912286
+      },
+      "action": "walk",
+      "direction": 2,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_W_05",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 30,
+        "y": 57
+      },
+      "sourceOffset": {
+        "x": 491,
+        "y": 205
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6666666666666666,
+        "y": 0.01754385964912286
+      },
+      "action": "walk",
+      "direction": 2,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_W_06",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 33,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 581,
+        "y": 206
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.696969696969697,
+        "y": 0.08333333333333337
+      },
+      "action": "walk",
+      "direction": 2,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_W_07",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 30,
+        "y": 61
+      },
+      "sourceOffset": {
+        "x": 677,
+        "y": 205
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6666666666666666,
+        "y": 0.08196721311475408
+      },
+      "action": "walk",
+      "direction": 2,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_SW_00",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 27,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 30,
+        "y": 298
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5925925925925926,
+        "y": 0.06666666666666665
+      },
+      "action": "walk",
+      "direction": 3,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_SW_01",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 35,
+        "y": 56
+      },
+      "sourceOffset": {
+        "x": 118,
+        "y": 300
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6,
+        "y": 0.0357142857142857
+      },
+      "action": "walk",
+      "direction": 3,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_SW_02",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 39,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 209,
+        "y": 301
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5897435897435898,
+        "y": 0.1166666666666667
+      },
+      "action": "walk",
+      "direction": 3,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_SW_03",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 35,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 304,
+        "y": 300
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6,
+        "y": 0.09999999999999998
+      },
+      "action": "walk",
+      "direction": 3,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_SW_04",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 27,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 402,
+        "y": 298
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5925925925925926,
+        "y": 0.05084745762711862
+      },
+      "action": "walk",
+      "direction": 3,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_SW_05",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 25,
+        "y": 56
+      },
+      "sourceOffset": {
+        "x": 494,
+        "y": 300
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.68,
+        "y": 0.0357142857142857
+      },
+      "action": "walk",
+      "direction": 3,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_SW_06",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 24,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 587,
+        "y": 301
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7083333333333334,
+        "y": 0.1166666666666667
+      },
+      "action": "walk",
+      "direction": 3,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_SW_07",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 25,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 680,
+        "y": 300
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.68,
+        "y": 0.09999999999999998
+      },
+      "action": "walk",
+      "direction": 3,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_S_00",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 34,
+        "y": 58
+      },
+      "sourceOffset": {
+        "x": 29,
+        "y": 391
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.03448275862068961
+      },
+      "action": "walk",
+      "direction": 4,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_S_01",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 33,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 122,
+        "y": 393
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5151515151515151,
+        "y": 0.0847457627118644
+      },
+      "action": "walk",
+      "direction": 4,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_S_02",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 33,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 215,
+        "y": 395
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5151515151515151,
+        "y": 0.16129032258064513
+      },
+      "action": "walk",
+      "direction": 4,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_S_03",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 33,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 308,
+        "y": 393
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5151515151515151,
+        "y": 0.1428571428571429
+      },
+      "action": "walk",
+      "direction": 4,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_S_04",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 34,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 401,
+        "y": 391
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.09677419354838712
+      },
+      "action": "walk",
+      "direction": 4,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_S_05",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 33,
+        "y": 56
+      },
+      "sourceOffset": {
+        "x": 495,
+        "y": 393
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.48484848484848486,
+        "y": 0.0357142857142857
+      },
+      "action": "walk",
+      "direction": 4,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_S_06",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 33,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 588,
+        "y": 395
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.48484848484848486,
+        "y": 0.11864406779661019
+      },
+      "action": "walk",
+      "direction": 4,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_walk_S_07",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 33,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 681,
+        "y": 393
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.48484848484848486,
+        "y": 0.09999999999999998
+      },
+      "action": "walk",
+      "direction": 4,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_walk.png",
+      "rawFileHash": "6ee9449a41a0ba86425b40cbf2b9a4a6bebec6edc430e3b9597dd5749817a7c8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_N_00",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 31,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 27,
+        "y": 18
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6129032258064516,
+        "y": 0.08064516129032262
+      },
+      "action": "attack",
+      "direction": 0,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_N_01",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 31,
+        "y": 65
+      },
+      "sourceOffset": {
+        "x": 120,
+        "y": 15
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6129032258064516,
+        "y": 0.07692307692307687
+      },
+      "action": "attack",
+      "direction": 0,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_N_02",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 31,
+        "y": 68
+      },
+      "sourceOffset": {
+        "x": 213,
+        "y": 12
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6129032258064516,
+        "y": 0.07352941176470584
+      },
+      "action": "attack",
+      "direction": 0,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_N_03",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 32,
+        "y": 70
+      },
+      "sourceOffset": {
+        "x": 306,
+        "y": 10
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.59375,
+        "y": 0.0714285714285714
+      },
+      "action": "attack",
+      "direction": 0,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_N_04",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 32,
+        "y": 71
+      },
+      "sourceOffset": {
+        "x": 399,
+        "y": 9
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.59375,
+        "y": 0.07042253521126762
+      },
+      "action": "attack",
+      "direction": 0,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_N_05",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 31,
+        "y": 69
+      },
+      "sourceOffset": {
+        "x": 492,
+        "y": 11
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6129032258064516,
+        "y": 0.07246376811594202
+      },
+      "action": "attack",
+      "direction": 0,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_N_06",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 31,
+        "y": 65
+      },
+      "sourceOffset": {
+        "x": 585,
+        "y": 15
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6129032258064516,
+        "y": 0.07692307692307687
+      },
+      "action": "attack",
+      "direction": 0,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_N_07",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 31,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 678,
+        "y": 17
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6129032258064516,
+        "y": 0.07936507936507942
+      },
+      "action": "attack",
+      "direction": 0,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_NW_00",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 41,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 19,
+        "y": 113
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6585365853658537,
+        "y": 0.08333333333333337
+      },
+      "action": "attack",
+      "direction": 1,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_NW_01",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 41,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 112,
+        "y": 113
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6585365853658537,
+        "y": 0.08333333333333337
+      },
+      "action": "attack",
+      "direction": 1,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_NW_02",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 43,
+        "y": 61
+      },
+      "sourceOffset": {
+        "x": 203,
+        "y": 113
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6744186046511628,
+        "y": 0.09836065573770492
+      },
+      "action": "attack",
+      "direction": 1,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_NW_03",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 43,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 296,
+        "y": 111
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6744186046511628,
+        "y": 0.09523809523809523
+      },
+      "action": "attack",
+      "direction": 1,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_NW_04",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 42,
+        "y": 65
+      },
+      "sourceOffset": {
+        "x": 390,
+        "y": 109
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6666666666666666,
+        "y": 0.09230769230769231
+      },
+      "action": "attack",
+      "direction": 1,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_NW_05",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 41,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 484,
+        "y": 111
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6585365853658537,
+        "y": 0.09523809523809523
+      },
+      "action": "attack",
+      "direction": 1,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_NW_06",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 40,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 578,
+        "y": 113
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.65,
+        "y": 0.08333333333333337
+      },
+      "action": "attack",
+      "direction": 1,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_NW_07",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 39,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 672,
+        "y": 113
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6410256410256411,
+        "y": 0.08333333333333337
+      },
+      "action": "attack",
+      "direction": 1,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_W_00",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 35,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 23,
+        "y": 206
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6571428571428571,
+        "y": 0.08333333333333337
+      },
+      "action": "attack",
+      "direction": 2,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_W_01",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 35,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 115,
+        "y": 206
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6857142857142857,
+        "y": 0.08333333333333337
+      },
+      "action": "attack",
+      "direction": 2,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_W_02",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 37,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 206,
+        "y": 206
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7027027027027027,
+        "y": 0.08333333333333337
+      },
+      "action": "attack",
+      "direction": 2,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_W_03",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 38,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 298,
+        "y": 207
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7105263157894737,
+        "y": 0.0847457627118644
+      },
+      "action": "attack",
+      "direction": 2,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_W_04",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 36,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 393,
+        "y": 207
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6944444444444444,
+        "y": 0.0847457627118644
+      },
+      "action": "attack",
+      "direction": 2,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_W_05",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 35,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 487,
+        "y": 207
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6857142857142857,
+        "y": 0.0847457627118644
+      },
+      "action": "attack",
+      "direction": 2,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_W_06",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 33,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 582,
+        "y": 206
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6666666666666666,
+        "y": 0.08333333333333337
+      },
+      "action": "attack",
+      "direction": 2,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_W_07",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 33,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 676,
+        "y": 206
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6363636363636364,
+        "y": 0.08333333333333337
+      },
+      "action": "attack",
+      "direction": 2,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_SW_00",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 22,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 34,
+        "y": 299
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5454545454545454,
+        "y": 0.06779661016949157
+      },
+      "action": "attack",
+      "direction": 3,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_SW_01",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 23,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 126,
+        "y": 299
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5652173913043478,
+        "y": 0.06779661016949157
+      },
+      "action": "attack",
+      "direction": 3,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_SW_02",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 23,
+        "y": 58
+      },
+      "sourceOffset": {
+        "x": 219,
+        "y": 300
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5652173913043478,
+        "y": 0.06896551724137934
+      },
+      "action": "attack",
+      "direction": 3,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_SW_03",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 23,
+        "y": 58
+      },
+      "sourceOffset": {
+        "x": 312,
+        "y": 300
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5652173913043478,
+        "y": 0.06896551724137934
+      },
+      "action": "attack",
+      "direction": 3,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_SW_04",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 23,
+        "y": 57
+      },
+      "sourceOffset": {
+        "x": 405,
+        "y": 301
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5652173913043478,
+        "y": 0.07017543859649122
+      },
+      "action": "attack",
+      "direction": 3,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_SW_05",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 23,
+        "y": 58
+      },
+      "sourceOffset": {
+        "x": 498,
+        "y": 300
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5652173913043478,
+        "y": 0.06896551724137934
+      },
+      "action": "attack",
+      "direction": 3,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_SW_06",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 23,
+        "y": 58
+      },
+      "sourceOffset": {
+        "x": 591,
+        "y": 300
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5652173913043478,
+        "y": 0.06896551724137934
+      },
+      "action": "attack",
+      "direction": 3,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_SW_07",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 22,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 685,
+        "y": 299
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5454545454545454,
+        "y": 0.06779661016949157
+      },
+      "action": "attack",
+      "direction": 3,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_S_00",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 31,
+        "y": 61
+      },
+      "sourceOffset": {
+        "x": 34,
+        "y": 392
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.3870967741935484,
+        "y": 0.09836065573770492
+      },
+      "action": "attack",
+      "direction": 4,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_S_01",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 31,
+        "y": 61
+      },
+      "sourceOffset": {
+        "x": 127,
+        "y": 392
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.3870967741935484,
+        "y": 0.09836065573770492
+      },
+      "action": "attack",
+      "direction": 4,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_S_02",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 31,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 220,
+        "y": 393
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.3870967741935484,
+        "y": 0.09999999999999998
+      },
+      "action": "attack",
+      "direction": 4,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_S_03",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 32,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 312,
+        "y": 394
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.40625,
+        "y": 0.10169491525423724
+      },
+      "action": "attack",
+      "direction": 4,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_S_04",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 32,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 405,
+        "y": 394
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.40625,
+        "y": 0.10169491525423724
+      },
+      "action": "attack",
+      "direction": 4,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_S_05",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 31,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 499,
+        "y": 394
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.3870967741935484,
+        "y": 0.10169491525423724
+      },
+      "action": "attack",
+      "direction": 4,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_S_06",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 31,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 592,
+        "y": 393
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.3870967741935484,
+        "y": 0.09999999999999998
+      },
+      "action": "attack",
+      "direction": 4,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    },
+    {
+      "assetId": "FourBiomes_archer_attack_S_07",
+      "familyId": "FourBiomes_archer",
+      "revision": 1,
+      "atlasGroup": "LocalArchers",
+      "canvasPx": {
+        "x": 31,
+        "y": 61
+      },
+      "sourceOffset": {
+        "x": 685,
+        "y": 392
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.3870967741935484,
+        "y": 0.09836065573770492
+      },
+      "action": "attack",
+      "direction": 4,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/Archers/FourBiomes_archer_attack.png",
+      "rawFileHash": "f8458ae3107b1e68279fefdc4bea41dd48d3270c4e2e8607a0cf6c9a550658bf",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArchers.png",
+      "runtimeFileHash": "4a78e06355cfe8cbc87cf9ec5612e06b4af3cb3de0686b42c744f54dd6aadfcb"
+    }
+  ]
+}

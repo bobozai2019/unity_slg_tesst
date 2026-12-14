@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Sanguo/TerrainLab/Baked
+  m_Shader: {fileID: 4800000, guid: 065dbd6ae04d15945acc5419e7f70406, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Brush:
+        m_Texture: {fileID: 2800000, guid: 26f1fc32968124243bc29af40a179b84, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Map:
+        m_Texture: {fileID: 2800000, guid: 826f44a21a7ccdd48bab8ad1ca107b95, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Shade:
+        m_Texture: {fileID: 2800000, guid: 8f284a955d70a654ca855cbab6315dea, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats: []
+    m_Colors:
+    - _Canopy: {r: 1, g: 1, b: 0, a: 1}
+    - _Finish: {r: 0, g: 0.8, b: 0.75, a: 0}
+    - _GravelColor: {r: 0.62352943, g: 0.5411765, b: 0.4392157, a: 1}
+    - _WorldTile: {r: 0.9973958, g: 0.9980469, b: 0.0013020834, a: 0.0009765625}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

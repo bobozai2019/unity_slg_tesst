@@ -1,0 +1,6 @@
+{
+  "name": "Sanguo.Runtime",
+  "rootNamespace": "Sanguo",
+  "references": ["Unity.InputSystem", "Unity.Collections"],
+  "autoReferenced": true
+}

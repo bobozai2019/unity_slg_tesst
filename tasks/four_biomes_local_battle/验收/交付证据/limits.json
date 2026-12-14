@@ -1,0 +1,15 @@
+{
+  "passed": 3600,
+  "failed": null,
+  "checkedPairs": {
+    "50": true
+  },
+  "units": "soldiers",
+  "environment": [
+    "WebGLPlayer/0de00cf6f3964e18b808c78981c2ba29",
+    "Chrome 159.0.0.0/n/a",
+    "ANGLE (Intel, Intel(R) UHD Graphics 630 (0x00003E9B) Direct3D11 vs_5_0 ps_5_0, D3D11)/OpenGLES3",
+    "d38985f13fba9cefa0de02e1dfe4665e",
+    "a7cfe1a0ae2f7716666ffd3676db3dd1"
+  ]
+}

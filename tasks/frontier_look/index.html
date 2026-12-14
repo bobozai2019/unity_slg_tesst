@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>四境连图 · 系统城与高地</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4efe4;color:#2e332c;font:16px/1.7 'Microsoft YaHei',sans-serif}
+main{max-width:1050px;margin:auto;min-height:100svh;padding:26px;display:grid;grid-template-columns:1fr min(50svh,51%);align-items:center;gap:6%}
+small{font-size:12px;letter-spacing:.18em;font-weight:bold;color:#8a4832}
+h1{font:700 clamp(30px,3.5vw,46px)/1.23 SimSun,serif;margin:.5em 0 .7em}
+nav,.buttons{display:flex;gap:6px;flex-wrap:wrap}
+button{background:none;border:1px solid #c7beac;color:inherit;padding:.55em .88em;cursor:pointer;font:inherit;border-radius:5px}
+button[aria-pressed=true]{background:#394d41;border-color:#394d41;color:#fff}
+button:hover{border-color:#823f29}
+button:focus-visible,figure:focus-within{outline:3px solid #9e4828;outline-offset:3px}
+section p{min-height:3.5em;margin:1.4em 0}
+aside{margin:24px 0 0;border-top:1px solid #c7beac;padding-top:17px;color:#65685e;font-size:14px}
+a{color:#8a4832}figure{--cut:47%;margin:0;position:relative;aspect-ratio:9/16;border-radius:6px;overflow:hidden;box-shadow:0 10px 36px #49381f27;background:#e5d3b3}
+figure img{position:absolute;width:100%;height:100%;inset:0;user-select:none}
+#old{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+b{position:absolute;top:12px;left:12px;font-size:13px;padding:2px 10px;border-radius:4px;color:white;background:#242621b8}
+b:last-of-type{left:auto;right:12px;background:#773921d9}
+i{position:absolute;left:var(--cut);top:0;height:100%;width:2px;background:#fff;box-shadow:0 0 3px #19170688}
+i:after{content:'◂  ▸';white-space:pre;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);border-radius:50%;width:41px;height:41px;line-height:39px;color:#414339;background:#fff;text-align:center;font-style:normal;box-shadow:0 2px 10px #0002}
+input{appearance:none;position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:ew-resize;touch-action:pan-y}
+input::-webkit-slider-thumb{appearance:none;width:1px;height:46px}
+@media(max-width:740px){main{display:flex;flex-direction:column;gap:16px;padding:14px 14px 30px}section{width:min(100%,460px)}h1{font-size:27px;margin:.2em 0 .35em}nav,.buttons{gap:4px}button{font-size:14px;padding:.4em .65em}section p{font-size:14px;margin:.6em 0;min-height:0}aside{margin-top:10px;padding-top:8px;font-size:12px}figure{width:min(100%,44svh)}}
+</style>
+<main>
+<section>
+<small>四境连图　／　场景实拍</small>
+<h1>系统城与高地</h1>
+<nav aria-label="切换机位">
+<button data-id="city">全城</button><button data-id="ridge">高地</button>
+<button data-id="open">开门</button><button data-id="closed">关门</button>
+</nav>
+<p id="notes" aria-live="polite"></p>
+<div class="buttons"><button data-cut="100">只看原版</button><button data-cut="50">左右对照</button><button data-cut="0">只看新版</button></div>
+<aside>拖动画面分界线，或用左右方向键调整。<br>Unity PlayMode　·　720 × 1280　·　相同机位<br><a id="source">原版原图</a>　<a id="result">新版原图</a></aside>
+</section>
+<figure>
+<img id="new" alt="新版场景"><img id="old" alt="改动前场景">
+<b>原版</b><b>新版</b><i></i>
+<input type="range" min="0" max="100" value="47" aria-label="原版显示比例">
+</figure>
+</main>
+<script>
+const images = {
+  city:'朱瓦门楼和重檐主殿落在同一条中轴线上。六座角楼用青灰瓦收边，两侧内梯接入墙道。',
+  ridge:'土路从南北两道缓坡接到草顶。暖褐色折面和岩柱标出不可穿行的崖壁，碎石留在地表纹理里。',
+  open:'南门开启时收起门扇，透过两根朱柱能看到院内石板。门洞仍宽 2.4 格。',
+  closed:'关闭后，带铜钉的双扇木门填满门洞。门楼、城墙和院内主殿保持原位。'
+};
+const one=s=>document.querySelector(s), all=s=>document.querySelectorAll(s);
+const slider=one('input');
+function split(value){
+  slider.value=value;
+  one('figure').style.setProperty('--cut',value+'%');
+  one('i').hidden=value==0||value==100;
+  one('b').hidden=value<18;
+  one('b:last-of-type').hidden=value>82;
+  all('[data-cut]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cut==value));
+}
+function loadFrame(id){
+  one('#source').href=one('#old').src='../../artifacts/tests/20261212-172703-frontier-before/20261212-172820-3262740-hex-city-frontier/'+id+'.png';
+  one('#result').href=one('#new').src='../../artifacts/tests/20261212-173613-frontier-play/20261212-173712-8755850-hex-city-frontier/'+id+'.png';
+  one('#notes').textContent=images[id];
+  all('[data-id]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id==id));
+}
+all('[data-id]').forEach(b=>b.onclick=()=>loadFrame(b.dataset.id));
+all('[data-cut]').forEach(b=>b.onclick=()=>split(b.dataset.cut));
+slider.oninput=()=>split(slider.value);
+loadFrame('city');split(50);
+</script>
+</html>

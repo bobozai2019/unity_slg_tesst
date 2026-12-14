@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Passed" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-11 21:51:54Z" end-time="2026-12-11 21:52:06Z" duration="11.6889488">
+  <test-suite type="TestSuite" id="1052" name="Sanguo First Playable" fullname="Sanguo First Playable" runstate="Runnable" testcasecount="34" result="Passed" start-time="2026-12-11 21:51:54Z" end-time="2026-12-11 21:52:06Z" duration="11.688949" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1046" name="Sanguo.PlayModeTests.dll" fullname="D:/unity/unityslg/sanguo/Library/ScriptAssemblies/Sanguo.PlayModeTests.dll" runstate="Runnable" testcasecount="34" result="Passed" start-time="2026-12-11 21:51:54Z" end-time="2026-12-11 21:52:06Z" duration="11.669635" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="13120" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1047" name="Sanguo" fullname="Sanguo" runstate="Runnable" testcasecount="34" result="Passed" start-time="2026-12-11 21:51:54Z" end-time="2026-12-11 21:52:06Z" duration="11.659726" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1048" name="Tests" fullname="Sanguo.Tests" runstate="Runnable" testcasecount="34" result="Passed" start-time="2026-12-11 21:51:54Z" end-time="2026-12-11 21:52:06Z" duration="11.649929" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1013" name="PlayerCityTests" fullname="Sanguo.Tests.PlayerCityTests" classname="Sanguo.Tests.PlayerCityTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-11 21:51:54Z" end-time="2026-12-11 21:52:06Z" duration="11.639670" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1014" name="ForegroundLensTrace" fullname="Sanguo.Tests.PlayerCityTests.ForegroundLensTrace" methodname="ForegroundLensTrace" classname="Sanguo.Tests.PlayerCityTests" runstate="Explicit" seed="775721542" result="Passed" start-time="2026-12-11 21:51:54Z" end-time="2026-12-11 21:52:06Z" duration="11.596616" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="_SKIPREASON" value="Run in a focused editor with CITY_CAPTURE set" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[LensTrace 540x960 aspect=0.5625 quality=Very Low target=60 vsync=0 gpu=NVIDIA GeForce GTX 1050 runtime=f71381c4-2382-4c0a-9240-63de054ed030 map=e13c2ee8d467e3af84b66723902993ab
+<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: C:/Users/18205/AppData/LocalLow/Sanguo Prototype/Sanguo First Playable\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

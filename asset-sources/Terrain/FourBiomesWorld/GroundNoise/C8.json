@@ -1,0 +1,77 @@
+{
+  "source": "tools/art/generate_ground_noise.py",
+  "seed": 20261213,
+  "license": "项目原创程序纹理。未引入外部图像。",
+  "records": [
+    {
+      "assetId": "FourBiomesGroundMacro",
+      "familyId": "FourBiomesGroundNoise",
+      "revision": 1,
+      "toolMode": "procedural",
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Macro.png",
+      "rawFileHash": "1291365f5f0b632d225bdcfc63cdf1e0e0605b07c91b8637aa3181630af2d285",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "source-verified"
+    },
+    {
+      "assetId": "FourBiomesGroundSnow",
+      "familyId": "FourBiomesGroundNoise",
+      "revision": 1,
+      "toolMode": "procedural",
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Snow.png",
+      "rawFileHash": "520a0dba4ea595816389dbd7e89b50c1c08054e43db3ce3bd5444fbdda835817",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "source-verified"
+    },
+    {
+      "assetId": "FourBiomesGroundSand",
+      "familyId": "FourBiomesGroundNoise",
+      "revision": 1,
+      "toolMode": "procedural",
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Sand.png",
+      "rawFileHash": "0e647b6cee3f4f74b2ac597e0382d01e4eab94d14b428b5e1e3f37d75364d82d",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "source-verified"
+    },
+    {
+      "assetId": "FourBiomesGroundMeadow",
+      "familyId": "FourBiomesGroundNoise",
+      "revision": 1,
+      "toolMode": "procedural",
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Meadow.png",
+      "rawFileHash": "e4072b383a3c60dc332fcbb58df83e3ecc2c9b708c1b289439995ca95f786902",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "source-verified"
+    },
+    {
+      "assetId": "FourBiomesGroundRock",
+      "familyId": "FourBiomesGroundNoise",
+      "revision": 1,
+      "toolMode": "procedural",
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Rock.png",
+      "rawFileHash": "7b0004675730043080e5a17083c81ad12d30594ffea26dab1c4e7724c166b0e1",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "source-verified"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Sanguo/AutumnFoothills/Ground
+  m_Shader: {fileID: 4800000, guid: 7c973471f710f8044a2e4b1fe1aace69, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Control:
+        m_Texture: {fileID: 2800000, guid: 07bc2c19544d4a34bb4e2a8ce0f4ee8f, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Dressing:
+        m_Texture: {fileID: 2800000, guid: 55f16ed49938fd642858efcff8ced19e, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PaintedDetail:
+        m_Texture: {fileID: 2800000, guid: 31d32023e68300a45932f58e738043f4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CreekSmallFrequency: 0
+    - _MergedWorld: 1
+    - _PaintedStrength: 0.29
+    - _ReferenceGround: 1
+    - _SnowBiome: 0
+    - _UseVertexColor: 0
+    - _WaterLayout: 2
+    m_Colors:
+    - _BiomeOrigin: {r: 528, g: 0, b: 0, a: 0}
+    - _CreekAxis: {r: 0, g: 0, b: 0, a: 0}
+    - _Dry: {r: 0.87, g: 0.617, b: 0.355, a: 1}
+    - _Grass: {r: 0.67, g: 0.63, b: 0.36, a: 1}
+    - _OasisPool: {r: -19, g: -9, b: 7.6, a: 8.2}
+    - _RiceWidth: {r: 5.3, g: 1.05, b: 0.13, a: 0.4}
+    - _RiverBranch: {r: 36, g: 0.054, b: 4.65, a: 0.85}
+    - _Road: {r: 0.94, g: 0.69, b: 0.423, a: 1}
+    - _Rock: {r: 0.704, g: 0.454, b: 0.292, a: 1}
+    - _Water: {r: 0.285, g: 0.515, b: 0.413, a: 1}
+    - _WorldDry0: {r: 0.5886851, g: 0.38394934, b: 0.10839696, a: 1}
+    - _WorldDry1: {r: 0.72934717, g: 0.3387508, b: 0.103484504, a: 1}
+    - _WorldDry2: {r: 0.4799595, g: 0.37747395, b: 0.11601613, a: 1}
+    - _WorldDry3: {r: 0.8480884, g: 0.75033665, b: 0.7161707, a: 1}
+    - _WorldGrass0: {r: 0.23302203, g: 0.26327336, b: 0.07078761, a: 1}
+    - _WorldGrass1: {r: 0.40644833, g: 0.3546921, b: 0.10653922, a: 1}
+    - _WorldGrass2: {r: 0.26327336, g: 0.30699936, b: 0.09178022, a: 1}
+    - _WorldGrass3: {r: 0.6920712, g: 0.66485995, b: 0.70128334, a: 1}
+    - _WorldPaintStrength: {r: 0.29, g: 0.29, b: 0.29, a: 0.19}
+    - _WorldRoad0: {r: 0.71056664, g: 0.42692372, b: 0.14070849, a: 1}
+    - _WorldRoad1: {r: 0.86889946, g: 0.4338796, b: 0.14956191, a: 1}
+    - _WorldRoad2: {r: 0.7677688, g: 0.49642888, b: 0.1873166, a: 1}
+    - _WorldRoad3: {r: 0.67747927, g: 0.5272073, b: 0.4145681, a: 1}
+    - _WorldRock0: {r: 0.31854683, g: 0.22341394, b: 0.12596737, a: 1}
+    - _WorldRock1: {r: 0.4537059, g: 0.1739069, b: 0.06934014, a: 1}
+    - _WorldRock2: {r: 0.2846467, g: 0.17472798, b: 0.09520558, a: 1}
+    - _WorldRock3: {r: 0.33034378, g: 0.2846467, b: 0.27383846, a: 1}
+    - _WorldWater0: {r: 0.1658194, g: 0.25911513, b: 0.15258327, a: 1}
+    - _WorldWater1: {r: 0.066030316, g: 0.22818846, b: 0.14216217, a: 1}
+    - _WorldWater2: {r: 0.09929472, g: 0.22818846, b: 0.15873206, a: 1}
+    - _WorldWater3: {r: 0.23890044, g: 0.33153722, b: 0.41866317, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

@@ -1,0 +1,6 @@
+{
+    "name": "Sanguo.PlayModeTests",
+    "references": ["Sanguo.Runtime", "Unity.InputSystem"],
+    "optionalUnityReferences": ["TestAssemblies"],
+    "autoReferenced": false
+}

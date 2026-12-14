@@ -1,0 +1,497 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "map",
+      "name": "地图",
+      "sort": 0,
+      "items": [
+        {
+          "id": "locate",
+          "name": "前往世界坐标 X、Z",
+          "group": "地图定位",
+          "kind": "Command",
+          "type": "Vector2",
+          "valueType": "Vector2",
+          "scope": "World",
+          "applyMode": "Submit",
+          "confirm": false,
+          "enabled": true,
+          "sort": 0
+        },
+        {
+          "id": "focus",
+          "name": "镜头中心 X、Z",
+          "group": "地图定位",
+          "kind": "ReadOnly",
+          "type": "Label",
+          "valueType": "String",
+          "scope": "World",
+          "applyMode": "None",
+          "confirm": false,
+          "enabled": true,
+          "sort": 10
+        },
+        {
+          "id": "home",
+          "name": "返回主城",
+          "group": "地图定位",
+          "kind": "Command",
+          "type": "Button",
+          "valueType": "None",
+          "scope": "World",
+          "applyMode": "Submit",
+          "confirm": false,
+          "enabled": true,
+          "sort": 20
+        },
+        {
+          "id": "zoom",
+          "name": "镜头半高",
+          "group": "地图定位",
+          "kind": "Setting",
+          "type": "Slider",
+          "valueType": "Float",
+          "scope": "World",
+          "applyMode": "Immediate",
+          "confirm": false,
+          "enabled": true,
+          "sort": 30,
+          "min": "16",
+          "max": "1000",
+          "step": "1"
+        },
+        {
+          "id": "grid",
+          "name": "逻辑格线",
+          "group": "地图定位",
+          "kind": "Setting",
+          "type": "Toggle",
+          "valueType": "Bool",
+          "scope": "World",
+          "applyMode": "Immediate",
+          "confirm": false,
+          "enabled": true,
+          "sort": 40
+        },
+        {
+          "id": "tiles",
+          "name": "地块边界",
+          "group": "地图定位",
+          "kind": "Setting",
+          "type": "Toggle",
+          "valueType": "Bool",
+          "scope": "World",
+          "applyMode": "Immediate",
+          "confirm": false,
+          "enabled": true,
+          "sort": 50
+        }
+      ]
+    },
+    {
+      "id": "city",
+      "name": "城建",
+      "sort": 10,
+      "items": [
+        {
+          "id": "site",
+          "name": "主城坐标",
+          "group": "主城",
+          "kind": "ReadOnly",
+          "type": "Label",
+          "valueType": "String",
+          "scope": "City",
+          "applyMode": "None",
+          "confirm": false,
+          "enabled": true,
+          "sort": 0
+        },
+        {
+          "id": "level",
+          "name": "主城等级",
+          "group": "主城",
+          "kind": "ReadOnly",
+          "type": "Label",
+          "valueType": "Int",
+          "scope": "City",
+          "applyMode": "None",
+          "confirm": false,
+          "enabled": true,
+          "sort": 10
+        },
+        {
+          "id": "upgrade",
+          "name": "升级到指定等级",
+          "group": "主城",
+          "kind": "Setting",
+          "type": "Number",
+          "valueType": "Int",
+          "scope": "City",
+          "applyMode": "Submit",
+          "confirm": true,
+          "enabled": true,
+          "sort": 20,
+          "min": "1",
+          "max": "3",
+          "step": "1"
+        },
+        {
+          "id": "hex",
+          "name": "六角格",
+          "group": "主城",
+          "kind": "Setting",
+          "type": "Toggle",
+          "valueType": "Bool",
+          "scope": "City",
+          "applyMode": "Immediate",
+          "confirm": false,
+          "enabled": true,
+          "sort": 30
+        },
+        {
+          "id": "footprint",
+          "name": "建筑占地",
+          "group": "主城",
+          "kind": "Setting",
+          "type": "Toggle",
+          "valueType": "Bool",
+          "scope": "City",
+          "applyMode": "Immediate",
+          "confirm": false,
+          "enabled": true,
+          "sort": 40
+        }
+      ]
+    },
+    {
+      "id": "troop",
+      "name": "部队",
+      "sort": 20,
+      "items": [
+        {
+          "id": "first",
+          "name": "一队位置与兵力",
+          "group": "主图部队",
+          "kind": "ReadOnly",
+          "type": "Label",
+          "valueType": "String",
+          "scope": "World",
+          "applyMode": "None",
+          "confirm": false,
+          "enabled": true,
+          "sort": 0
+        },
+        {
+          "id": "second",
+          "name": "二队位置与兵力",
+          "group": "主图部队",
+          "kind": "ReadOnly",
+          "type": "Label",
+          "valueType": "String",
+          "scope": "World",
+          "applyMode": "None",
+          "confirm": false,
+          "enabled": true,
+          "sort": 10
+        },
+        {
+          "id": "find",
+          "name": "定位部队（1 或 2）",
+          "group": "主图部队",
+          "kind": "Command",
+          "type": "Input",
+          "valueType": "String",
+          "scope": "World",
+          "applyMode": "Submit",
+          "confirm": false,
+          "enabled": true,
+          "sort": 20,
+          "defaultValue": "1"
+        },
+        {
+          "id": "refill",
+          "name": "补满玩家队伍",
+          "group": "主图部队",
+          "kind": "Command",
+          "type": "Number",
+          "valueType": "Int",
+          "min": "1",
+          "max": "2",
+          "step": "1",
+          "defaultValue": "1",
+          "scope": "World",
+          "applyMode": "Submit",
+          "description": "输入队伍编号 1 或 2，只补充存活队伍。",
+          "confirm": true,
+          "enabled": true,
+          "sort": 25
+        },
+        {
+          "id": "agent",
+          "name": "一格寻路代理",
+          "group": "主图部队",
+          "kind": "Setting",
+          "type": "Toggle",
+          "valueType": "Bool",
+          "scope": "Global",
+          "applyMode": "Immediate",
+          "confirm": false,
+          "enabled": true,
+          "sort": 30
+        },
+        {
+          "id": "path",
+          "name": "部队路径",
+          "group": "主图部队",
+          "kind": "Setting",
+          "type": "Toggle",
+          "valueType": "Bool",
+          "scope": "Global",
+          "applyMode": "Immediate",
+          "confirm": false,
+          "enabled": true,
+          "sort": 40
+        }
+      ]
+    },
+    {
+      "id": "battle",
+      "name": "战斗",
+      "sort": 30,
+      "items": [
+        {
+          "id": "pause",
+          "name": "暂停战斗",
+          "group": "即时设置",
+          "kind": "Setting",
+          "type": "Toggle",
+          "valueType": "Bool",
+          "scope": "LocalBattle",
+          "applyMode": "Immediate",
+          "confirm": false,
+          "enabled": true,
+          "sort": 0
+        },
+        {
+          "id": "lod",
+          "name": "远景分级",
+          "group": "即时设置",
+          "kind": "Setting",
+          "type": "Toggle",
+          "valueType": "Bool",
+          "scope": "LocalBattle",
+          "applyMode": "Immediate",
+          "confirm": false,
+          "enabled": true,
+          "sort": 10
+        },
+        {
+          "id": "load",
+          "name": "负载模式",
+          "group": "战斗参数",
+          "kind": "Setting",
+          "type": "Dropdown",
+          "valueType": "Int",
+          "scope": "LocalBattle",
+          "applyMode": "Restart",
+          "confirm": true,
+          "enabled": true,
+          "sort": 20,
+          "options": [
+            {
+              "label": "地图",
+              "value": "0"
+            },
+            {
+              "label": "绘制",
+              "value": "1"
+            },
+            {
+              "label": "模拟",
+              "value": "2"
+            },
+            {
+              "label": "对战",
+              "value": "3"
+            }
+          ]
+        },
+        {
+          "id": "squadCount",
+          "name": "每方队数",
+          "group": "战斗参数",
+          "kind": "Setting",
+          "type": "Dropdown",
+          "valueType": "Int",
+          "scope": "LocalBattle",
+          "applyMode": "Restart",
+          "confirm": true,
+          "enabled": true,
+          "sort": 30,
+          "options": [
+            {
+              "label": "1 队",
+              "value": "1"
+            },
+            {
+              "label": "5 队",
+              "value": "5"
+            },
+            {
+              "label": "10 队",
+              "value": "10"
+            },
+            {
+              "label": "15 队",
+              "value": "15"
+            },
+            {
+              "label": "25 队",
+              "value": "25"
+            },
+            {
+              "label": "40 队",
+              "value": "40"
+            },
+            {
+              "label": "50 队",
+              "value": "50"
+            }
+          ]
+        },
+        {
+          "id": "holdStrength",
+          "name": "锁定兵力",
+          "group": "战斗参数",
+          "kind": "Setting",
+          "type": "Toggle",
+          "valueType": "Bool",
+          "scope": "LocalBattle",
+          "applyMode": "Restart",
+          "confirm": true,
+          "enabled": true,
+          "sort": 40
+        },
+        {
+          "id": "restart",
+          "name": "重开 / 重试",
+          "group": "战局管理",
+          "kind": "Command",
+          "type": "Button",
+          "valueType": "None",
+          "scope": "LocalBattle",
+          "applyMode": "Submit",
+          "confirm": true,
+          "enabled": true,
+          "sort": 50
+        },
+        {
+          "id": "exit",
+          "name": "退出战斗",
+          "group": "战局管理",
+          "kind": "Command",
+          "type": "Button",
+          "valueType": "None",
+          "scope": "LocalBattle",
+          "applyMode": "Submit",
+          "confirm": true,
+          "enabled": true,
+          "sort": 60
+        }
+      ]
+    },
+    {
+      "id": "nav",
+      "name": "导航",
+      "sort": 40,
+      "items": [
+        {
+          "id": "mesh",
+          "name": "导航采样点",
+          "group": "导航诊断",
+          "kind": "Setting",
+          "type": "Toggle",
+          "valueType": "Bool",
+          "scope": "Global",
+          "applyMode": "Immediate",
+          "confirm": false,
+          "enabled": true,
+          "sort": 0
+        },
+        {
+          "id": "links",
+          "name": "跨层连接",
+          "group": "导航诊断",
+          "kind": "Setting",
+          "type": "Toggle",
+          "valueType": "Bool",
+          "scope": "Global",
+          "applyMode": "Immediate",
+          "confirm": false,
+          "enabled": true,
+          "sort": 10
+        }
+      ]
+    },
+    {
+      "id": "performance",
+      "name": "性能",
+      "sort": 50,
+      "items": [
+        {
+          "id": "fps",
+          "name": "帧率 FPS",
+          "group": "运行状态",
+          "kind": "ReadOnly",
+          "type": "Label",
+          "valueType": "Int",
+          "scope": "Global",
+          "applyMode": "None",
+          "confirm": false,
+          "enabled": true,
+          "sort": 0
+        },
+        {
+          "id": "tiles",
+          "name": "已加载地块",
+          "group": "运行状态",
+          "kind": "ReadOnly",
+          "type": "Label",
+          "valueType": "Int",
+          "scope": "Global",
+          "applyMode": "None",
+          "confirm": false,
+          "enabled": true,
+          "sort": 10
+        },
+        {
+          "id": "requests",
+          "name": "加载请求",
+          "group": "运行状态",
+          "kind": "ReadOnly",
+          "type": "Label",
+          "valueType": "Int",
+          "scope": "Global",
+          "applyMode": "None",
+          "confirm": false,
+          "enabled": true,
+          "sort": 20
+        },
+        {
+          "id": "drawn",
+          "name": "实画士兵",
+          "group": "运行状态",
+          "kind": "ReadOnly",
+          "type": "Label",
+          "valueType": "Int",
+          "scope": "Global",
+          "applyMode": "None",
+          "confirm": false,
+          "enabled": true,
+          "sort": 30
+        }
+      ]
+    }
+  ]
+}

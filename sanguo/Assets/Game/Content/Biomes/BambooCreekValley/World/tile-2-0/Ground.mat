@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Sanguo/AutumnFoothills/Ground
+  m_Shader: {fileID: 4800000, guid: 7c973471f710f8044a2e4b1fe1aace69, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Control:
+        m_Texture: {fileID: 2800000, guid: a67fbb64a381001419a4e80098b70193, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Dressing:
+        m_Texture: {fileID: 2800000, guid: 2c2b90c1a2ce7214b9378fb09f31e575, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PaintedDetail:
+        m_Texture: {fileID: 2800000, guid: 31d32023e68300a45932f58e738043f4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CreekSmallFrequency: 0.147
+    - _PaintedStrength: 0.29
+    - _ReferenceGround: 1
+    - _SnowBiome: 0
+    - _UseVertexColor: 0
+    m_Colors:
+    - _CreekAxis: {r: -12, g: 7.3, b: 0.078, a: 2.9}
+    - _Dry: {r: 0.791, g: 0.653, b: 0.363, a: 1}
+    - _Grass: {r: 0.52, g: 0.55, b: 0.295, a: 1}
+    - _Road: {r: 0.86, g: 0.685, b: 0.411, a: 1}
+    - _Rock: {r: 0.6, g: 0.51, b: 0.39, a: 1}
+    - _Water: {r: 0.444, g: 0.546, b: 0.427, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

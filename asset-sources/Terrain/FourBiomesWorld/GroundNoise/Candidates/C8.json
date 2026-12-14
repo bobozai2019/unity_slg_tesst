@@ -1,0 +1,686 @@
+{
+  "source": "tools/art/generate_ground_candidates.py",
+  "license": "项目原创程序纹理。未使用外部图像。",
+  "records": [
+    {
+      "assetId": "GroundStudyMacro01",
+      "familyId": "GroundStudiesMacro",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613341,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Macro/01.png",
+      "rawFileHash": "21fd0411e4c617a411dab3ccab71ff23843671f4ba2e6b90969a87b47d8d5597",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "云气晕染",
+      "note": "大块柔和云斑铺开，明暗之间留足过渡。"
+    },
+    {
+      "assetId": "GroundStudyMacro02",
+      "familyId": "GroundStudiesMacro",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613342,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Macro/02.png",
+      "rawFileHash": "69ec5a997dc1fee136c8f1636fb5dc0818838dcfc1a5d4f9aabb2318f5855d95",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "层染台地",
+      "note": "分层平涂，台面边缘留一圈薄亮色。"
+    },
+    {
+      "assetId": "GroundStudyMacro03",
+      "familyId": "GroundStudiesMacro",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613343,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Macro/03.png",
+      "rawFileHash": "bc283b49936ca49fe3466d2d9135de9d0fa4a82c3a3e60b926f4b88e5aa634a9",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "河漫曲流",
+      "note": "弯曲水脉串起开阔滩地，支流逐渐消隐。"
+    },
+    {
+      "assetId": "GroundStudyMacro04",
+      "familyId": "GroundStudiesMacro",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613344,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Macro/04.png",
+      "rawFileHash": "6c6290f8132a97f8eeae0ceb3c23df03eff690ebdbdd7b0a1e78e56d200ee286",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "阔笔错落",
+      "note": "宽扁笔块交叉压叠，笔锋留下断续擦痕。"
+    },
+    {
+      "assetId": "GroundStudyMacro05",
+      "familyId": "GroundStudiesMacro",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613345,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Macro/05.png",
+      "rawFileHash": "9ce6e2264e5976f34164be15f838af8499681d1953ad5eef44bf5e396963e1e8",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "群岛留白",
+      "note": "大块空白包围大小不一的深浅岛群。"
+    },
+    {
+      "assetId": "GroundStudyMacro06",
+      "familyId": "GroundStudiesMacro",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613346,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Macro/06.png",
+      "rawFileHash": "2f5499cb1e5813534d2b70254cab4ed819c9009dbd602b07df60721aa956bfad",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "折面丘陵",
+      "note": "多边坡面在山脊转折，石色沿坡缓变。"
+    },
+    {
+      "assetId": "GroundStudyMacro07",
+      "familyId": "GroundStudiesMacro",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613347,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Macro/07.png",
+      "rawFileHash": "bccc7cb4b9f9b4e90eb905dc4c8683b60e5d5b90323d4c82cccf34169b2b4168",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "风带长卷",
+      "note": "长风带穿过缓坡，局部收窄成束。"
+    },
+    {
+      "assetId": "GroundStudyMacro08",
+      "familyId": "GroundStudiesMacro",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613348,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Macro/08.png",
+      "rawFileHash": "bf482a2b0deb444bf89b38e9f2fddb57e80356e044dfc47b43e87d5a5a3799cd",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "积墨洇边",
+      "note": "淡墨铺底，颜料沿不规则水痕沉积。"
+    },
+    {
+      "assetId": "GroundStudyMeadow01",
+      "familyId": "GroundStudiesMeadow",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613441,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Meadow/01.png",
+      "rawFileHash": "ef8d15f61a0c98348387d8713519a44e5e4af497150de3ddb952cc20e27189c2",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "新芽成簇",
+      "note": "短叶由同一草根散开，成簇分布。"
+    },
+    {
+      "assetId": "GroundStudyMeadow02",
+      "familyId": "GroundStudiesMeadow",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613442,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Meadow/02.png",
+      "rawFileHash": "9f66fa602b22bce4fba963f34497d34043dafa0995dfec49387c7909b13d6669",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "苔毯叠岛",
+      "note": "大小苔斑交叠，细亮边勾出草团。"
+    },
+    {
+      "assetId": "GroundStudyMeadow03",
+      "familyId": "GroundStudiesMeadow",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613443,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Meadow/03.png",
+      "rawFileHash": "a0d37b83860073d7956abd2eb16992f8f9704c43a888ad1e68690969a01fcdf9",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "长草随风",
+      "note": "细长草叶顺风倾倒，弯度随地面起伏。"
+    },
+    {
+      "assetId": "GroundStudyMeadow04",
+      "familyId": "GroundStudiesMeadow",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613444,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Meadow/04.png",
+      "rawFileHash": "37525da8b330c1c38b38bfb516ad5939c5670d788b5cdbc54d3c38d9ee8b8a85",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "草甸露土",
+      "note": "大片草皮让出裸土，边缘留碎草。"
+    },
+    {
+      "assetId": "GroundStudyMeadow05",
+      "familyId": "GroundStudiesMeadow",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613445,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Meadow/05.png",
+      "rawFileHash": "197d135c37ad745f4eb1b851b6ccf8ed57dcbb306312ced19d48ad8adb3c9574",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "湿沟草脉",
+      "note": "湿地沿狭沟长成网状深草带。"
+    },
+    {
+      "assetId": "GroundStudyMeadow06",
+      "familyId": "GroundStudiesMeadow",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613446,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Meadow/06.png",
+      "rawFileHash": "f1c73ecf0f6c0725b6780d389f792d05b92d2fefd2808c880643184e392ece08",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "梯田草垄",
+      "note": "等高弧垄间露出泥土，局部有缺口。"
+    },
+    {
+      "assetId": "GroundStudyMeadow07",
+      "familyId": "GroundStudiesMeadow",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613447,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Meadow/07.png",
+      "rawFileHash": "46ab5623c1e3c7d1a55bbc925f83e501871396da1aa8d0550dcc41d2f3e1fa8e",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "阔叶花丛",
+      "note": "圆阔小叶成团，花心点亮密集处。"
+    },
+    {
+      "assetId": "GroundStudyMeadow08",
+      "familyId": "GroundStudiesMeadow",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613448,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Meadow/08.png",
+      "rawFileHash": "7bdfdcefbee38416878611c76274b1c865aa1d96dbfa95bcaf197dd7f3e1ae2b",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "干湿拼色",
+      "note": "斜向短笔交错成块，枯草与鲜草相间。"
+    },
+    {
+      "assetId": "GroundStudySand01",
+      "familyId": "GroundStudiesSand",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613541,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Sand/01.png",
+      "rawFileHash": "182bc8b99ce6b320778ea9819745f940730cdcee3938c347be88d0f5bf2d8812",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "风梳细沙",
+      "note": "短而密的浅纹顺风收尖，间隔留白。"
+    },
+    {
+      "assetId": "GroundStudySand02",
+      "familyId": "GroundStudiesSand",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613542,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Sand/02.png",
+      "rawFileHash": "1201ad30679ab4f81504e673ed338786b21965782a590fd1968d38ff9c08431e",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "新月沙丘",
+      "note": "月牙形沙脊两端拖长，背风面压暗。"
+    },
+    {
+      "assetId": "GroundStudySand03",
+      "familyId": "GroundStudiesSand",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613543,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Sand/03.png",
+      "rawFileHash": "699e8d5a4fe961e19beb7204aac4a1f5ea70941d94d2a5e19336150d1d622d6e",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "交错风口",
+      "note": "两股风纹交替占据沙面，形成斜向交叉。"
+    },
+    {
+      "assetId": "GroundStudySand04",
+      "familyId": "GroundStudiesSand",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613544,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Sand/04.png",
+      "rawFileHash": "4eb237c92e1e4cc33f83cfa39b91f27a667414d0b0a98a66e4d6be1f4cf094a3",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "长弧沙梁",
+      "note": "宽缓迎风坡接窄暗面，长脊断续起伏。"
+    },
+    {
+      "assetId": "GroundStudySand05",
+      "familyId": "GroundStudiesSand",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613545,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Sand/05.png",
+      "rawFileHash": "43dbe903795298916d71634e9a42a025e137fbe0a62ebf7d8ca34a6fb4bfeba4",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "拖尾沙堆",
+      "note": "小丘后方拖出细长沙尾，间有平沙。"
+    },
+    {
+      "assetId": "GroundStudySand06",
+      "familyId": "GroundStudiesSand",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613546,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Sand/06.png",
+      "rawFileHash": "4f34f2a1e75fd78633dac7955b0d9e2a792f820d61068d5575fccfdaded65948",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "干涸盐滩",
+      "note": "浅盐壳围住多边形细裂，夹少量流沙。"
+    },
+    {
+      "assetId": "GroundStudySand07",
+      "familyId": "GroundStudiesSand",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613547,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Sand/07.png",
+      "rawFileHash": "d4accf70d82360b505ea0bec9326a40c5a93b7e5a7f66769642aae3d93037f38",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "星状沙峰",
+      "note": "几道沙梁汇到峰顶，斜面明暗分明。"
+    },
+    {
+      "assetId": "GroundStudySand08",
+      "familyId": "GroundStudiesSand",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613548,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Sand/08.png",
+      "rawFileHash": "1598fa534dfb0628be173d9a8d6a1ba71e78e667e1a854651b902e53bf27989d",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "扇形回纹",
+      "note": "成组圆弧顺沙窝散开，两侧逐渐消失。"
+    },
+    {
+      "assetId": "GroundStudySnow01",
+      "familyId": "GroundStudiesSnow",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613641,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Snow/01.png",
+      "rawFileHash": "8506884a6bc163130f428ce20cf0cbdee5bfb52f4053b17e6fe9298a6f8a2491",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "绵雪成丘",
+      "note": "圆钝雪堆彼此搭接，受光面连成片。"
+    },
+    {
+      "assetId": "GroundStudySnow02",
+      "familyId": "GroundStudiesSnow",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613642,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Snow/02.png",
+      "rawFileHash": "33ecfa43d1a444cf904852f0dc448cd800a66e84e58fd226e1e88d780a8db8e4",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "风吹雪舌",
+      "note": "迎风面拖出尖细雪舌，背风处留冷影。"
+    },
+    {
+      "assetId": "GroundStudySnow03",
+      "familyId": "GroundStudiesSnow",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613643,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Snow/03.png",
+      "rawFileHash": "2d9637f37efdda512c20aa9fa37ec2dbb65da4204446dfffab6757f6960fd9fe",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "薄雪露岩",
+      "note": "亮雪覆盖宽岩面，局部露出棱角暗石。"
+    },
+    {
+      "assetId": "GroundStudySnow04",
+      "familyId": "GroundStudiesSnow",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613644,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Snow/04.png",
+      "rawFileHash": "f71bc785f2bb63010d1d58c7cef65e263892a06b38b52b1fac9d58e26c7405bb",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "卷边雪檐",
+      "note": "积雪沿边缘卷起，雪檐下压一层短影。"
+    },
+    {
+      "assetId": "GroundStudySnow05",
+      "familyId": "GroundStudiesSnow",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613645,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Snow/05.png",
+      "rawFileHash": "d35f6638150ad89d08b055761d0d9abde92609bf0c60da5074ec93c7b814c091",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "浅冰细裂",
+      "note": "薄雪下浅露冰裂，亮细线带一侧暗边。"
+    },
+    {
+      "assetId": "GroundStudySnow06",
+      "familyId": "GroundStudiesSnow",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613646,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Snow/06.png",
+      "rawFileHash": "bec8401fb3c8cdebd0e714af1342ed352b829dace1e200b7c77af889b80c0619",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "落雪浅窝",
+      "note": "平雪中散落浅凹坑，侧壁一明一暗。"
+    },
+    {
+      "assetId": "GroundStudySnow07",
+      "familyId": "GroundStudiesSnow",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613647,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Snow/07.png",
+      "rawFileHash": "5c9a19aa0d370e36cea08b66fc7624dce2960cabac7d75d9a838ab6caaa53986",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "霜羽交叠",
+      "note": "羽状霜枝偏向生长，大片雪面间露出晶纹。"
+    },
+    {
+      "assetId": "GroundStudySnow08",
+      "familyId": "GroundStudiesSnow",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613648,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Snow/08.png",
+      "rawFileHash": "bcb820bfc9d979238b3b665590bbf6a318d226d689850d202c5b654a90b5b85f",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "厚雪覆坡",
+      "note": "连片厚雪沿缓坡起伏，仅保留宽软阴影。"
+    },
+    {
+      "assetId": "GroundStudyRock01",
+      "familyId": "GroundStudiesRock",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613741,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Rock/01.png",
+      "rawFileHash": "0f9ef012e9034f1a8780b5c5f761def511347d1fd74e3d15d4949c0d29a1c30e",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "层叠页岩",
+      "note": "薄层错落，断口露出窄亮面和深缝。"
+    },
+    {
+      "assetId": "GroundStudyRock02",
+      "familyId": "GroundStudiesRock",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613742,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Rock/02.png",
+      "rawFileHash": "2650f3f62990801bcdfd44f1cf51ff5023df36b102394859c926972f3db539fd",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "花岗断块",
+      "note": "大块岩面沿不规则接缝断开，棱角受光。"
+    },
+    {
+      "assetId": "GroundStudyRock03",
+      "familyId": "GroundStudiesRock",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613743,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Rock/03.png",
+      "rawFileHash": "dc8612ee1625d4ed50225f1405e3083394056b4971e7a8d76473094c48cfdaab",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "玄武岩柱",
+      "note": "多边柱顶紧密相接，柱间高差压出暗面。"
+    },
+    {
+      "assetId": "GroundStudyRock04",
+      "familyId": "GroundStudiesRock",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613744,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Rock/04.png",
+      "rawFileHash": "730f59941bdf5aea6b5b068a9c72f751c5ad94724a3465f52d806b403423b3d2",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "溪床卵石",
+      "note": "圆石大小相间，细砂填入石缝。"
+    },
+    {
+      "assetId": "GroundStudyRock05",
+      "familyId": "GroundStudiesRock",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613745,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Rock/05.png",
+      "rawFileHash": "cf3a3ff3f1666fd395878e767f5311877ed2ba7be25fc84553e5bf9ad203d292",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "斜劈板岩",
+      "note": "斜长岩片相互挤压，片头露出层层断面。"
+    },
+    {
+      "assetId": "GroundStudyRock06",
+      "familyId": "GroundStudiesRock",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613746,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Rock/06.png",
+      "rawFileHash": "b118a3d07f781d07348445123f20b4f9c2bf3d3495ca7c35a9668d0ca42840d2",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "赤壁立裂",
+      "note": "纵沟切断水平沉积带，崖面上窄下宽。"
+    },
+    {
+      "assetId": "GroundStudyRock07",
+      "familyId": "GroundStudiesRock",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613747,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Rock/07.png",
+      "rawFileHash": "98c8cd9d6032f6177c35e1e0dddadb71728e38707cea3d23c69d95918e0a19f0",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "石英脉络",
+      "note": "亮色矿脉分叉穿过暗岩，细裂偶尔中断。"
+    },
+    {
+      "assetId": "GroundStudyRock08",
+      "familyId": "GroundStudiesRock",
+      "revision": 1,
+      "toolMode": "procedural",
+      "seed": 613748,
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/GroundNoise/Candidates/Rock/08.png",
+      "rawFileHash": "21abda1a32673f568f4fdafe35b04b480ef425ad0d5e8ac05cbf3d50e8c9d5fd",
+      "canvasPx": {
+        "x": 512,
+        "y": 512
+      },
+      "alphaMode": "none",
+      "qaState": "candidate",
+      "name": "风化碎砾",
+      "note": "不规则角砾沿坡散落，石片下方留短影。"
+    }
+  ]
+}

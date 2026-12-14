@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="8" result="Passed" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-11 21:47:21Z" end-time="2026-12-11 21:47:21Z" duration="0.2942231">
+  <test-suite type="TestSuite" id="1000" name="Sanguo First Playable" fullname="Sanguo First Playable" runstate="Runnable" testcasecount="1018" result="Passed" start-time="2026-12-11 21:47:21Z" end-time="2026-12-11 21:47:21Z" duration="0.294223" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="2260" name="Sanguo.EditModeTests.dll" fullname="D:/unity/unityslg/sanguo/Library/ScriptAssemblies/Sanguo.EditModeTests.dll" runstate="Runnable" testcasecount="1018" result="Passed" start-time="2026-12-11 21:47:21Z" end-time="2026-12-11 21:47:21Z" duration="0.252600" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="8304" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="2261" name="Sanguo" fullname="Sanguo" runstate="Runnable" testcasecount="1018" result="Passed" start-time="2026-12-11 21:47:21Z" end-time="2026-12-11 21:47:21Z" duration="0.235302" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="2262" name="Tests" fullname="Sanguo.Tests" runstate="Runnable" testcasecount="1018" result="Passed" start-time="2026-12-11 21:47:21Z" end-time="2026-12-11 21:47:21Z" duration="0.217657" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1260" name="CityZoomLensTests" fullname="Sanguo.Tests.CityZoomLensTests" classname="Sanguo.Tests.CityZoomLensTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-11 21:47:21Z" end-time="2026-12-11 21:47:21Z" duration="0.144692" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1261" name="DisplayIsContinuousAndInvertibleAcrossLensChanges" fullname="Sanguo.Tests.CityZoomLensTests.DisplayIsContinuousAndInvertibleAcrossLensChanges" methodname="DisplayIsContinuousAndInvertibleAcrossLensChanges" classname="Sanguo.Tests.CityZoomLensTests" runstate="Runnable" seed="147405597" result="Passed" start-time="2026-12-11 21:47:21Z" end-time="2026-12-11 21:47:21Z" duration="0.123140" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1266" name="ElasticZoneReturnsWithoutOvershoot" fullname="Sanguo.Tests.CityZoomLensTests.ElasticZoneReturnsWithoutOvershoot" classname="Sanguo.Tests.CityZoomLensTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-11 21:47:21Z" end-time="2026-12-11 21:47:21Z" duration="0.005335" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1262" name="ElasticZoneReturnsWithoutOvershoot(30,1.0f)" fullname="Sanguo.Tests.CityZoomLensTests.ElasticZoneReturnsWithoutOvershoot(30,1.0f)" methodname="ElasticZoneReturnsWithoutOvershoot" classname="Sanguo.Tests.CityZoomLensTests" runstate="Runnable" seed="345240946" result="Passed" start-time="2026-12-11 21:47:21Z" end-time="2026-12-11 21:47:21Z" duration="0.001326" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1263" name="ElasticZoneReturnsWithoutOvershoot(60,1.0f)" fullname="Sanguo.Tests.CityZoomLensTests.ElasticZoneReturnsWithoutOvershoot(60,1.0f)" methodname="ElasticZoneReturnsWithoutOvershoot" classname="Sanguo.Tests.CityZoomLensTests" runstate="Runnable" seed="2108433843" result="Passed" start-time="2026-12-11 21:47:21Z" end-time="2026-12-11 21:47:21Z" duration="0.000115" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1264" name="ElasticZoneReturnsWithoutOvershoot(30,0.5f)" fullname="Sanguo.Tests.CityZoomLensTests.ElasticZoneReturnsWithoutOvershoot(30,0.5f)" methodname="ElasticZoneReturnsWithoutOvershoot" classname="Sanguo.Tests.CityZoomLensTests" runstate="Runnable" seed="1593944358" result="Passed" start-time="2026-12-11 21:47:21Z" end-time="2026-12-11 21:47:21Z" duration="0.000076" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1265" name="ElasticZoneReturnsWithoutOvershoot(60,0.5f)" fullname="Sanguo.Tests.CityZoomLensTests.ElasticZoneReturnsWithoutOvershoot(60,0.5f)" methodname="ElasticZoneReturnsWithoutOvershoot" classname="Sanguo.Tests.CityZoomLensTests" runstate="Runnable" seed="184285567" result="Passed" start-time="2026-12-11 21:47:21Z" end-time="2026-12-11 21:47:21Z" duration="0.000107" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1267" name="FlightTiming" fullname="Sanguo.Tests.CityZoomLensTests.FlightTiming" methodname="FlightTiming" classname="Sanguo.Tests.CityZoomLensTests" runstate="Runnable" seed="1246799135" result="Passed" start-time="2026-12-11 21:47:21Z" end-time="2026-12-11 21:47:21Z" duration="0.000619" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1635" name="PlayerCityLayoutTests" fullname="Sanguo.Tests.PlayerCityLayoutTests" classname="Sanguo.Tests.PlayerCityLayoutTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-11 21:47:21Z" end-time="2026-12-11 21:47:21Z" duration="0.006121" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1636" name="HalfOpenEdgesSelfAndDefenses" fullname="Sanguo.Tests.PlayerCityLayoutTests.HalfOpenEdgesSelfAndDefenses" methodname="HalfOpenEdgesSelfAndDefenses" classname="Sanguo.Tests.PlayerCityLayoutTests" runstate="Runnable" seed="288105765" result="Passed" start-time="2026-12-11 21:47:21Z" end-time="2026-12-11 21:47:21Z" duration="0.001650" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1637" name="SiteRejectsShoreSlopeAndWorldEdge" fullname="Sanguo.Tests.PlayerCityLayoutTests.SiteRejectsShoreSlopeAndWorldEdge" methodname="SiteRejectsShoreSlopeAndWorldEdge" classname="Sanguo.Tests.PlayerCityLayoutTests" runstate="Runnable" seed="1693091797" result="Passed" start-time="2026-12-11 21:47:21Z" end-time="2026-12-11 21:47:21Z" duration="0.003286" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: C:/Users/18205/AppData/LocalLow/Sanguo Prototype/Sanguo First Playable\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

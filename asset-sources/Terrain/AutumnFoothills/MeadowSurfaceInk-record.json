@@ -1,0 +1,20 @@
+{
+  "assetId": "autumn-foothills-meadow-surface-ink",
+  "familyId": "autumn-foothills-ground",
+  "revision": 1,
+  "source": "Built-in OpenAI image generation, original material art",
+  "promptPath": "asset-sources/Terrain/AutumnFoothills/MeadowSurfaceInk-prompt.txt",
+  "rawPath": "asset-sources/Terrain/AutumnFoothills/MeadowSurfaceInk-source.png",
+  "rawSha256": "f5fcea91457c020e0a225d9a5ddfbb5d1e1861e01746dbdb14cdb09040fff8fa",
+  "runtimePath": "sanguo/Assets/Game/Content/Biomes/AutumnFoothills/MeadowSurfaceInk.png",
+  "runtimeSha256": "840a822aa1b93faa1d8982a12cc58a24f536b8fa0cf98b672f9ef2f875eda148",
+  "preparation": "prepare_meadow_ink.py",
+  "canvas": [
+    512,
+    512
+  ],
+  "transparency": "none",
+  "colorSpace": "linear detail data",
+  "wrapMode": "repeat",
+  "mipmaps": true
+}

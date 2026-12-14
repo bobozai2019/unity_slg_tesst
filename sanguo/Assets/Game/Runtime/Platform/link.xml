@@ -1,0 +1,6 @@
+<linker>
+  <!-- PlayerCity.Shape uses CreatePrimitive(Quad), which creates this component by name. -->
+  <assembly fullname="UnityEngine.PhysicsModule">
+    <type fullname="UnityEngine.MeshCollider" preserve="all" />
+  </assembly>
+</linker>

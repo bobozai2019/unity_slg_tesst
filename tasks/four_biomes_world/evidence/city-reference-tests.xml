@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="4" result="Passed" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-11 21:30:14Z" end-time="2026-12-11 21:30:44Z" duration="30.679023">
+  <test-suite type="TestSuite" id="1048" name="Sanguo First Playable" fullname="Sanguo First Playable" runstate="Runnable" testcasecount="30" result="Passed" start-time="2026-12-11 21:30:14Z" end-time="2026-12-11 21:30:44Z" duration="30.679023" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1042" name="Sanguo.PlayModeTests.dll" fullname="D:/unity/unityslg/sanguo/Library/ScriptAssemblies/Sanguo.PlayModeTests.dll" runstate="Runnable" testcasecount="30" result="Passed" start-time="2026-12-11 21:30:14Z" end-time="2026-12-11 21:30:44Z" duration="30.650093" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="16040" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1043" name="Sanguo" fullname="Sanguo" runstate="Runnable" testcasecount="30" result="Passed" start-time="2026-12-11 21:30:14Z" end-time="2026-12-11 21:30:44Z" duration="30.645362" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1044" name="Tests" fullname="Sanguo.Tests" runstate="Runnable" testcasecount="30" result="Passed" start-time="2026-12-11 21:30:14Z" end-time="2026-12-11 21:30:44Z" duration="30.639048" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1011" name="FourBiomesBattleTests" fullname="Sanguo.Tests.FourBiomesBattleTests" classname="Sanguo.Tests.FourBiomesBattleTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-11 21:30:14Z" end-time="2026-12-11 21:30:23Z" duration="9.053780" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1012" name="PlayPauseRestartLodAndExit" fullname="Sanguo.Tests.FourBiomesBattleTests.PlayPauseRestartLodAndExit" methodname="PlayPauseRestartLodAndExit" classname="Sanguo.Tests.FourBiomesBattleTests" runstate="Runnable" seed="2046323344" result="Passed" start-time="2026-12-11 21:30:14Z" end-time="2026-12-11 21:30:23Z" duration="9.006318" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[LocalBattle] ArtMissing
+[LocalBattle] ArenaStale
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1013" name="PlayerCityTests" fullname="Sanguo.Tests.PlayerCityTests" classname="Sanguo.Tests.PlayerCityTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-11 21:30:23Z" end-time="2026-12-11 21:30:44Z" duration="21.570411" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1016" name="PinchAnchorAndInterrupt" fullname="Sanguo.Tests.PlayerCityTests.PinchAnchorAndInterrupt" methodname="PinchAnchorAndInterrupt" classname="Sanguo.Tests.PlayerCityTests" runstate="Runnable" seed="97684000" result="Passed" start-time="2026-12-11 21:30:23Z" end-time="2026-12-11 21:30:26Z" duration="3.679486" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1014" name="ReplayReferenceZoom" fullname="Sanguo.Tests.PlayerCityTests.ReplayReferenceZoom" methodname="ReplayReferenceZoom" classname="Sanguo.Tests.PlayerCityTests" runstate="Runnable" seed="700886083" result="Passed" start-time="2026-12-11 21:30:26Z" end-time="2026-12-11 21:30:38Z" duration="11.912092" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1015" name="ZoomSelectMoveRelocateAndReload" fullname="Sanguo.Tests.PlayerCityTests.ZoomSelectMoveRelocateAndReload" methodname="ZoomSelectMoveRelocateAndReload" classname="Sanguo.Tests.PlayerCityTests" runstate="Runnable" seed="235538876" result="Passed" start-time="2026-12-11 21:30:38Z" end-time="2026-12-11 21:30:44Z" duration="5.973876" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: C:/Users/18205/AppData/LocalLow/Sanguo Prototype/Sanguo First Playable\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,7 @@
+{
+  "name": "Sanguo.Editor",
+  "rootNamespace": "Sanguo.Editor",
+  "references": ["Sanguo.Runtime", "UnityEditor.TestRunner", "Unity.InputSystem"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}

@@ -1,0 +1,103 @@
+[
+  {
+    "warmup": 7,
+    "duration": 8,
+    "load": 0
+  },
+  {
+    "warmup": 7,
+    "duration": 8,
+    "load": 1
+  },
+  {
+    "warmup": 7,
+    "duration": 8,
+    "load": 2
+  },
+  {
+    "warmup": 7,
+    "duration": 8,
+    "redSquads": 1,
+    "blueSquads": 1
+  },
+  {
+    "warmup": 7,
+    "duration": 8,
+    "redSquads": 5,
+    "blueSquads": 5
+  },
+  {
+    "warmup": 7,
+    "duration": 8,
+    "redSquads": 10,
+    "blueSquads": 10
+  },
+  {
+    "warmup": 7,
+    "duration": 8,
+    "redSquads": 15,
+    "blueSquads": 15
+  },
+  {
+    "warmup": 7,
+    "duration": 8,
+    "redSquads": 25,
+    "blueSquads": 25
+  },
+  {
+    "warmup": 7,
+    "duration": 8,
+    "redSquads": 40,
+    "blueSquads": 40
+  },
+  {
+    "warmup": 7,
+    "duration": 8,
+    "redSquads": 50,
+    "blueSquads": 50
+  },
+  {
+    "warmup": 7,
+    "duration": 8,
+    "redSquads": 25,
+    "blueSquads": 25,
+    "load": 1
+  },
+  {
+    "warmup": 7,
+    "duration": 8,
+    "redSquads": 25,
+    "blueSquads": 25,
+    "load": 2
+  },
+  {
+    "warmup": 7,
+    "duration": 8,
+    "redSquads": 25,
+    "blueSquads": 25,
+    "lod": true,
+    "size": 59
+  },
+  {
+    "warmup": 7,
+    "duration": 8,
+    "redSquads": 25,
+    "blueSquads": 25,
+    "route": 1
+  },
+  {
+    "warmup": 7,
+    "duration": 8,
+    "redSquads": 50,
+    "blueSquads": 50,
+    "route": 1
+  },
+  {
+    "warmup": 1,
+    "duration": 40,
+    "redSquads": 1,
+    "blueSquads": 1,
+    "holdStrength": false,
+    "size": 18
+  }
+]

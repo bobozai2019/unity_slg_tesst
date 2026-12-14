@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<four-biomes-historical-extract originalSha256="ce8e89b468263a172edc6d1e9693abab6ef5fdafcda2942c9df8731eb67db432" originalCaseCount="8" retainedCaseCount="4"><test-case id="1012" name="PlayPauseRestartLodAndExit" fullname="Sanguo.Tests.FourBiomesBattleTests.PlayPauseRestartLodAndExit" methodname="PlayPauseRestartLodAndExit" classname="Sanguo.Tests.FourBiomesBattleTests" runstate="Runnable" seed="783795386" result="Passed" start-time="2026-12-11 21:35:46Z" end-time="2026-12-11 21:35:52Z" duration="6.952083" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output>[LocalBattle] ArtMissing
+[LocalBattle] ArenaStale
+</output>
+            </test-case>
+          <test-case id="1016" name="PinchAnchorAndInterrupt" fullname="Sanguo.Tests.PlayerCityTests.PinchAnchorAndInterrupt" methodname="PinchAnchorAndInterrupt" classname="Sanguo.Tests.PlayerCityTests" runstate="Runnable" seed="747620792" result="Passed" start-time="2026-12-11 21:35:53Z" end-time="2026-12-11 21:35:55Z" duration="2.894979" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1014" name="ReplayReferenceZoom" fullname="Sanguo.Tests.PlayerCityTests.ReplayReferenceZoom" methodname="ReplayReferenceZoom" classname="Sanguo.Tests.PlayerCityTests" runstate="Runnable" seed="882680342" result="Passed" start-time="2026-12-11 21:35:55Z" end-time="2026-12-11 21:35:57Z" duration="1.582219" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1015" name="ZoomSelectMoveRelocateAndReload" fullname="Sanguo.Tests.PlayerCityTests.ZoomSelectMoveRelocateAndReload" methodname="ZoomSelectMoveRelocateAndReload" classname="Sanguo.Tests.PlayerCityTests" runstate="Runnable" seed="666267740" result="Passed" start-time="2026-12-11 21:35:57Z" end-time="2026-12-11 21:36:03Z" duration="5.637320" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </four-biomes-historical-extract>

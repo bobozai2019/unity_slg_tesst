@@ -1,0 +1,3366 @@
+{
+  "license": "项目原创程序几何、配色与动作。未使用第三方图像、模型或动画。",
+  "source": "tools/art/generate_unit_sprites.py",
+  "records": [
+    {
+      "assetId": "FourBiomes_guard_idle_N_00",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 26,
+        "y": 17
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5128205128205128,
+        "y": 0.07936507936507942
+      },
+      "action": "idle",
+      "direction": 0,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_N_01",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 119,
+        "y": 18
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5128205128205128,
+        "y": 0.08064516129032262
+      },
+      "action": "idle",
+      "direction": 0,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_N_02",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 212,
+        "y": 18
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5128205128205128,
+        "y": 0.08064516129032262
+      },
+      "action": "idle",
+      "direction": 0,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_N_03",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 305,
+        "y": 18
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5128205128205128,
+        "y": 0.08064516129032262
+      },
+      "action": "idle",
+      "direction": 0,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_N_04",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 61
+      },
+      "sourceOffset": {
+        "x": 398,
+        "y": 19
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5128205128205128,
+        "y": 0.08196721311475408
+      },
+      "action": "idle",
+      "direction": 0,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_N_05",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 491,
+        "y": 18
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5128205128205128,
+        "y": 0.08064516129032262
+      },
+      "action": "idle",
+      "direction": 0,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_N_06",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 584,
+        "y": 18
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5128205128205128,
+        "y": 0.08064516129032262
+      },
+      "action": "idle",
+      "direction": 0,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_N_07",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 677,
+        "y": 18
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5128205128205128,
+        "y": 0.08064516129032262
+      },
+      "action": "idle",
+      "direction": 0,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_NW_00",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 34,
+        "y": 64
+      },
+      "sourceOffset": {
+        "x": 23,
+        "y": 109
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6764705882352942,
+        "y": 0.078125
+      },
+      "action": "idle",
+      "direction": 1,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_NW_01",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 34,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 116,
+        "y": 110
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6764705882352942,
+        "y": 0.07936507936507942
+      },
+      "action": "idle",
+      "direction": 1,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_NW_02",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 34,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 209,
+        "y": 110
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6764705882352942,
+        "y": 0.07936507936507942
+      },
+      "action": "idle",
+      "direction": 1,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_NW_03",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 34,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 302,
+        "y": 110
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6764705882352942,
+        "y": 0.07936507936507942
+      },
+      "action": "idle",
+      "direction": 1,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_NW_04",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 34,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 395,
+        "y": 111
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6764705882352942,
+        "y": 0.08064516129032262
+      },
+      "action": "idle",
+      "direction": 1,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_NW_05",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 34,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 488,
+        "y": 110
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6764705882352942,
+        "y": 0.07936507936507942
+      },
+      "action": "idle",
+      "direction": 1,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_NW_06",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 34,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 581,
+        "y": 110
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6764705882352942,
+        "y": 0.07936507936507942
+      },
+      "action": "idle",
+      "direction": 1,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_NW_07",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 34,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 674,
+        "y": 110
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6764705882352942,
+        "y": 0.07936507936507942
+      },
+      "action": "idle",
+      "direction": 1,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_W_00",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 28,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 25,
+        "y": 203
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.75,
+        "y": 0.07936507936507942
+      },
+      "action": "idle",
+      "direction": 2,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_W_01",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 28,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 118,
+        "y": 203
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.75,
+        "y": 0.07936507936507942
+      },
+      "action": "idle",
+      "direction": 2,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_W_02",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 28,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 211,
+        "y": 204
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.75,
+        "y": 0.08064516129032262
+      },
+      "action": "idle",
+      "direction": 2,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_W_03",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 28,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 304,
+        "y": 204
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.75,
+        "y": 0.08064516129032262
+      },
+      "action": "idle",
+      "direction": 2,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_W_04",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 28,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 397,
+        "y": 204
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.75,
+        "y": 0.08064516129032262
+      },
+      "action": "idle",
+      "direction": 2,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_W_05",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 28,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 490,
+        "y": 204
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.75,
+        "y": 0.08064516129032262
+      },
+      "action": "idle",
+      "direction": 2,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_W_06",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 28,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 583,
+        "y": 204
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.75,
+        "y": 0.08064516129032262
+      },
+      "action": "idle",
+      "direction": 2,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_W_07",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 28,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 676,
+        "y": 203
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.75,
+        "y": 0.07936507936507942
+      },
+      "action": "idle",
+      "direction": 2,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_SW_00",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 38,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 19,
+        "y": 296
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7105263157894737,
+        "y": 0.06451612903225812
+      },
+      "action": "idle",
+      "direction": 3,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_SW_01",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 38,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 112,
+        "y": 296
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7105263157894737,
+        "y": 0.06451612903225812
+      },
+      "action": "idle",
+      "direction": 3,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_SW_02",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 38,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 205,
+        "y": 296
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7105263157894737,
+        "y": 0.06451612903225812
+      },
+      "action": "idle",
+      "direction": 3,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_SW_03",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 38,
+        "y": 61
+      },
+      "sourceOffset": {
+        "x": 298,
+        "y": 297
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7105263157894737,
+        "y": 0.06557377049180324
+      },
+      "action": "idle",
+      "direction": 3,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_SW_04",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 38,
+        "y": 61
+      },
+      "sourceOffset": {
+        "x": 391,
+        "y": 297
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7105263157894737,
+        "y": 0.06557377049180324
+      },
+      "action": "idle",
+      "direction": 3,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_SW_05",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 38,
+        "y": 61
+      },
+      "sourceOffset": {
+        "x": 484,
+        "y": 297
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7105263157894737,
+        "y": 0.06557377049180324
+      },
+      "action": "idle",
+      "direction": 3,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_SW_06",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 38,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 577,
+        "y": 296
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7105263157894737,
+        "y": 0.06451612903225812
+      },
+      "action": "idle",
+      "direction": 3,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_SW_07",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 38,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 670,
+        "y": 296
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7105263157894737,
+        "y": 0.06451612903225812
+      },
+      "action": "idle",
+      "direction": 3,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_S_00",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 64
+      },
+      "sourceOffset": {
+        "x": 27,
+        "y": 389
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.48717948717948717,
+        "y": 0.09375
+      },
+      "action": "idle",
+      "direction": 4,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_S_01",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 64
+      },
+      "sourceOffset": {
+        "x": 120,
+        "y": 389
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.48717948717948717,
+        "y": 0.09375
+      },
+      "action": "idle",
+      "direction": 4,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_S_02",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 64
+      },
+      "sourceOffset": {
+        "x": 213,
+        "y": 389
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.48717948717948717,
+        "y": 0.09375
+      },
+      "action": "idle",
+      "direction": 4,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_S_03",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 306,
+        "y": 390
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.48717948717948717,
+        "y": 0.09523809523809523
+      },
+      "action": "idle",
+      "direction": 4,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_S_04",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 399,
+        "y": 390
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.48717948717948717,
+        "y": 0.09523809523809523
+      },
+      "action": "idle",
+      "direction": 4,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_S_05",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 492,
+        "y": 390
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.48717948717948717,
+        "y": 0.09523809523809523
+      },
+      "action": "idle",
+      "direction": 4,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_S_06",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 64
+      },
+      "sourceOffset": {
+        "x": 585,
+        "y": 389
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.48717948717948717,
+        "y": 0.09375
+      },
+      "action": "idle",
+      "direction": 4,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_idle_S_07",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 64
+      },
+      "sourceOffset": {
+        "x": 678,
+        "y": 389
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.48717948717948717,
+        "y": 0.09375
+      },
+      "action": "idle",
+      "direction": 4,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_idle.png",
+      "rawFileHash": "b52f22a7b82d71d7c737ee90032a9f530a11b3a8268d97e3abd18ba587d6525b",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_N_00",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 26,
+        "y": 17
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5128205128205128,
+        "y": 0.07936507936507942
+      },
+      "action": "walk",
+      "direction": 0,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_N_01",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 68
+      },
+      "sourceOffset": {
+        "x": 119,
+        "y": 15
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5128205128205128,
+        "y": 0.11764705882352944
+      },
+      "action": "walk",
+      "direction": 0,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_N_02",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 69
+      },
+      "sourceOffset": {
+        "x": 212,
+        "y": 15
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5128205128205128,
+        "y": 0.13043478260869568
+      },
+      "action": "walk",
+      "direction": 0,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_N_03",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 64
+      },
+      "sourceOffset": {
+        "x": 305,
+        "y": 15
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5128205128205128,
+        "y": 0.0625
+      },
+      "action": "walk",
+      "direction": 0,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_N_04",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 398,
+        "y": 17
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5128205128205128,
+        "y": 0.016949152542372836
+      },
+      "action": "walk",
+      "direction": 0,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_N_05",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 65
+      },
+      "sourceOffset": {
+        "x": 491,
+        "y": 15
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5128205128205128,
+        "y": 0.07692307692307687
+      },
+      "action": "walk",
+      "direction": 0,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_N_06",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 65
+      },
+      "sourceOffset": {
+        "x": 584,
+        "y": 16
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5128205128205128,
+        "y": 0.09230769230769231
+      },
+      "action": "walk",
+      "direction": 0,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_N_07",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 61
+      },
+      "sourceOffset": {
+        "x": 677,
+        "y": 15
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5128205128205128,
+        "y": 0.016393442622950838
+      },
+      "action": "walk",
+      "direction": 0,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_NW_00",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 34,
+        "y": 65
+      },
+      "sourceOffset": {
+        "x": 23,
+        "y": 108
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6764705882352942,
+        "y": 0.07692307692307687
+      },
+      "action": "walk",
+      "direction": 1,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_NW_01",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 31,
+        "y": 70
+      },
+      "sourceOffset": {
+        "x": 116,
+        "y": 106
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7419354838709677,
+        "y": 0.11428571428571432
+      },
+      "action": "walk",
+      "direction": 1,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_NW_02",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 33,
+        "y": 71
+      },
+      "sourceOffset": {
+        "x": 209,
+        "y": 106
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.696969696969697,
+        "y": 0.12676056338028174
+      },
+      "action": "walk",
+      "direction": 1,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_NW_03",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 31,
+        "y": 66
+      },
+      "sourceOffset": {
+        "x": 302,
+        "y": 106
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7419354838709677,
+        "y": 0.06060606060606055
+      },
+      "action": "walk",
+      "direction": 1,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_NW_04",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 34,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 395,
+        "y": 108
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6764705882352942,
+        "y": 0.0
+      },
+      "action": "walk",
+      "direction": 1,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_NW_05",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 482,
+        "y": 109
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7435897435897436,
+        "y": 0.048387096774193505
+      },
+      "action": "walk",
+      "direction": 1,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_NW_06",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 42,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 573,
+        "y": 109
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7380952380952381,
+        "y": 0.048387096774193505
+      },
+      "action": "walk",
+      "direction": 1,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_NW_07",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 668,
+        "y": 109
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7435897435897436,
+        "y": 0.048387096774193505
+      },
+      "action": "walk",
+      "direction": 1,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_W_00",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 28,
+        "y": 64
+      },
+      "sourceOffset": {
+        "x": 25,
+        "y": 202
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.75,
+        "y": 0.078125
+      },
+      "action": "walk",
+      "direction": 2,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_W_01",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 43,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 110,
+        "y": 203
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6744186046511628,
+        "y": 0.07936507936507942
+      },
+      "action": "walk",
+      "direction": 2,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_W_02",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 49,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 200,
+        "y": 204
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6530612244897959,
+        "y": 0.08064516129032262
+      },
+      "action": "walk",
+      "direction": 2,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_W_03",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 43,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 296,
+        "y": 203
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6744186046511628,
+        "y": 0.016949152542372836
+      },
+      "action": "walk",
+      "direction": 2,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_W_04",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 28,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 397,
+        "y": 202
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.75,
+        "y": 0.01666666666666672
+      },
+      "action": "walk",
+      "direction": 2,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_W_05",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 30,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 488,
+        "y": 203
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7666666666666667,
+        "y": 0.016949152542372836
+      },
+      "action": "walk",
+      "direction": 2,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_W_06",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 37,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 577,
+        "y": 204
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7297297297297297,
+        "y": 0.08064516129032262
+      },
+      "action": "walk",
+      "direction": 2,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_W_07",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 30,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 674,
+        "y": 203
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7666666666666667,
+        "y": 0.07936507936507942
+      },
+      "action": "walk",
+      "direction": 2,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_SW_00",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 38,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 19,
+        "y": 295
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7105263157894737,
+        "y": 0.06349206349206349
+      },
+      "action": "walk",
+      "direction": 3,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_SW_01",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 47,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 106,
+        "y": 297
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7021276595744681,
+        "y": 0.03389830508474578
+      },
+      "action": "walk",
+      "direction": 3,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_SW_02",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 51,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 197,
+        "y": 298
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6862745098039216,
+        "y": 0.11111111111111116
+      },
+      "action": "walk",
+      "direction": 3,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_SW_03",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 47,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 292,
+        "y": 297
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7021276595744681,
+        "y": 0.09523809523809523
+      },
+      "action": "walk",
+      "direction": 3,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_SW_04",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 38,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 391,
+        "y": 295
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7105263157894737,
+        "y": 0.048387096774193505
+      },
+      "action": "walk",
+      "direction": 3,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_SW_05",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 35,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 484,
+        "y": 297
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7714285714285715,
+        "y": 0.03389830508474578
+      },
+      "action": "walk",
+      "direction": 3,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_SW_06",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 34,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 577,
+        "y": 298
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7941176470588235,
+        "y": 0.11111111111111116
+      },
+      "action": "walk",
+      "direction": 3,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_SW_07",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 35,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 670,
+        "y": 297
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7714285714285715,
+        "y": 0.09523809523809523
+      },
+      "action": "walk",
+      "direction": 3,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_S_00",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 61
+      },
+      "sourceOffset": {
+        "x": 27,
+        "y": 388
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.48717948717948717,
+        "y": 0.032786885245901676
+      },
+      "action": "walk",
+      "direction": 4,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_S_01",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 120,
+        "y": 390
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.48717948717948717,
+        "y": 0.08064516129032262
+      },
+      "action": "walk",
+      "direction": 4,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_S_02",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 65
+      },
+      "sourceOffset": {
+        "x": 213,
+        "y": 392
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.48717948717948717,
+        "y": 0.15384615384615385
+      },
+      "action": "walk",
+      "direction": 4,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_S_03",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 66
+      },
+      "sourceOffset": {
+        "x": 306,
+        "y": 390
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.48717948717948717,
+        "y": 0.13636363636363635
+      },
+      "action": "walk",
+      "direction": 4,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_S_04",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 65
+      },
+      "sourceOffset": {
+        "x": 399,
+        "y": 388
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.48717948717948717,
+        "y": 0.09230769230769231
+      },
+      "action": "walk",
+      "direction": 4,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_S_05",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 492,
+        "y": 390
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.48717948717948717,
+        "y": 0.03389830508474578
+      },
+      "action": "walk",
+      "direction": 4,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_S_06",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 585,
+        "y": 392
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.48717948717948717,
+        "y": 0.11290322580645162
+      },
+      "action": "walk",
+      "direction": 4,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_walk_S_07",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 678,
+        "y": 390
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.48717948717948717,
+        "y": 0.09523809523809523
+      },
+      "action": "walk",
+      "direction": 4,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_walk.png",
+      "rawFileHash": "fc4235e9aa485003e9388fa3d9c50e80b203b580861abc4eaab371193c9ce2a6",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_N_00",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 62,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 26,
+        "y": 17
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.3225806451612903,
+        "y": 0.07936507936507942
+      },
+      "action": "attack",
+      "direction": 0,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_N_01",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 54,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 120,
+        "y": 17
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.35185185185185186,
+        "y": 0.07936507936507942
+      },
+      "action": "attack",
+      "direction": 0,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_N_02",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 47,
+        "y": 64
+      },
+      "sourceOffset": {
+        "x": 214,
+        "y": 16
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.3829787234042553,
+        "y": 0.078125
+      },
+      "action": "attack",
+      "direction": 0,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_N_03",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 35,
+        "y": 65
+      },
+      "sourceOffset": {
+        "x": 308,
+        "y": 15
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.4857142857142857,
+        "y": 0.07692307692307687
+      },
+      "action": "attack",
+      "direction": 0,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_N_04",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 33,
+        "y": 71
+      },
+      "sourceOffset": {
+        "x": 401,
+        "y": 9
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5151515151515151,
+        "y": 0.07042253521126762
+      },
+      "action": "attack",
+      "direction": 0,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_N_05",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 33,
+        "y": 68
+      },
+      "sourceOffset": {
+        "x": 494,
+        "y": 12
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5151515151515151,
+        "y": 0.07352941176470584
+      },
+      "action": "attack",
+      "direction": 0,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_N_06",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 36,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 585,
+        "y": 17
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5277777777777778,
+        "y": 0.07936507936507942
+      },
+      "action": "attack",
+      "direction": 0,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_N_07",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 48,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 677,
+        "y": 17
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.4166666666666667,
+        "y": 0.07936507936507942
+      },
+      "action": "attack",
+      "direction": 0,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_NW_00",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 65,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 22,
+        "y": 110
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.36923076923076925,
+        "y": 0.07936507936507942
+      },
+      "action": "attack",
+      "direction": 1,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_NW_01",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 56,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 112,
+        "y": 110
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.48214285714285715,
+        "y": 0.07936507936507942
+      },
+      "action": "attack",
+      "direction": 1,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_NW_02",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 48,
+        "y": 67
+      },
+      "sourceOffset": {
+        "x": 201,
+        "y": 107
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6458333333333334,
+        "y": 0.08955223880597019
+      },
+      "action": "attack",
+      "direction": 1,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_NW_03",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 67
+      },
+      "sourceOffset": {
+        "x": 292,
+        "y": 107
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.8461538461538461,
+        "y": 0.08955223880597019
+      },
+      "action": "attack",
+      "direction": 1,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_NW_04",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 66
+      },
+      "sourceOffset": {
+        "x": 385,
+        "y": 108
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.8461538461538461,
+        "y": 0.09090909090909094
+      },
+      "action": "attack",
+      "direction": 1,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_NW_05",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 40,
+        "y": 65
+      },
+      "sourceOffset": {
+        "x": 477,
+        "y": 109
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.85,
+        "y": 0.09230769230769231
+      },
+      "action": "attack",
+      "direction": 1,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_NW_06",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 35,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 578,
+        "y": 110
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7428571428571429,
+        "y": 0.07936507936507942
+      },
+      "action": "attack",
+      "direction": 1,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_NW_07",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 42,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 673,
+        "y": 110
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5714285714285714,
+        "y": 0.07936507936507942
+      },
+      "action": "attack",
+      "direction": 1,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_W_00",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 33,
+        "y": 72
+      },
+      "sourceOffset": {
+        "x": 30,
+        "y": 194
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.48484848484848486,
+        "y": 0.06944444444444442
+      },
+      "action": "attack",
+      "direction": 2,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_W_01",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 29,
+        "y": 69
+      },
+      "sourceOffset": {
+        "x": 117,
+        "y": 197
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7586206896551724,
+        "y": 0.07246376811594202
+      },
+      "action": "attack",
+      "direction": 2,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_W_02",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 36,
+        "y": 67
+      },
+      "sourceOffset": {
+        "x": 203,
+        "y": 199
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.8055555555555556,
+        "y": 0.07462686567164178
+      },
+      "action": "attack",
+      "direction": 2,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_W_03",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 40,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 292,
+        "y": 204
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.825,
+        "y": 0.08064516129032262
+      },
+      "action": "attack",
+      "direction": 2,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_W_04",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 51,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 374,
+        "y": 204
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.8627450980392157,
+        "y": 0.08064516129032262
+      },
+      "action": "attack",
+      "direction": 2,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_W_05",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 51,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 467,
+        "y": 204
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.8627450980392157,
+        "y": 0.08064516129032262
+      },
+      "action": "attack",
+      "direction": 2,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_W_06",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 30,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 581,
+        "y": 204
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7666666666666667,
+        "y": 0.08064516129032262
+      },
+      "action": "attack",
+      "direction": 2,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_W_07",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 24,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 680,
+        "y": 203
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7083333333333334,
+        "y": 0.07936507936507942
+      },
+      "action": "attack",
+      "direction": 2,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_SW_00",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 31,
+        "y": 70
+      },
+      "sourceOffset": {
+        "x": 26,
+        "y": 288
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6451612903225806,
+        "y": 0.05714285714285716
+      },
+      "action": "attack",
+      "direction": 3,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_SW_01",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 32,
+        "y": 65
+      },
+      "sourceOffset": {
+        "x": 117,
+        "y": 293
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6875,
+        "y": 0.06153846153846154
+      },
+      "action": "attack",
+      "direction": 3,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_SW_02",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 36,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 206,
+        "y": 298
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7222222222222222,
+        "y": 0.06666666666666665
+      },
+      "action": "attack",
+      "direction": 3,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_SW_03",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 39,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 296,
+        "y": 299
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7435897435897436,
+        "y": 0.06779661016949157
+      },
+      "action": "attack",
+      "direction": 3,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_SW_04",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 42,
+        "y": 58
+      },
+      "sourceOffset": {
+        "x": 386,
+        "y": 300
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7619047619047619,
+        "y": 0.06896551724137934
+      },
+      "action": "attack",
+      "direction": 3,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_SW_05",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 40,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 481,
+        "y": 299
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.75,
+        "y": 0.06779661016949157
+      },
+      "action": "attack",
+      "direction": 3,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_SW_06",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 35,
+        "y": 61
+      },
+      "sourceOffset": {
+        "x": 579,
+        "y": 297
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.7142857142857143,
+        "y": 0.06557377049180324
+      },
+      "action": "attack",
+      "direction": 3,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_SW_07",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 32,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 675,
+        "y": 296
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6875,
+        "y": 0.06451612903225812
+      },
+      "action": "attack",
+      "direction": 3,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_S_00",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 62,
+        "y": 64
+      },
+      "sourceOffset": {
+        "x": 4,
+        "y": 389
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6774193548387096,
+        "y": 0.09375
+      },
+      "action": "attack",
+      "direction": 4,
+      "frameIndex": 0,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_S_01",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 54,
+        "y": 63
+      },
+      "sourceOffset": {
+        "x": 104,
+        "y": 390
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6481481481481481,
+        "y": 0.09523809523809523
+      },
+      "action": "attack",
+      "direction": 4,
+      "frameIndex": 1,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_S_02",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 47,
+        "y": 61
+      },
+      "sourceOffset": {
+        "x": 203,
+        "y": 392
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.6170212765957447,
+        "y": 0.09836065573770492
+      },
+      "action": "attack",
+      "direction": 4,
+      "frameIndex": 2,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_S_03",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 35,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 307,
+        "y": 393
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.5142857142857142,
+        "y": 0.09999999999999998
+      },
+      "action": "attack",
+      "direction": 4,
+      "frameIndex": 3,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_S_04",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 33,
+        "y": 59
+      },
+      "sourceOffset": {
+        "x": 402,
+        "y": 394
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.48484848484848486,
+        "y": 0.10169491525423724
+      },
+      "action": "attack",
+      "direction": 4,
+      "frameIndex": 4,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_S_05",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 33,
+        "y": 60
+      },
+      "sourceOffset": {
+        "x": 495,
+        "y": 393
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.48484848484848486,
+        "y": 0.09999999999999998
+      },
+      "action": "attack",
+      "direction": 4,
+      "frameIndex": 5,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_S_06",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 36,
+        "y": 62
+      },
+      "sourceOffset": {
+        "x": 587,
+        "y": 391
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.4722222222222222,
+        "y": 0.09677419354838712
+      },
+      "action": "attack",
+      "direction": 4,
+      "frameIndex": 6,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    },
+    {
+      "assetId": "FourBiomes_guard_attack_S_07",
+      "familyId": "FourBiomes_guard",
+      "revision": 1,
+      "atlasGroup": "LocalArms",
+      "canvasPx": {
+        "x": 47,
+        "y": 64
+      },
+      "sourceOffset": {
+        "x": 670,
+        "y": 389
+      },
+      "alphaMode": "straight",
+      "pixelsPerUnit": 64,
+      "pivot": {
+        "x": 0.574468085106383,
+        "y": 0.09375
+      },
+      "action": "attack",
+      "direction": 4,
+      "frameIndex": 7,
+      "qaState": "integrated",
+      "rawPath": "asset-sources/Units/FourBiomesLocalBattle/FourBiomes_guard_attack.png",
+      "rawFileHash": "49a6855037b06ad08e502faaad0d325b2d7972226c710b0f9a78b34041965e7c",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/LocalBattle/LocalArms.png",
+      "runtimeFileHash": "873203c0bd6644c47a3e6d1a06e03ae936656c1819fb3354cfa2ff09846902c1"
+    }
+  ]
+}

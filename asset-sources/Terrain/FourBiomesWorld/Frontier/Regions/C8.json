@@ -1,0 +1,281 @@
+{
+  "source": "项目原创，Blender 5.1.2 程序生成。按 Frontier.json 中的不同外角点和梯道位置生成墙道、楼梯与庭院，独立建模角楼、门楼、主殿并分别烘焙。",
+  "license": "项目内原创，未使用外部模型、贴图、字体或生成图片。",
+  "generatorSha256": "B299899347E30CD4CB60B8507E50867B6C3DAC4274BE8138ADCCEF8448277201",
+  "baseGeneratorSha256": "CCFD490CD45A747CA117985B17D5C7B875B81E7224DB5521AE5951B625AF085C",
+  "atlasGeneratorSha256": "AF4095BFDCB9AB779C584C5A9357B6FCAC8EA8D1D3844774A76384BE2E1FECA3",
+  "seeds": {
+    "geometry": 8403,
+    "paint": 8306
+  },
+  "horizontalScale": 2,
+  "sourceUnit": "template metre",
+  "geometryInput": "sanguo/Assets/Game/Content/Definitions/SystemCity/Frontier.json",
+  "layouts": {
+    "Snow": {
+      "outer": [
+        {
+          "x": -8.6,
+          "y": -8.6
+        },
+        {
+          "x": 8.6,
+          "y": -8.6
+        },
+        {
+          "x": 8.6,
+          "y": 8.6
+        },
+        {
+          "x": -8.6,
+          "y": 8.6
+        }
+      ],
+      "stairSide": 1,
+      "stairShift": -2.4
+    },
+    "Dune": {
+      "outer": [
+        {
+          "x": -3.9,
+          "y": -9.1
+        },
+        {
+          "x": 3.9,
+          "y": -9.1
+        },
+        {
+          "x": 9.1,
+          "y": -3.9
+        },
+        {
+          "x": 9.1,
+          "y": 3.9
+        },
+        {
+          "x": 3.9,
+          "y": 9.1
+        },
+        {
+          "x": -3.9,
+          "y": 9.1
+        },
+        {
+          "x": -9.1,
+          "y": 3.9
+        },
+        {
+          "x": -9.1,
+          "y": -3.9
+        }
+      ],
+      "stairSide": 2,
+      "stairShift": -1.2
+    },
+    "Grove": {
+      "outer": [
+        {
+          "x": -11.6,
+          "y": -7.8
+        },
+        {
+          "x": 11.6,
+          "y": -7.8
+        },
+        {
+          "x": 5.7,
+          "y": 7.8
+        },
+        {
+          "x": -5.7,
+          "y": 7.8
+        }
+      ],
+      "stairSide": 1,
+      "stairShift": -1.9
+    }
+  },
+  "rejectedRevision": "tasks/art_director/地域系统城样件退回.md",
+  "records": [
+    {
+      "assetId": "SnowCitadel",
+      "familyId": "FourBiomesFrontier/Snow",
+      "revision": 2,
+      "toolMode": "Blender 5.1.2",
+      "referenceRoles": [
+        "霜岭城",
+        "四境构图与色彩",
+        "SystemCityGeometry"
+      ],
+      "selection": "正方形城墙，尖顶角楼、深蓝雪檐、暖窗与三层雪阁",
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/Frontier/Regions/Snow.blend",
+      "rawFileHash": "3ED867D10A36A52B43B8BE9D307D986385F5A1B3EEADF949845799C0069F7C4A",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/Frontier/Resources/FourBiomesFrontier/Snow.fbx",
+      "runtimeFileHash": "129BE8DEEE1DD53A96EC8C396550AA6BF6B6A2A37918FCE03F1A1B2199E2E67C",
+      "atlasGroup": "SnowPaint",
+      "footprintRef": "SystemCityGeometry / Frontier.json regionalCities Snow",
+      "occlusionRef": "FrontierView",
+      "qaState": "Blender model and atlas verified",
+      "evidence": [
+        "docs/项目美术指导.md#三座地域系统城",
+        "artifacts/tests/20261213-054318-city-shapes/Snow.png",
+        "artifacts/tests/20261213-054318-city-shapes/FourCities.png"
+      ],
+      "triangles": {
+        "Citadel": 9328,
+        "Door": 420
+      },
+      "alphaMode": "vertex shadow opacity"
+    },
+    {
+      "assetId": "SnowPaint",
+      "familyId": "FourBiomesFrontier/Snow",
+      "revision": 2,
+      "toolMode": "Blender 5.1.2",
+      "referenceRoles": [
+        "霜岭城",
+        "四境构图与色彩",
+        "SystemCityGeometry"
+      ],
+      "selection": "正方形城墙，尖顶角楼、深蓝雪檐、暖窗与三层雪阁",
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/Frontier/Regions/build_regions.py",
+      "rawFileHash": "B299899347E30CD4CB60B8507E50867B6C3DAC4274BE8138ADCCEF8448277201",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/Frontier/Resources/FourBiomesFrontier/SnowPaint.png",
+      "runtimeFileHash": "B4CAAF2CDA5A758FBB66609A19D0DCBDCEB280BAFBCA76461621CCAC6FDDFED3",
+      "atlasGroup": "SnowPaint",
+      "footprintRef": "SystemCityGeometry / Frontier.json regionalCities Snow",
+      "occlusionRef": "FrontierView",
+      "qaState": "Blender model and atlas verified",
+      "evidence": [
+        "docs/项目美术指导.md#三座地域系统城",
+        "artifacts/tests/20261213-054318-city-shapes/Snow.png",
+        "artifacts/tests/20261213-054318-city-shapes/FourCities.png"
+      ],
+      "canvasPx": {
+        "x": 1024,
+        "y": 1024
+      },
+      "alphaMode": "opaque sRGB"
+    },
+    {
+      "assetId": "DuneCitadel",
+      "familyId": "FourBiomesFrontier/Dune",
+      "revision": 3,
+      "toolMode": "Blender 5.1.2",
+      "referenceRoles": [
+        "赤砂城",
+        "四境构图与色彩",
+        "SystemCityGeometry"
+      ],
+      "selection": "削角八边形城墙，圆形角楼、双门塔、暖砂石与孔雀蓝穹顶",
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/Frontier/Regions/Dune.blend",
+      "rawFileHash": "FBDA3DB52B5F17172CC0C4190164753E98176B97594BFDE572E246BBD84469C8",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/Frontier/Resources/FourBiomesFrontier/Dune.fbx",
+      "runtimeFileHash": "808B8E5C60430CD9BB0E4FB75BBB712CEA5103961D9B4238F93E196E54D3CB7B",
+      "atlasGroup": "DunePaint",
+      "footprintRef": "SystemCityGeometry / Frontier.json regionalCities Dune",
+      "occlusionRef": "FrontierView",
+      "qaState": "Blender model and atlas verified",
+      "evidence": [
+        "docs/项目美术指导.md#三座地域系统城",
+        "artifacts/tests/20261213-054318-city-shapes/Dune.png",
+        "artifacts/tests/20261213-054318-city-shapes/FourCities.png"
+      ],
+      "triangles": {
+        "Citadel": 12892,
+        "Door": 420
+      },
+      "alphaMode": "vertex shadow opacity"
+    },
+    {
+      "assetId": "DunePaint",
+      "familyId": "FourBiomesFrontier/Dune",
+      "revision": 3,
+      "toolMode": "Blender 5.1.2",
+      "referenceRoles": [
+        "赤砂城",
+        "四境构图与色彩",
+        "SystemCityGeometry"
+      ],
+      "selection": "削角八边形城墙，圆形角楼、双门塔、暖砂石与孔雀蓝穹顶",
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/Frontier/Regions/build_regions.py",
+      "rawFileHash": "B299899347E30CD4CB60B8507E50867B6C3DAC4274BE8138ADCCEF8448277201",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/Frontier/Resources/FourBiomesFrontier/DunePaint.png",
+      "runtimeFileHash": "663426820C035AD8CD4C223A5C412DEE545F59AA920D1960999747CD6C6AE6C6",
+      "atlasGroup": "DunePaint",
+      "footprintRef": "SystemCityGeometry / Frontier.json regionalCities Dune",
+      "occlusionRef": "FrontierView",
+      "qaState": "Blender model and atlas verified",
+      "evidence": [
+        "docs/项目美术指导.md#三座地域系统城",
+        "artifacts/tests/20261213-054318-city-shapes/Dune.png",
+        "artifacts/tests/20261213-054318-city-shapes/FourCities.png"
+      ],
+      "canvasPx": {
+        "x": 1024,
+        "y": 1024
+      },
+      "alphaMode": "opaque sRGB"
+    },
+    {
+      "assetId": "GroveCitadel",
+      "familyId": "FourBiomesFrontier/Grove",
+      "revision": 2,
+      "toolMode": "Blender 5.1.2",
+      "referenceRoles": [
+        "青篁城",
+        "四境构图与色彩",
+        "SystemCityGeometry"
+      ],
+      "selection": "南宽北窄的梯形山寨，八角亭、深木朱幡、绿色长檐与双层攒尖阁",
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/Frontier/Regions/Grove.blend",
+      "rawFileHash": "1696C482CC028F5BEA9CEA3D1910B75FE2EC29E1920E5D423C41FFA92C5B8669",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/Frontier/Resources/FourBiomesFrontier/Grove.fbx",
+      "runtimeFileHash": "79A2C5066D1EB410392DB453FBF138DCC3A72B47A72637FACBD4190886A4C6BB",
+      "atlasGroup": "GrovePaint",
+      "footprintRef": "SystemCityGeometry / Frontier.json regionalCities Grove",
+      "occlusionRef": "FrontierView",
+      "qaState": "Blender model and atlas verified",
+      "evidence": [
+        "docs/项目美术指导.md#三座地域系统城",
+        "artifacts/tests/20261213-054318-city-shapes/Grove.png",
+        "artifacts/tests/20261213-054318-city-shapes/FourCities.png"
+      ],
+      "triangles": {
+        "Citadel": 11947,
+        "Door": 420
+      },
+      "alphaMode": "vertex shadow opacity"
+    },
+    {
+      "assetId": "GrovePaint",
+      "familyId": "FourBiomesFrontier/Grove",
+      "revision": 2,
+      "toolMode": "Blender 5.1.2",
+      "referenceRoles": [
+        "青篁城",
+        "四境构图与色彩",
+        "SystemCityGeometry"
+      ],
+      "selection": "南宽北窄的梯形山寨，八角亭、深木朱幡、绿色长檐与双层攒尖阁",
+      "rawPath": "asset-sources/Terrain/FourBiomesWorld/Frontier/Regions/build_regions.py",
+      "rawFileHash": "B299899347E30CD4CB60B8507E50867B6C3DAC4274BE8138ADCCEF8448277201",
+      "runtimePath": "sanguo/Assets/Game/Content/Shared/Frontier/Resources/FourBiomesFrontier/GrovePaint.png",
+      "runtimeFileHash": "53292D13A6780AD3499A76DD3458A878D677A430964D7F7185AA198894564458",
+      "atlasGroup": "GrovePaint",
+      "footprintRef": "SystemCityGeometry / Frontier.json regionalCities Grove",
+      "occlusionRef": "FrontierView",
+      "qaState": "Blender model and atlas verified",
+      "evidence": [
+        "docs/项目美术指导.md#三座地域系统城",
+        "artifacts/tests/20261213-054318-city-shapes/Grove.png",
+        "artifacts/tests/20261213-054318-city-shapes/FourCities.png"
+      ],
+      "canvasPx": {
+        "x": 1024,
+        "y": 1024
+      },
+      "alphaMode": "opaque sRGB"
+    }
+  ]
+}

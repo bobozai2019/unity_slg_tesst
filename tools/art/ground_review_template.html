@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>四境 · 地表选样</title>
+<style>
+:root{--ink:#193c34;--muted:#51635b;--bg:#f6f4ec;--line:#d8d9cd;--accent:#a95428}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:24px clamp(12px,4vw,58px);max-width:1380px;font:15px/1.5 "Microsoft YaHei UI","PingFang SC",sans-serif;color:var(--ink);background:var(--bg)}
+h1,h2,p{margin:0}h1{font-family:serif;font-size:clamp(24px,3vw,37px);letter-spacing:.05em}h2{font-size:20px}b,small{font:600 14px/1.4 Consolas,monospace;letter-spacing:.04em}
+button,a{font:inherit;cursor:pointer;color:inherit;background:none;border:0;text-decoration:none;padding:0}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #cf6e35;outline-offset:2px}
+header,nav,.row,.bar,.meta,footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line);padding-bottom:15px}header div,p,footer,.meta{color:var(--muted)}
+nav{margin:16px 0;gap:6px;flex-wrap:nowrap}nav button,.bar button,.row button,.row a{border:1px solid var(--line);border-radius:6px;padding:8px 14px;white-space:nowrap}
+nav button{flex:1;font-weight:600}nav b{color:var(--accent);margin-right:8px}
+button:hover,a:hover{background:#e8e8dc}button[aria-pressed=true],nav button[aria-pressed=true] b,.row a{background:var(--ink);color:white;border-color:var(--ink)}
+main{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,3vw,48px);align-items:start}
+.bar{margin:0 0 12px;min-height:42px;gap:5px;justify-content:flex-start}.bar button{font-size:14px}
+#stage{position:relative;aspect-ratio:1;overflow:hidden;isolation:isolate;border-radius:7px;background:#d8d6c7}
+#stage canvas{position:absolute;inset:0;width:100%;height:100%}
+#stage input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+#stage:focus-within{outline:3px solid var(--accent)}
+#stage em{position:absolute;top:12px;padding:4px 10px;color:white;background:#102b23da;font:600 14px/1.6 sans-serif;border-radius:4px;pointer-events:none}
+#left{left:12px}#right{right:12px}#rule{position:absolute;top:0;bottom:0;width:2px;background:white;box-shadow:0 0 2px #333;pointer-events:none}
+#rule:before{content:"↔";position:absolute;top:50%;left:1px;transform:translate(-50%,-50%);background:#fff;color:#17392f;border-radius:50%;width:36px;line-height:36px;font-size:22px;text-align:center}
+#list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+#list button{border-radius:6px;overflow:hidden;background:#fffefa;border:1px solid var(--line);text-align:left;position:relative}
+#list button[aria-pressed=true]{border-color:var(--ink);box-shadow:0 0 0 2px var(--ink);background:var(--ink);color:white}
+#list img{width:100%;display:block;aspect-ratio:1.28;object-fit:cover}#list span{display:block;padding:7px 5px;font-size:14px;white-space:nowrap}
+#list b{margin-right:6px}#list small{font:600 12px sans-serif;position:absolute;top:4px;right:4px;background:#145843;padding:4px 6px;color:white;border-radius:3px}
+.meta{font-size:13px;margin-top:10px}.row{margin-top:12px}p{margin-top:7px}
+#opinion{padding:13px 16px;margin-top:15px;background:#eceadd;border-left:3px solid #ad6a39;border-radius:2px}
+#picks{font-size:14px}footer{font-size:13px;border-top:1px solid var(--line);margin-top:22px;padding:14px 0}footer button{color:var(--ink);text-decoration:underline}
+@media(max-width:810px){body{padding-top:12px}header{padding-bottom:8px}header div,.meta{font-size:12px}main{grid-template-columns:100%}nav{margin:10px 0;gap:4px}nav button{padding:7px 0;font-size:13px}nav b{display:block;margin:0;font-size:12px}.bar{margin-bottom:6px;min-height:33px}.bar button,.row button,.row a{font-size:13px;padding:7px 9px}#list{gap:6px}#list span,#list b{font-size:12px}#list b{margin-right:3px}h2{font-size:17px}.row{margin-top:8px}#stage{max-width:490px;margin:auto}p{font-size:14px}}
+@media(max-width:380px){#list b{display:block}#list span{padding:3px 6px}.bar button{padding:5px}.row{gap:4px}}
+</style>
+<header><h1>四境 · 地表选样</h1><div>5 类地表　/　40 张新稿　/　00 为现用版</div></header>
+<nav aria-label="地表类别"></nav>
+<main>
+<section>
+<div class="bar" id="modes"></div>
+<div id="stage">
+<canvas id="picture" width="512" height="512" role="img" aria-label="同一位置对照"></canvas>
+<em id="left">现用</em><em id="right"></em><div id="rule"></div>
+<input id="slider" type="range" min="0" max="100" value="36" aria-label="左右拖动，比较现用与候选">
+</div>
+<div class="meta"><span id="location"></span><span id="hint"></span></div>
+<div class="row"><h2 id="name"></h2><a download id="save">下载原图</a></div>
+<p id="note"></p>
+</section>
+<section>
+<div class="bar"><h2>同类对照</h2><span style="flex:1"></span><button id="flip">缩略图看实拍</button></div>
+<div id="list"></div>
+<div id="opinion"></div>
+<div class="row"><span id="picks"></span><button id="reset">恢复推荐</button></div>
+</section>
+</main>
+<footer><span>每次只换一张图。实拍隐藏树石、投影和动态坡路，保留原始烘焙参数。选择只影响当前页面。</span><button id="copy">复制所选编号</button></footer>
+<script>
+const all=__DATA__;
+const $=s=>document.querySelector(s), num=i=>String(i).padStart(2,'0');
+let cat=2,mode=0,split=true,thumb=false,chosen=all.map(g=>g.top),serial=0;
+const ctx=$('#picture').getContext('2d');
+function label(i){return all[cat].id+num(i)}
+function btn(text,pressed,run){let b=document.createElement('button');b.textContent=text;b.setAttribute('aria-pressed',pressed);b.onclick=run;return b}
+let leftImg,rightImg;
+function draw(){
+ if(!leftImg||!rightImg)return;
+ const repeat=mode===2?2:1,side=512/repeat;
+ function paint(img){for(let x=0;x<repeat;x++)for(let y=0;y<repeat;y++)ctx.drawImage(img,x*side,y*side,side,side)}
+ const ratio=Number($('#slider').value);
+ paint(rightImg);
+ if(split&&chosen[cat]){ctx.save();ctx.beginPath();ctx.rect(0,0,512*ratio/100,512);ctx.clip();paint(leftImg);ctx.restore()}
+ $('#rule').style.left='calc('+ratio+'% - 1px)';
+}
+function ids(){return all.map((g,i)=>g.id+num(chosen[i])).join(' · ')}
+async function show(){
+ const g=all[cat],no=chosen[cat],cur=g.items[no],dual=!!(split&&no);
+ $('nav').replaceChildren(...all.map((r,i)=>{let b=btn(r.title,cat===i,()=>{cat=i;show()});let a=document.createElement('b');a.textContent=r.id;b.prepend(a);return b}));
+ $('#modes').replaceChildren(...['Unity 实拍','采样原图','2×2 平铺'].map((s,i)=>btn(s,mode===i,()=>{mode=i;show()})),btn('左右对比',split,()=>{split=!split;show()}));
+ $('#name').textContent=label(no)+'　'+cur.name;
+ $('#note').textContent=cur.note;
+ $('#opinion').textContent='推荐 '+label(g.top)+'　'+g.reason;
+ $('#location').textContent=mode===0?g.view:'512 × 512  /  8 位灰度　·　周期 '+g.scale+' 格';
+ $('#hint').textContent=dual?'左右拖动分隔线':'单图';
+ $('#left').hidden=$('#rule').hidden=$('#slider').hidden=!dual;
+ $('#right').textContent=label(no)+' '+cur.name;
+ $('#save').href=cur.src;$('#save').download=g.kind+'-'+label(no)+'.png';
+ $('#flip').textContent=thumb?'缩略图看原图':'缩略图看实拍';
+ $('#picks').textContent=ids();
+ $('#copy').textContent='复制所选编号';
+ $('#list').replaceChildren(...g.items.map((v,i)=>{
+   let b=btn('',no===i,()=>{chosen[cat]=i;show()});
+   let img=new Image();img.alt='';img.src=thumb?v.game:v.src;
+   let span=document.createElement('span'),id=document.createElement('b');id.textContent=label(i);span.append(id,v.name);b.append(img,span);
+   if(i===g.top){let star=document.createElement('small');star.textContent='推荐';b.append(star)}return b;
+ }));
+ let t=++serial;
+ const a=new Image(),b=new Image();a.src=mode?g.items[0].src:g.items[0].game;b.src=mode?cur.src:cur.game;
+ await Promise.all([a.decode(),b.decode()]);if(t!==serial)return;
+ leftImg=a;rightImg=b;draw();
+}
+$('#flip').onclick=()=>{thumb=!thumb;show()};
+$('#slider').oninput=draw;
+$('#reset').onclick=()=>{chosen=all.map(g=>g.top);show()};
+$('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(ids());$('#copy').textContent='已复制'}catch{window.prompt('复制编号',ids())}};
+show();
+</script></html>

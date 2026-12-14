@@ -1,0 +1,8 @@
+{
+  "compilerVersion": "14.51.36231",
+  "schemaVersion": 1,
+  "binarySha256": "54bcedd2b61a6b3be09585f06f0380381bf58bb0fc93c690c82d3335ce06dec1",
+  "sdkVersion": "10.0.26100.0",
+  "sourceSha256": "d4b947f36735b69371fc2031b3eacd37be14ec8c60c7ec4ef20aa68b40ed48d4",
+  "target": "Windows x86_64"
+}

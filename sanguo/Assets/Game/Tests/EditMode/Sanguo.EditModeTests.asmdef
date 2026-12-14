@@ -1,0 +1,16 @@
+{
+  "name": "Sanguo.EditModeTests",
+  "references": [
+    "Sanguo.Runtime",
+    "Sanguo.Editor",
+    "Unity.InputSystem",
+    "Unity.InputSystem.TestFramework"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "autoReferenced": false
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "load": 3,
+    "redSquads": 45,
+    "blueSquads": 45,
+    "holdStrength": true,
+    "size": 80,
+    "warmup": 7,
+    "duration": 8,
+    "lod": false,
+    "route": 0
+  },
+  {
+    "load": 3,
+    "redSquads": 45,
+    "blueSquads": 45,
+    "holdStrength": true,
+    "size": 80,
+    "warmup": 7,
+    "duration": 8,
+    "lod": true,
+    "route": 0
+  },
+  {
+    "load": 3,
+    "redSquads": 5,
+    "blueSquads": 5,
+    "holdStrength": true,
+    "size": 80,
+    "warmup": 7,
+    "duration": 8,
+    "lod": false,
+    "route": 0
+  }
+]

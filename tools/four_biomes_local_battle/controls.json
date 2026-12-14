@@ -1,0 +1,43 @@
+[
+  {
+    "warmup": 5,
+    "duration": 7,
+    "load": 0,
+    "redSquads": 1,
+    "blueSquads": 1,
+    "size": 18
+  },
+  {
+    "warmup": 5,
+    "duration": 7,
+    "redSquads": 1,
+    "blueSquads": 1
+  },
+  {
+    "warmup": 5,
+    "duration": 7,
+    "redSquads": 9,
+    "blueSquads": 9,
+    "lod": true
+  },
+  {
+    "warmup": 5,
+    "duration": 7,
+    "redSquads": 9,
+    "blueSquads": 9
+  },
+  {
+    "warmup": 5,
+    "duration": 18,
+    "redSquads": 25,
+    "blueSquads": 25,
+    "route": 2
+  },
+  {
+    "warmup": 5,
+    "duration": 7,
+    "redSquads": 10,
+    "blueSquads": 10,
+    "route": 1
+  }
+]

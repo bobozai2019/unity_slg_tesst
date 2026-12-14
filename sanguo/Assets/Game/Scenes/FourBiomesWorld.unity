@@ -1,0 +1,1519 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!29 &1
+OcclusionCullingSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_OcclusionBakeSettings:
+    smallestOccluder: 5
+    smallestHole: 0.25
+    backfaceThreshold: 100
+  m_SceneGUID: 00000000000000000000000000000000
+  m_OcclusionCullingData: {fileID: 0}
+--- !u!104 &2
+RenderSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 10
+  m_Fog: 0
+  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_FogMode: 3
+  m_FogDensity: 0.01
+  m_LinearFogStart: 0
+  m_LinearFogEnd: 300
+  m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
+  m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
+  m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
+  m_AmbientIntensity: 1
+  m_AmbientMode: 3
+  m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
+  m_SkyboxMaterial: {fileID: 0}
+  m_HaloStrength: 0.5
+  m_FlareStrength: 1
+  m_FlareFadeSpeed: 3
+  m_HaloTexture: {fileID: 0}
+  m_SpotCookie: {fileID: 10001, guid: 0000000000000000e000000000000000, type: 0}
+  m_DefaultReflectionMode: 0
+  m_DefaultReflectionResolution: 128
+  m_ReflectionBounces: 1
+  m_ReflectionIntensity: 1
+  m_CustomReflection: {fileID: 0}
+  m_Sun: {fileID: 0}
+  m_UseRadianceAmbientProbe: 0
+--- !u!157 &3
+LightmapSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 13
+  m_BakeOnSceneLoad: 0
+  m_GISettings:
+    serializedVersion: 2
+    m_BounceScale: 1
+    m_IndirectOutputScale: 1
+    m_AlbedoBoost: 1
+    m_EnvironmentLightingMode: 0
+    m_EnableBakedLightmaps: 0
+    m_EnableRealtimeLightmaps: 0
+  m_LightmapEditorSettings:
+    serializedVersion: 12
+    m_Resolution: 2
+    m_BakeResolution: 40
+    m_AtlasSize: 1024
+    m_AO: 0
+    m_AOMaxDistance: 1
+    m_CompAOExponent: 1
+    m_CompAOExponentDirect: 0
+    m_ExtractAmbientOcclusion: 0
+    m_Padding: 2
+    m_LightmapParameters: {fileID: 0}
+    m_LightmapsBakeMode: 1
+    m_TextureCompression: 1
+    m_ReflectionCompression: 2
+    m_MixedBakeMode: 2
+    m_BakeBackend: 2
+    m_PVRSampling: 1
+    m_PVRDirectSampleCount: 32
+    m_PVRSampleCount: 512
+    m_PVRBounces: 2
+    m_PVREnvironmentSampleCount: 256
+    m_PVREnvironmentReferencePointCount: 2048
+    m_PVRFilteringMode: 1
+    m_PVRDenoiserTypeDirect: 1
+    m_PVRDenoiserTypeIndirect: 1
+    m_PVRDenoiserTypeAO: 1
+    m_PVRFilterTypeDirect: 0
+    m_PVRFilterTypeIndirect: 0
+    m_PVRFilterTypeAO: 0
+    m_PVREnvironmentMIS: 1
+    m_PVRCulling: 1
+    m_PVRFilteringGaussRadiusDirect: 1
+    m_PVRFilteringGaussRadiusIndirect: 1
+    m_PVRFilteringGaussRadiusAO: 1
+    m_PVRFilteringAtrousPositionSigmaDirect: 0.5
+    m_PVRFilteringAtrousPositionSigmaIndirect: 2
+    m_PVRFilteringAtrousPositionSigmaAO: 1
+    m_ExportTrainingData: 0
+    m_TrainingDataDestination: TrainingData
+    m_LightProbeSampleCountMultiplier: 4
+  m_LightingDataAsset: {fileID: 20201, guid: 0000000000000000f000000000000000, type: 0}
+  m_LightingSettings: {fileID: 0}
+--- !u!196 &4
+NavMeshSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_BuildSettings:
+    serializedVersion: 3
+    agentTypeID: 0
+    agentRadius: 0.5
+    agentHeight: 2
+    agentSlope: 45
+    agentClimb: 0.4
+    ledgeDropHeight: 0
+    maxJumpAcrossDistance: 0
+    minRegionArea: 2
+    manualCellSize: 0
+    cellSize: 0.16666667
+    manualTileSize: 0
+    tileSize: 256
+    buildHeightMesh: 0
+    maxJobWorkers: 0
+    preserveTilesOutsideBounds: 0
+    debug:
+      m_Flags: 0
+  m_NavMeshData: {fileID: 0}
+--- !u!1 &465451136
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 465451139}
+  - component: {fileID: 465451138}
+  - component: {fileID: 465451137}
+  m_Layer: 0
+  m_Name: World overview
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!23 &465451137
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 465451136}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: f6e0ffece922d4d4a85b9dcb35e3d59f, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &465451138
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 465451136}
+  m_Mesh: {fileID: 4300000, guid: 3cef54ca1659e5546902aa6948d0ea62, type: 2}
+--- !u!4 &465451139
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 465451136}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &771670086
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 771670090}
+  - component: {fileID: 771670089}
+  - component: {fileID: 771670088}
+  - component: {fileID: 771670087}
+  - component: {fileID: 771670091}
+  - component: {fileID: 771670092}
+  m_Layer: 0
+  m_Name: Portrait Camera
+  m_TagString: MainCamera
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &771670087
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 771670086}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1175bc5b177a24549a65a080026b7e7a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sanguo.Runtime::Sanguo.Streaming.BiomeWorldStreaming
+  worldBounds:
+    serializedVersion: 2
+    x: -198
+    y: -480
+    width: 1056
+    height: 1920
+  tiles:
+  - bounds:
+      serializedVersion: 2
+      x: -198
+      y: -480
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-0-0/Landscape.prefab
+    resource:
+      key: tile-0-0
+      relativeFile: tile-0-0.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-0-0/landscape.prefab
+      sha256: 1657268b04f49ed8357688b19393c96d5c82db50e4f11c22fd546b9cc62e6ae0
+      crc: 4009751458
+  - bounds:
+      serializedVersion: 2
+      x: -66
+      y: -480
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-1-0/Landscape.prefab
+    resource:
+      key: tile-1-0
+      relativeFile: tile-1-0.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-1-0/landscape.prefab
+      sha256: 528f3e2a9f4d9cca7e2a277bc8336ba8f8a0041ec8d3b395530dabbc6d4de450
+      crc: 1832883430
+  - bounds:
+      serializedVersion: 2
+      x: 66
+      y: -480
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-2-0/Landscape.prefab
+    resource:
+      key: tile-2-0
+      relativeFile: tile-2-0.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-2-0/landscape.prefab
+      sha256: 5362998b7c89006135f0f29fe6a0f53c41c00a7515b079191994f94bd27447ef
+      crc: 163644768
+  - bounds:
+      serializedVersion: 2
+      x: 198
+      y: -480
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-3-0/Landscape.prefab
+    resource:
+      key: tile-3-0
+      relativeFile: tile-3-0.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-3-0/landscape.prefab
+      sha256: 871074644e38bcf71d2ccc81788981ee3b654eafdad031b2e0ad1dcfa399a1d5
+      crc: 31386667
+  - bounds:
+      serializedVersion: 2
+      x: 330
+      y: -480
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-4-0/Landscape.prefab
+    resource:
+      key: tile-4-0
+      relativeFile: tile-4-0.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-4-0/landscape.prefab
+      sha256: c27828c971800358c87da7b64170034bbd609b55d53cfa71fcf65b5f5376212c
+      crc: 3142085224
+  - bounds:
+      serializedVersion: 2
+      x: 462
+      y: -480
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-5-0/Landscape.prefab
+    resource:
+      key: tile-5-0
+      relativeFile: tile-5-0.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-5-0/landscape.prefab
+      sha256: 458545a2f8270e7b8974bdea1c5477db5eaabd66847929f559ffbb975c636127
+      crc: 2297442829
+  - bounds:
+      serializedVersion: 2
+      x: 594
+      y: -480
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-6-0/Landscape.prefab
+    resource:
+      key: tile-6-0
+      relativeFile: tile-6-0.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-6-0/landscape.prefab
+      sha256: 6b05d540971a677097a7fb65d862b272cb0ee1b9e88b2c126b45e4391121aca0
+      crc: 3360680800
+  - bounds:
+      serializedVersion: 2
+      x: 726
+      y: -480
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-7-0/Landscape.prefab
+    resource:
+      key: tile-7-0
+      relativeFile: tile-7-0.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-7-0/landscape.prefab
+      sha256: 7313a8c24bee3ed6cd2af87bc020861d768b509c8470a47bc4b9913f22e47580
+      crc: 4086482399
+  - bounds:
+      serializedVersion: 2
+      x: -198
+      y: -288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-0-1/Landscape.prefab
+    resource:
+      key: tile-0-1
+      relativeFile: tile-0-1.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-0-1/landscape.prefab
+      sha256: cf967cdf44ae42d9e660dff4274233307c54de65ca90afc06c2a46cb0e20da88
+      crc: 2745618709
+  - bounds:
+      serializedVersion: 2
+      x: -66
+      y: -288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-1-1/Landscape.prefab
+    resource:
+      key: tile-1-1
+      relativeFile: tile-1-1.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-1-1/landscape.prefab
+      sha256: 3d04cd5be25d4a8b5900108f43127137d739ec0c34f3d7047e40c8ee101054a8
+      crc: 1586507460
+  - bounds:
+      serializedVersion: 2
+      x: 66
+      y: -288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-2-1/Landscape.prefab
+    resource:
+      key: tile-2-1
+      relativeFile: tile-2-1.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-2-1/landscape.prefab
+      sha256: 6d26443801a2cc5789aa52e4f6246ccb8f18637fb502df622dc4176a303b9739
+      crc: 3476834515
+  - bounds:
+      serializedVersion: 2
+      x: 198
+      y: -288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-3-1/Landscape.prefab
+    resource:
+      key: tile-3-1
+      relativeFile: tile-3-1.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-3-1/landscape.prefab
+      sha256: 348dc89818493e6197afefa606a2e13ef69fd4a2455cb69ac9d063174ea796e8
+      crc: 1699769883
+  - bounds:
+      serializedVersion: 2
+      x: 330
+      y: -288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-4-1/Landscape.prefab
+    resource:
+      key: tile-4-1
+      relativeFile: tile-4-1.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-4-1/landscape.prefab
+      sha256: 981ea104f252a0ec36974a4c6543e1fdad18a980eda903a8c45f649c8f3a66e3
+      crc: 3300871725
+  - bounds:
+      serializedVersion: 2
+      x: 462
+      y: -288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-5-1/Landscape.prefab
+    resource:
+      key: tile-5-1
+      relativeFile: tile-5-1.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-5-1/landscape.prefab
+      sha256: fda50a428e0cb3589c0d574f25f1a3f6a6589f9b5eb86e445f43f71c21e91565
+      crc: 2223364420
+  - bounds:
+      serializedVersion: 2
+      x: 594
+      y: -288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-6-1/Landscape.prefab
+    resource:
+      key: tile-6-1
+      relativeFile: tile-6-1.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-6-1/landscape.prefab
+      sha256: 20f529d37eea1177ad102356e6b6991a3ab7a9939d14c83ba64abd657084aab4
+      crc: 2978832045
+  - bounds:
+      serializedVersion: 2
+      x: 726
+      y: -288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-7-1/Landscape.prefab
+    resource:
+      key: tile-7-1
+      relativeFile: tile-7-1.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-7-1/landscape.prefab
+      sha256: 5a82858a413af3947ba2431bd2d76d4e9a14d1419c2ca9bc13aff99e39cd7ba4
+      crc: 3560938656
+  - bounds:
+      serializedVersion: 2
+      x: -198
+      y: -96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-0-2/Landscape.prefab
+    resource:
+      key: tile-0-2
+      relativeFile: tile-0-2.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-0-2/landscape.prefab
+      sha256: 5343eb3da2896f6fd5fdf4b00897708049cbe060f1424d7a61948a3f9787adf1
+      crc: 140110314
+  - bounds:
+      serializedVersion: 2
+      x: -66
+      y: -96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-1-2/Landscape.prefab
+    resource:
+      key: tile-1-2
+      relativeFile: tile-1-2.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-1-2/landscape.prefab
+      sha256: 1282b86fbc436edc27d82816542d49890719553874a260c766e07712d0ce0b25
+      crc: 1299197774
+  - bounds:
+      serializedVersion: 2
+      x: 66
+      y: -96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-2-2/Landscape.prefab
+    resource:
+      key: tile-2-2
+      relativeFile: tile-2-2.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-2-2/landscape.prefab
+      sha256: ef2cdd3a116d5f5c0cee941910e88e22651e7a5a36314ae358a8d342313e2852
+      crc: 1599891438
+  - bounds:
+      serializedVersion: 2
+      x: 198
+      y: -96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-3-2/Landscape.prefab
+    resource:
+      key: tile-3-2
+      relativeFile: tile-3-2.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-3-2/landscape.prefab
+      sha256: 2204d926f525362d1fd463de846a0787e91036d711f5fcefb28f20c2ca3c214b
+      crc: 636203887
+  - bounds:
+      serializedVersion: 2
+      x: 330
+      y: -96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-4-2/Landscape.prefab
+    resource:
+      key: tile-4-2
+      relativeFile: tile-4-2.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-4-2/landscape.prefab
+      sha256: a0d52f9c627b424d5690dc7fda8d21c250277d40d1ae6426bcbf4896b66ac06c
+      crc: 1508278313
+  - bounds:
+      serializedVersion: 2
+      x: 462
+      y: -96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-5-2/Landscape.prefab
+    resource:
+      key: tile-5-2
+      relativeFile: tile-5-2.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-5-2/landscape.prefab
+      sha256: 4516b14780e1879d9db454cf3a1a759075dcc860552007684585ce6eb57d9c3f
+      crc: 73437938
+  - bounds:
+      serializedVersion: 2
+      x: 594
+      y: -96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-6-2/Landscape.prefab
+    resource:
+      key: tile-6-2
+      relativeFile: tile-6-2.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-6-2/landscape.prefab
+      sha256: 150e907b840f01dba7030e1c52897258c82ccc451ce3f552f935397aaf5d9779
+      crc: 2182999506
+  - bounds:
+      serializedVersion: 2
+      x: 726
+      y: -96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-7-2/Landscape.prefab
+    resource:
+      key: tile-7-2
+      relativeFile: tile-7-2.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-7-2/landscape.prefab
+      sha256: cc05a13ae871b509e67b22424c86e2d6ee5cbc0223abc2eeb674ce1ae4d9b65a
+      crc: 3682605782
+  - bounds:
+      serializedVersion: 2
+      x: -198
+      y: 96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-0-3/Landscape.prefab
+    resource:
+      key: tile-0-3
+      relativeFile: tile-0-3.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-0-3/landscape.prefab
+      sha256: b8491d7b431f0cdd6c40cf90fd42163dcb449734f00339c98a5df8f5a0e4219c
+      crc: 155476925
+  - bounds:
+      serializedVersion: 2
+      x: -66
+      y: 96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-1-3/Landscape.prefab
+    resource:
+      key: tile-1-3
+      relativeFile: tile-1-3.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-1-3/landscape.prefab
+      sha256: 6d5d6ef174c07128ccf2e9037acd03238b6042e12cbd0bf50ef9c74ea8df439d
+      crc: 3163763808
+  - bounds:
+      serializedVersion: 2
+      x: 66
+      y: 96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-2-3/Landscape.prefab
+    resource:
+      key: tile-2-3
+      relativeFile: tile-2-3.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-2-3/landscape.prefab
+      sha256: 6c5199ff9ef03cf9ea7763db342c1d5c48a6df499bd3ac3ed883d4eb4b821be6
+      crc: 2508809169
+  - bounds:
+      serializedVersion: 2
+      x: 198
+      y: 96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-3-3/Landscape.prefab
+    resource:
+      key: tile-3-3
+      relativeFile: tile-3-3.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-3-3/landscape.prefab
+      sha256: 97fd3ad157cd475440d8b5e4ad53d84e2bf14165277585b725e31c7b87155362
+      crc: 129835235
+  - bounds:
+      serializedVersion: 2
+      x: 330
+      y: 96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-4-3/Landscape.prefab
+    resource:
+      key: tile-4-3
+      relativeFile: tile-4-3.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-4-3/landscape.prefab
+      sha256: 4603d79cf960c241255332fcd7e05f3dab6aabeea9ee339d28e93ec15ab0f3f4
+      crc: 3213574120
+  - bounds:
+      serializedVersion: 2
+      x: 462
+      y: 96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-5-3/Landscape.prefab
+    resource:
+      key: tile-5-3
+      relativeFile: tile-5-3.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-5-3/landscape.prefab
+      sha256: 8f99d93b01898bc5e9f71c0b14fe26ce08c515e4e89ecdcd17a14442b033500e
+      crc: 2055845106
+  - bounds:
+      serializedVersion: 2
+      x: 594
+      y: 96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-6-3/Landscape.prefab
+    resource:
+      key: tile-6-3
+      relativeFile: tile-6-3.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-6-3/landscape.prefab
+      sha256: 5ee1d20f042bb1df22f15c91c4dca76cac9ba2756944f5bc4efb92cfb52ab1f8
+      crc: 4208456141
+  - bounds:
+      serializedVersion: 2
+      x: 726
+      y: 96
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-7-3/Landscape.prefab
+    resource:
+      key: tile-7-3
+      relativeFile: tile-7-3.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-7-3/landscape.prefab
+      sha256: fc2814599117cb126d9f2083d019841856fe9a336d11896ebd3abbbdea9498fd
+      crc: 112790221
+  - bounds:
+      serializedVersion: 2
+      x: -198
+      y: 288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-0-4/Landscape.prefab
+    resource:
+      key: tile-0-4
+      relativeFile: tile-0-4.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-0-4/landscape.prefab
+      sha256: c538e7c3b4d750e87c79c1dcddc42786b542eeac37baa2ac304218bbdf3b451c
+      crc: 559169716
+  - bounds:
+      serializedVersion: 2
+      x: -66
+      y: 288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-1-4/Landscape.prefab
+    resource:
+      key: tile-1-4
+      relativeFile: tile-1-4.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-1-4/landscape.prefab
+      sha256: 5e082c414733b9f8c76b61c9b97bfdf021cc870b635d419e97429acedbb2951b
+      crc: 1787580739
+  - bounds:
+      serializedVersion: 2
+      x: 66
+      y: 288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-2-4/Landscape.prefab
+    resource:
+      key: tile-2-4
+      relativeFile: tile-2-4.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-2-4/landscape.prefab
+      sha256: 9b16a01311fb1f70f7b381c617531cbc616aff1ab1aa3c623ffb02f287b6186f
+      crc: 3001736485
+  - bounds:
+      serializedVersion: 2
+      x: 198
+      y: 288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-3-4/Landscape.prefab
+    resource:
+      key: tile-3-4
+      relativeFile: tile-3-4.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-3-4/landscape.prefab
+      sha256: 4bb454dbc3b808b48b030da6856d9f14ed8f3319dba3e98774f43cee24720288
+      crc: 3989773962
+  - bounds:
+      serializedVersion: 2
+      x: 330
+      y: 288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-4-4/Landscape.prefab
+    resource:
+      key: tile-4-4
+      relativeFile: tile-4-4.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-4-4/landscape.prefab
+      sha256: 542f5ea12fed4c71568158c14cf9a8c44d4c45fc5335654c75bc362018c3337b
+      crc: 3177141098
+  - bounds:
+      serializedVersion: 2
+      x: 462
+      y: 288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-5-4/Landscape.prefab
+    resource:
+      key: tile-5-4
+      relativeFile: tile-5-4.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-5-4/landscape.prefab
+      sha256: 0731b7a3e0c27b191d22efaf5e2e8d2a3bbd66b7186746eb06b5ce3f439c4167
+      crc: 4151679232
+  - bounds:
+      serializedVersion: 2
+      x: 594
+      y: 288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-6-4/Landscape.prefab
+    resource:
+      key: tile-6-4
+      relativeFile: tile-6-4.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-6-4/landscape.prefab
+      sha256: da0d21f0b76bba5ec8e32fe5afefd4dc57b6007a5ea5e19f3e029d0c32aa4b22
+      crc: 2166808508
+  - bounds:
+      serializedVersion: 2
+      x: 726
+      y: 288
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-7-4/Landscape.prefab
+    resource:
+      key: tile-7-4
+      relativeFile: tile-7-4.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-7-4/landscape.prefab
+      sha256: 95259c33b51b5e6f4212434ea400ea3b829427b40f0af739460e7ad74c3a784f
+      crc: 3963353536
+  - bounds:
+      serializedVersion: 2
+      x: -198
+      y: 480
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-0-5/Landscape.prefab
+    resource:
+      key: tile-0-5
+      relativeFile: tile-0-5.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-0-5/landscape.prefab
+      sha256: c4f957a4e7f183656bdaa1e23baa0c3e44afa6ce23e15d096725d88e311237a3
+      crc: 793878005
+  - bounds:
+      serializedVersion: 2
+      x: -66
+      y: 480
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-1-5/Landscape.prefab
+    resource:
+      key: tile-1-5
+      relativeFile: tile-1-5.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-1-5/landscape.prefab
+      sha256: de2b6945a1aca7f8c12791007d9aff1f9c236538e3cd50331d589083afff03fe
+      crc: 2403581898
+  - bounds:
+      serializedVersion: 2
+      x: 66
+      y: 480
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-2-5/Landscape.prefab
+    resource:
+      key: tile-2-5
+      relativeFile: tile-2-5.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-2-5/landscape.prefab
+      sha256: aa4789ccce1cf4571a75df25e73df9fef66539274f23712377671935f28a94cf
+      crc: 3083577380
+  - bounds:
+      serializedVersion: 2
+      x: 198
+      y: 480
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-3-5/Landscape.prefab
+    resource:
+      key: tile-3-5
+      relativeFile: tile-3-5.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-3-5/landscape.prefab
+      sha256: bc93fc315a32e9aeb82565ed0257ac52d3ac5445c9c802aecf64baab0bc826b7
+      crc: 216288734
+  - bounds:
+      serializedVersion: 2
+      x: 330
+      y: 480
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-4-5/Landscape.prefab
+    resource:
+      key: tile-4-5
+      relativeFile: tile-4-5.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-4-5/landscape.prefab
+      sha256: 22a5c3511687622b37555f4a259a9827c142a0c8ccc77a1060a31c340e2309fe
+      crc: 283359679
+  - bounds:
+      serializedVersion: 2
+      x: 462
+      y: 480
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-5-5/Landscape.prefab
+    resource:
+      key: tile-5-5
+      relativeFile: tile-5-5.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-5-5/landscape.prefab
+      sha256: fcb4a37c5e40864eebcd61fcaaba25eac09455adeb3fc9bf3658f0f4864ceba0
+      crc: 3752669601
+  - bounds:
+      serializedVersion: 2
+      x: 594
+      y: 480
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-6-5/Landscape.prefab
+    resource:
+      key: tile-6-5
+      relativeFile: tile-6-5.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-6-5/landscape.prefab
+      sha256: c2623c331fa4544dde276101d57a8b5713eed67e9438f52f3d7104c55e513462
+      crc: 4002497949
+  - bounds:
+      serializedVersion: 2
+      x: 726
+      y: 480
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-7-5/Landscape.prefab
+    resource:
+      key: tile-7-5
+      relativeFile: tile-7-5.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-7-5/landscape.prefab
+      sha256: 06f4522853255da50f74510abcc2f7b4afc36e2557d7e42ef421260ab600d1d3
+      crc: 832842162
+  - bounds:
+      serializedVersion: 2
+      x: -198
+      y: 672
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-0-6/Landscape.prefab
+    resource:
+      key: tile-0-6
+      relativeFile: tile-0-6.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-0-6/landscape.prefab
+      sha256: c7e3390d0935e8a3b45bcf3ed97b0e7dec83bd1fd27f714fbec439b1759c6839
+      crc: 2380561865
+  - bounds:
+      serializedVersion: 2
+      x: -66
+      y: 672
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-1-6/Landscape.prefab
+    resource:
+      key: tile-1-6
+      relativeFile: tile-1-6.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-1-6/landscape.prefab
+      sha256: 4f3c500ddc94dc54b2ca7346da89f9aa99c2c8f5a3503dfa320e52b4ef68f723
+      crc: 328062943
+  - bounds:
+      serializedVersion: 2
+      x: 66
+      y: 672
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-2-6/Landscape.prefab
+    resource:
+      key: tile-2-6
+      relativeFile: tile-2-6.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-2-6/landscape.prefab
+      sha256: 685ab51db2ac77eda51a393a6a2bf31a9c9056a006ec2e72fd832c95c8595b20
+      crc: 4052278080
+  - bounds:
+      serializedVersion: 2
+      x: 198
+      y: 672
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-3-6/Landscape.prefab
+    resource:
+      key: tile-3-6
+      relativeFile: tile-3-6.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-3-6/landscape.prefab
+      sha256: 3981ddc4eb02aaaa52477f3e26e87c357a5a6e10eef972fb7fa0b0b4901eba21
+      crc: 2519026239
+  - bounds:
+      serializedVersion: 2
+      x: 330
+      y: 672
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-4-6/Landscape.prefab
+    resource:
+      key: tile-4-6
+      relativeFile: tile-4-6.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-4-6/landscape.prefab
+      sha256: e687e0c8ed60f76c6722f2591b9f7bebbf360049c4b6759414d4b037dbf56a32
+      crc: 333348945
+  - bounds:
+      serializedVersion: 2
+      x: 462
+      y: 672
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-5-6/Landscape.prefab
+    resource:
+      key: tile-5-6
+      relativeFile: tile-5-6.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-5-6/landscape.prefab
+      sha256: 17d9e75ed36febe3a66680f9949b1ae70fdbedd44c2428f666d8d1b420f893b8
+      crc: 332812195
+  - bounds:
+      serializedVersion: 2
+      x: 594
+      y: 672
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-6-6/Landscape.prefab
+    resource:
+      key: tile-6-6
+      relativeFile: tile-6-6.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-6-6/landscape.prefab
+      sha256: 5991d908318f261f5c63dd572cb4f277f5240db145c9ee870359b06954ac692b
+      crc: 4059446791
+  - bounds:
+      serializedVersion: 2
+      x: 726
+      y: 672
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-7-6/Landscape.prefab
+    resource:
+      key: tile-7-6
+      relativeFile: tile-7-6.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-7-6/landscape.prefab
+      sha256: 3ef64f8772ebf7e679f0ee61033ab4570735cb4505b2a0579df5c751bd164b46
+      crc: 2647618422
+  - bounds:
+      serializedVersion: 2
+      x: -198
+      y: 864
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-0-7/Landscape.prefab
+    resource:
+      key: tile-0-7
+      relativeFile: tile-0-7.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-0-7/landscape.prefab
+      sha256: 99107e64b1e0f76b98d884a443fd8582d4ced06d3bd8ab622281ac000a62544a
+      crc: 1300864035
+  - bounds:
+      serializedVersion: 2
+      x: -66
+      y: 864
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-1-7/Landscape.prefab
+    resource:
+      key: tile-1-7
+      relativeFile: tile-1-7.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-1-7/landscape.prefab
+      sha256: c17e1a1d2127886ba624e731c5ffa69153ae8c59d6afcb45002f9304553105fc
+      crc: 710059290
+  - bounds:
+      serializedVersion: 2
+      x: 66
+      y: 864
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-2-7/Landscape.prefab
+    resource:
+      key: tile-2-7
+      relativeFile: tile-2-7.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-2-7/landscape.prefab
+      sha256: 19b0f18eac86e69af7fc9f6246fe4a15399a7c729b9a44ea19498889142d4ebe
+      crc: 3746508370
+  - bounds:
+      serializedVersion: 2
+      x: 198
+      y: 864
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-3-7/Landscape.prefab
+    resource:
+      key: tile-3-7
+      relativeFile: tile-3-7.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-3-7/landscape.prefab
+      sha256: 54ae7faf8ac8309ed7e352f44b30057e84a2dbf7dbd813515c5b9fce32245b09
+      crc: 357004936
+  - bounds:
+      serializedVersion: 2
+      x: 330
+      y: 864
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-4-7/Landscape.prefab
+    resource:
+      key: tile-4-7
+      relativeFile: tile-4-7.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-4-7/landscape.prefab
+      sha256: 04dd8863dae8e4550cc3f681640feb7e7285f265a2c58780bb2e13ddafc956f5
+      crc: 3868969339
+  - bounds:
+      serializedVersion: 2
+      x: 462
+      y: 864
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-5-7/Landscape.prefab
+    resource:
+      key: tile-5-7
+      relativeFile: tile-5-7.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-5-7/landscape.prefab
+      sha256: f450a8d0a982dbd8297d3ab44c4718a01c3ca1ab44a7bcbe504d74a8d62f481d
+      crc: 2600582773
+  - bounds:
+      serializedVersion: 2
+      x: 594
+      y: 864
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-6-7/Landscape.prefab
+    resource:
+      key: tile-6-7
+      relativeFile: tile-6-7.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-6-7/landscape.prefab
+      sha256: 8634667e47a5931f9fd8513625e7371f34f966a018fd78d87e77229ad69d00f9
+      crc: 2585643737
+  - bounds:
+      serializedVersion: 2
+      x: 726
+      y: 864
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-7-7/Landscape.prefab
+    resource:
+      key: tile-7-7
+      relativeFile: tile-7-7.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-7-7/landscape.prefab
+      sha256: 5b0f7386843eb7504a3945670717c988717bdb0c902308584dc5f5a55c9e2943
+      crc: 4015071594
+  - bounds:
+      serializedVersion: 2
+      x: -198
+      y: 1056
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-0-8/Landscape.prefab
+    resource:
+      key: tile-0-8
+      relativeFile: tile-0-8.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-0-8/landscape.prefab
+      sha256: 020bdb473b7b9130225747fa185b53894c99da80ed45b3f6d362356ee82c1e3d
+      crc: 1909159830
+  - bounds:
+      serializedVersion: 2
+      x: -66
+      y: 1056
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-1-8/Landscape.prefab
+    resource:
+      key: tile-1-8
+      relativeFile: tile-1-8.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-1-8/landscape.prefab
+      sha256: 74622a988445225bd96885e9d6552db7d5b07fa8f9d5eecfe6722caff6ad69fe
+      crc: 1402956827
+  - bounds:
+      serializedVersion: 2
+      x: 66
+      y: 1056
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-2-8/Landscape.prefab
+    resource:
+      key: tile-2-8
+      relativeFile: tile-2-8.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-2-8/landscape.prefab
+      sha256: 1e3c3361c6cafee252923208bb0dfa664ea105332bedccc6fcf9344dab7ff68f
+      crc: 2292966047
+  - bounds:
+      serializedVersion: 2
+      x: 198
+      y: 1056
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-3-8/Landscape.prefab
+    resource:
+      key: tile-3-8
+      relativeFile: tile-3-8.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-3-8/landscape.prefab
+      sha256: 8bfa7d985ad8716f0ff711d299baa82f7ea7f9416c18712434c6f2dece77a90a
+      crc: 2503204988
+  - bounds:
+      serializedVersion: 2
+      x: 330
+      y: 1056
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-4-8/Landscape.prefab
+    resource:
+      key: tile-4-8
+      relativeFile: tile-4-8.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-4-8/landscape.prefab
+      sha256: 672d31b3d2ed39bd4a0c4d88a51ac51006fa0b66053a3c3a5990ce2aad0197a4
+      crc: 1066304351
+  - bounds:
+      serializedVersion: 2
+      x: 462
+      y: 1056
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-5-8/Landscape.prefab
+    resource:
+      key: tile-5-8
+      relativeFile: tile-5-8.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-5-8/landscape.prefab
+      sha256: fe9f425d1539f8b30454511af24c3fc61af6ce14b354ef268b027842a27bc2cf
+      crc: 3912864074
+  - bounds:
+      serializedVersion: 2
+      x: 594
+      y: 1056
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-6-8/Landscape.prefab
+    resource:
+      key: tile-6-8
+      relativeFile: tile-6-8.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-6-8/landscape.prefab
+      sha256: f68d9c656ebcbe7ef7e084a05a224732ffcdc9b5e8c37c8524fcfd9b4472faa6
+      crc: 4067046566
+  - bounds:
+      serializedVersion: 2
+      x: 726
+      y: 1056
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-7-8/Landscape.prefab
+    resource:
+      key: tile-7-8
+      relativeFile: tile-7-8.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-7-8/landscape.prefab
+      sha256: 168c7eacda6b834577fb1def49bd0a33979806e3c4330aa5dd4c10ffb541ed88
+      crc: 3872237489
+  - bounds:
+      serializedVersion: 2
+      x: -198
+      y: 1248
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-0-9/Landscape.prefab
+    resource:
+      key: tile-0-9
+      relativeFile: tile-0-9.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-0-9/landscape.prefab
+      sha256: 30d70aeb8ebb808d9f687f05b8e9b95aeebebf4f6e9d74a7092ecbcf3755f629
+      crc: 4079189679
+  - bounds:
+      serializedVersion: 2
+      x: -66
+      y: 1248
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-1-9/Landscape.prefab
+    resource:
+      key: tile-1-9
+      relativeFile: tile-1-9.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-1-9/landscape.prefab
+      sha256: 60be6c463b52e64efa196eca9e0ce5913e6bcf0f77264954d3bc857b37e54c78
+      crc: 1935426194
+  - bounds:
+      serializedVersion: 2
+      x: 66
+      y: 1248
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-2-9/Landscape.prefab
+    resource:
+      key: tile-2-9
+      relativeFile: tile-2-9.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-2-9/landscape.prefab
+      sha256: 990dae7895bee5942a3e6b78ed723d190aac5e673ca567f7e4b5f3adcd4278c7
+      crc: 2781956356
+  - bounds:
+      serializedVersion: 2
+      x: 198
+      y: 1248
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-3-9/Landscape.prefab
+    resource:
+      key: tile-3-9
+      relativeFile: tile-3-9.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-3-9/landscape.prefab
+      sha256: 979406f9e1cb0654957b50b66c0f6335069855b319aedcc7c29bab0348b71bb1
+      crc: 1568543600
+  - bounds:
+      serializedVersion: 2
+      x: 330
+      y: 1248
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-4-9/Landscape.prefab
+    resource:
+      key: tile-4-9
+      relativeFile: tile-4-9.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-4-9/landscape.prefab
+      sha256: 5cb4c7cc57e22470b7e4b8dff5467276671a356f4b5e1877c6cef8bf8a3ddc99
+      crc: 841584727
+  - bounds:
+      serializedVersion: 2
+      x: 462
+      y: 1248
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-5-9/Landscape.prefab
+    resource:
+      key: tile-5-9
+      relativeFile: tile-5-9.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-5-9/landscape.prefab
+      sha256: f382c54f46c11424e3df34aaa651dbe1ab8d2387766ed3d8fa090921b893f101
+      crc: 3324051263
+  - bounds:
+      serializedVersion: 2
+      x: 594
+      y: 1248
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-6-9/Landscape.prefab
+    resource:
+      key: tile-6-9
+      relativeFile: tile-6-9.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-6-9/landscape.prefab
+      sha256: 1822d2365f7af6188ab7577272572d267898fdeded8b8fa9364a6f7effea463b
+      crc: 313985480
+  - bounds:
+      serializedVersion: 2
+      x: 726
+      y: 1248
+      width: 132
+      height: 192
+    prefabPath: Assets/Game/Content/Biomes/FourBiomesWorld/tile-7-9/Landscape.prefab
+    resource:
+      key: tile-7-9
+      relativeFile: tile-7-9.bundle
+      assetName: assets/game/content/biomes/fourbiomesworld/tile-7-9/landscape.prefab
+      sha256: d2b084333c13e859b0f0d6deee6a53440c9508303aef795968072ae0e147c332
+      crc: 63260330
+  palette:
+    key: palette
+    relativeFile: palette.bundle
+    assetName: assets/game/content/biomes/fourbiomesworld/palette.mat
+    sha256: 71b6d6afb6404e2200c0757cefd94129ed46667b16b37b22edb17334838eb4e6
+    crc: 1952815134
+  decorations: []
+  surfacePositions: []
+  minimumZoomSize: 2.2
+  maximumZoomSize: 64
+  simplifiedDetailSize: 38
+  reducedCanopySize: 51
+  overview: {fileID: 465451137}
+  overviewSize: 104
+--- !u!114 &771670088
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 771670086}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: feecd19477fb5064b9db8638f5bd3a9c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sanguo.Runtime::Sanguo.Presentation.AutumnFoothillsCamera
+--- !u!20 &771670089
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 771670086}
+  m_Enabled: 1
+  serializedVersion: 2
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 0.55, g: 0.58, b: 0.43, a: 1}
+  m_projectionMatrixMode: 1
+  m_GateFitMode: 2
+  m_FOVAxisMode: 0
+  m_Iso: 200
+  m_ShutterSpeed: 0.005
+  m_Aperture: 16
+  m_FocusDistance: 10
+  m_FocalLength: 50
+  m_BladeCount: 5
+  m_Curvature: {x: 2, y: 11}
+  m_BarrelClipping: 0.25
+  m_Anamorphism: 0
+  m_SensorSize: {x: 36, y: 24}
+  m_LensShift: {x: 0, y: 0}
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.3
+  far clip plane: 1000
+  field of view: 60
+  orthographic: 1
+  orthographic size: 59
+  m_Depth: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 0}
+  m_TargetDisplay: 0
+  m_TargetEye: 3
+  m_HDR: 0
+  m_AllowMSAA: 0
+  m_AllowDynamicResolution: 0
+  m_ForceIntoRT: 0
+  m_OcclusionCulling: 1
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
+--- !u!4 &771670090
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 771670086}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.34067684, y: -0.268481, z: 0.10217073, w: 0.89521974}
+  m_LocalPosition: {x: 370.5, y: 71.450005, z: 412}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &771670091
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 771670086}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bd05b856c3729b46b23ed9b7c5ada26, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sanguo.Runtime::Sanguo.Presentation.PlayerCity
+  frontier: {fileID: 4900000, guid: eab6deebe0532aa4084b88d2eff3a177, type: 3}
+  navigation: {fileID: 11400000, guid: b9859268099d3184db9eda41f6276992, type: 2}
+  initial: {fileID: 4900000, guid: e2ad8292d0136a74ca750a29c9793965, type: 3}
+  sites: {fileID: 4900000, guid: 6fc826fb631fab34895660a7c314ade7, type: 3}
+  surface: {fileID: 4800000, guid: ae98c8b872300b840ba49b2f3f2831d1, type: 3}
+  font: {fileID: 12800000, guid: aea841cf3c5675c4b8108a2c11918735, type: 3}
+  art:
+  - {fileID: 0}
+  - {fileID: 2800000, guid: 21f83f84283f9394b842b8a3be48f943, type: 3}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 2800000, guid: a8db64abb35bb4c4b876c3a6587e90b0, type: 3}
+  - {fileID: 0}
+  - {fileID: 2800000, guid: 4e4dcd3640e30a146bdebf31f1c537c4, type: 3}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 2800000, guid: cee9d9d52095b9447bde4108051b0034, type: 3}
+  - {fileID: 2800000, guid: eca297e0c4261744a8577426f21732f6, type: 3}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 2800000, guid: 3511ab6cdc7ada14abd9cfa43a29c98d, type: 3}
+  - {fileID: 2800000, guid: a2870fd2f5494971a2fb60cfcadc3702, type: 3}
+  - {fileID: 2800000, guid: 72356073db954e49a70f7a44c804e9da, type: 3}
+  - {fileID: 2800000, guid: 254dcbe2707b404499c220b563a6e0c1, type: 3}
+  - {fileID: 2800000, guid: a389bdaffbc1490e9cbad43e8168afd7, type: 3}
+  - {fileID: 2800000, guid: a8fc75c23ba441a1b99c445e59fb1fa5, type: 3}
+  - {fileID: 2800000, guid: 670a9fe5b1f74beaa34517f2cfb57458, type: 3}
+  - {fileID: 2800000, guid: fdd50dbb66ac49c3be0e8a613d2866a4, type: 3}
+  - {fileID: 2800000, guid: d14d36053c954d9f9343825673fc4486, type: 3}
+  - {fileID: 2800000, guid: 2d694c49173b4212864eb902d3e4d0fb, type: 3}
+  - {fileID: 2800000, guid: e6da939ea0a8423ab1a13d76d21a3ba5, type: 3}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 2800000, guid: aa0fb7d27a59b4244ad203e3bee30ed2, type: 3}
+  - {fileID: 2800000, guid: 83203d71c12e24d4a86fad11a111373d, type: 3}
+  - {fileID: 2800000, guid: 2a5fc18b3d953e448965aa0fef56de7e, type: 3}
+  teamMasks:
+  - {fileID: 0}
+  - {fileID: 2800000, guid: 65b9c126032688b49a393232718804ba, type: 3}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 2800000, guid: caa9618946dfc6740a9ae4b94b32e322, type: 3}
+  - {fileID: 0}
+  - {fileID: 2800000, guid: 58f9468458459284fbdf60ec5a131d24, type: 3}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 2800000, guid: 5be4291215da44348993f70ad6964605, type: 3}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 2800000, guid: 18ef8b4322b54364b7d2d1fd3ac723f6, type: 3}
+  - {fileID: 2800000, guid: c26d6e931104431b99a96908041e85c6, type: 3}
+  - {fileID: 2800000, guid: 03d4d69b79ca4efeb6a9730f30622adb, type: 3}
+  - {fileID: 2800000, guid: e53fb93d1386439ba5925aa71ccb8b10, type: 3}
+  - {fileID: 2800000, guid: 9dd4f8136af8457a8e33adfb1df615ea, type: 3}
+  - {fileID: 2800000, guid: b36c655ee7f1440db762ff359c24944e, type: 3}
+  - {fileID: 2800000, guid: 38c321b901a6482da1fe070d5ede7442, type: 3}
+  - {fileID: 2800000, guid: 442138718c79496bb39140ce54713d22, type: 3}
+  - {fileID: 2800000, guid: d5e5c3e6a14041b4b7d83773d0b55bfc, type: 3}
+  - {fileID: 2800000, guid: 95482451e44643af9df647ac2e9d6f68, type: 3}
+  mapIcons: {fileID: 2800000, guid: 9e161a6eb77348c4eb2c7db9a4d3e8fe, type: 3}
+--- !u!114 &771670092
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 771670086}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5bb1dc7e3f20334c89007b11b9dcd37, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sanguo.Runtime::Sanguo.Presentation.WorldTroops
+  atlas: {fileID: 2800000, guid: 70c525a23bb96344fb4575d8bb968cf7, type: 3}
+  frames: {fileID: 4900000, guid: 7fd33087fcdd8eb40bf5d16b20d25163, type: 3}
+  template: {fileID: 2100000, guid: e597b5dd0fdc54d4da9e24286773d988, type: 2}
+--- !u!1660057539 &9223372036854775807
+SceneRoots:
+  m_ObjectHideFlags: 0
+  m_Roots:
+  - {fileID: 771670090}
+  - {fileID: 465451139}
